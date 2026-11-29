@@ -1,75 +1,75 @@
 {
-  "generated_at": "2026-11-29T11:24:04+00:00",
+  "generated_at": "2026-11-29T21:59:32+00:00",
   "items": [
     {
       "id": "thinkingmachines/Inkling-2-Mini",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
       "downloads": 211843,
-      "likes": 6663,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "id": "unsloth/Inkling-2-Mini-GGUF",
-      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-      "downloads": 3926671,
-      "likes": 1705,
+      "likes": 6745,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "downloads": 554366,
-      "likes": 770,
+      "likes": 850,
       "pipeline_tag": "text-generation"
+    },
+    {
+      "id": "unsloth/Inkling-2-Mini-GGUF",
+      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "downloads": 3926671,
+      "likes": 1748,
+      "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "SulphurAI/Sulphur-3",
       "url": "https://huggingface.co/SulphurAI/Sulphur-3",
       "downloads": 888085,
-      "likes": 1474,
+      "likes": 1516,
       "pipeline_tag": null
-    },
-    {
-      "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-      "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-      "downloads": 1470331,
-      "likes": 1115,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "id": "inworld/voice-isolator",
-      "url": "https://huggingface.co/inworld/voice-isolator",
-      "downloads": 25148,
-      "likes": 1058,
-      "pipeline_tag": "audio-to-audio"
     },
     {
       "id": "Lightricks/LTX-2.5",
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "downloads": 3063511,
-      "likes": 13888,
+      "likes": 13964,
       "pipeline_tag": "image-to-video"
     },
     {
-      "id": "llamaindex/OCRia-nano-1",
-      "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
-      "downloads": 12632,
-      "likes": 420,
-      "pipeline_tag": "image-to-text"
+      "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "downloads": 1470331,
+      "likes": 1154,
+      "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
       "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
       "downloads": 139677,
-      "likes": 378,
+      "likes": 424,
       "pipeline_tag": "text-generation"
     },
     {
-      "id": "nvidia/Nemotron-Labs-Image-30B-A3B",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
-      "downloads": 2331,
-      "likes": 397,
-      "pipeline_tag": "text-to-image"
+      "id": "llamaindex/OCRia-nano-1",
+      "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
+      "downloads": 12632,
+      "likes": 453,
+      "pipeline_tag": "image-to-text"
+    },
+    {
+      "id": "kandinskylab/Kandinsky-ImageSR-2.0",
+      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+      "downloads": 1744,
+      "likes": 389,
+      "pipeline_tag": "image-to-image"
+    },
+    {
+      "id": "inworld/voice-isolator",
+      "url": "https://huggingface.co/inworld/voice-isolator",
+      "downloads": 25148,
+      "likes": 1087,
+      "pipeline_tag": "audio-to-audio"
     }
   ]
 }

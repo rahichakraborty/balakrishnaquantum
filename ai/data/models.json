@@ -1,74 +1,74 @@
 {
-  "generated_at": "2026-11-28T21:59:42+00:00",
+  "generated_at": "2026-11-29T11:24:04+00:00",
   "items": [
     {
       "id": "thinkingmachines/Inkling-2-Mini",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-      "downloads": 177012,
-      "likes": 6597,
+      "downloads": 211843,
+      "likes": 6663,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "unsloth/Inkling-2-Mini-GGUF",
       "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-      "downloads": 3621301,
-      "likes": 1680,
+      "downloads": 3926671,
+      "likes": 1705,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-      "downloads": 473980,
-      "likes": 727,
+      "downloads": 554366,
+      "likes": 770,
       "pipeline_tag": "text-generation"
     },
     {
       "id": "SulphurAI/Sulphur-3",
       "url": "https://huggingface.co/SulphurAI/Sulphur-3",
-      "downloads": 759937,
-      "likes": 1448,
+      "downloads": 888085,
+      "likes": 1474,
       "pipeline_tag": null
     },
     {
       "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
       "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-      "downloads": 1297386,
-      "likes": 1097,
+      "downloads": 1470331,
+      "likes": 1115,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "inworld/voice-isolator",
       "url": "https://huggingface.co/inworld/voice-isolator",
-      "downloads": 22810,
-      "likes": 1053,
+      "downloads": 25148,
+      "likes": 1058,
       "pipeline_tag": "audio-to-audio"
     },
     {
       "id": "Lightricks/LTX-2.5",
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
-      "downloads": 3088512,
-      "likes": 13839,
+      "downloads": 3063511,
+      "likes": 13888,
       "pipeline_tag": "image-to-video"
     },
     {
       "id": "llamaindex/OCRia-nano-1",
       "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
-      "downloads": 9982,
-      "likes": 404,
+      "downloads": 12632,
+      "likes": 420,
       "pipeline_tag": "image-to-text"
     },
     {
       "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
       "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-      "downloads": 97896,
-      "likes": 357,
+      "downloads": 139677,
+      "likes": 378,
       "pipeline_tag": "text-generation"
     },
     {
       "id": "nvidia/Nemotron-Labs-Image-30B-A3B",
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
-      "downloads": 2042,
-      "likes": 385,
+      "downloads": 2331,
+      "likes": 397,
       "pipeline_tag": "text-to-image"
     }
   ]

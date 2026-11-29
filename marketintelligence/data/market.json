@@ -1,18 +1,18 @@
 {
   "last_updated": {
-    "date": "28 Nov 2026",
-    "time": "17:39 IST",
-    "iso": "2026-11-28T17:39:00.404686+00:00"
+    "date": "29 Nov 2026",
+    "time": "17:51 IST",
+    "iso": "2026-11-29T17:51:47.848881+00:00"
   },
   "overall": {
-    "emoji": "\ud83d\udd34",
-    "bias": "Mild Bearish",
-    "confidence": 37,
-    "todays_trade": "Reduce Size",
+    "emoji": "\ud83d\udfe1",
+    "bias": "Neutral",
+    "confidence": 45,
+    "todays_trade": "Wait For Confirmation",
     "preferred_asset": "ETH",
-    "risk_level": "High",
-    "risk_note": "Reduce Size",
-    "conviction": 37
+    "risk_level": "Low",
+    "risk_note": "Normal Conditions",
+    "conviction": 45
   },
   "assets": {
     "BTC": {
@@ -27,18 +27,38 @@
       "name": "Ethereum",
       "bias": "Neutral",
       "confidence": 50,
-      "support": 1630.07,
+      "support": 1614.24,
       "resistance": 1805.03,
       "trade_plan": "Wait for confirmed breakout."
     }
   },
   "scores": {
-    "macro": 48,
-    "flow": 30,
+    "macro": 40,
+    "flow": 46,
     "technical": 35,
-    "risk": 76
+    "risk": 24
   },
   "drivers": [
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "AI agents can already move money \u2014 who is accountable when they get it wrong?"
+    },
+    {
+      "emoji": "\ud83d\udd34",
+      "text": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Musk says Google is interested in renting more computing capacity from SpaceX"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Here\u2019s what happened in crypto today"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Justin Sun calls for Trump family-linked WLFI token to be delisted"
+    },
     {
       "emoji": "\ud83d\udfe1",
       "text": "ASEAN+3 agrees on initiative to explore crypto payments cooperation"
@@ -49,27 +69,7 @@
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Here\u2019s what happened in crypto today"
-    },
-    {
-      "emoji": "\ud83d\udfe1",
       "text": "Franklin Templeton makes room for HYPE in crypto index ETF"
-    },
-    {
-      "emoji": "\ud83d\udfe1",
-      "text": "Bitcoin whales pile into BTC despite shrinking profit cushion"
-    },
-    {
-      "emoji": "\ud83d\udfe1",
-      "text": "China sets March 2027 rollout for blockchain identity regulations"
-    },
-    {
-      "emoji": "\ud83d\udfe1",
-      "text": "Bitcoin price drops below $59K as Anthropic joins tech stock rebound"
-    },
-    {
-      "emoji": "\ud83d\udfe1",
-      "text": "What was Coinbase worth while Nasdaq was closed?"
     }
   ],
   "events": [

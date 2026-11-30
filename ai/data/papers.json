@@ -1,157 +1,150 @@
 {
-  "generated_at": "2026-11-29T21:59:24+00:00",
+  "generated_at": "2026-11-30T12:50:35+00:00",
   "items": [
     {
-      "title": "Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning",
-      "summary": "End-to-end physical-layer learning replaces separate modulation, coding, and detection operations with an autoencoder (AE) that consists of a jointly trained encoder-decoder pair at the transmitter and the receiver. This paper studies AI-native communications with AEs and quantif…",
+      "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+      "summary": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools …",
       "authors": [
-        "Yalin E. Sagduyu",
-        "Tugba Erpek"
-      ],
-      "link": "http://arxiv.org/abs/2611.34942v1",
-      "published": "2026-11-25T18:59:57Z",
-      "category": "cs.NI"
-    },
-    {
-      "title": "Tokenisation is not in APX",
-      "summary": "In this paper, we prove that, unless P=NP, no polynomial-time algorithm can find a tokeniser whose objective is within any constant factor of the optimum, meaning that tokenisation is not in the APX complexity class. We prove this for direct and bottom-up tokenisation, under both…",
-      "authors": [
-        "Violeta Kastreva",
-        "Philip Whittington",
-        "Dennis Komm",
+        "Sohee Yang",
+        "Selcuk Gun",
+        "Nora Kassner",
         "et al."
       ],
-      "link": "http://arxiv.org/abs/2611.34938v1",
-      "published": "2026-11-25T18:59:38Z",
-      "category": "cs.CL"
+      "link": "http://arxiv.org/abs/2611.37957v1",
+      "published": "2026-11-27T18:59:57Z",
+      "category": "cs.AI"
     },
     {
-      "title": "Can image generation help visual reasoning? An empirical study",
-      "summary": "Language models think in words; then multimodal models might think in images. We test whether a generated helper improves the answer to a visual question. A model describes the helper it needs and then answers using the original and generated images together. Across 13 vision-lan…",
+      "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
+      "summary": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require planning that is grounded in imagination: driven not only by the observed state, but …",
       "authors": [
-        "Xueyang Yu",
-        "Yifan Jing",
-        "Taiming Lu",
+        "Anqi Li",
+        "Yijia Weng",
+        "Yang You",
         "et al."
       ],
-      "link": "http://arxiv.org/abs/2611.34935v1",
-      "published": "2026-11-25T18:59:31Z",
+      "link": "http://arxiv.org/abs/2611.37955v1",
+      "published": "2026-11-27T18:59:52Z",
+      "category": "cs.AI"
+    },
+    {
+      "title": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
+      "summary": "This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different granularities of calibration requirements for probabilistic forecasting models and a…",
+      "authors": [
+        "Manush Sanchela",
+        "Pritam Anand"
+      ],
+      "link": "http://arxiv.org/abs/2611.37953v1",
+      "published": "2026-11-27T18:59:45Z",
+      "category": "stat.ML"
+    },
+    {
+      "title": "Native Position Reindexing for Sparse Attention",
+      "summary": "Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodings retain large original-sequence distances poorly covered or unseen during tra…",
+      "authors": [
+        "Lei Zhu",
+        "Zexuan Qiu",
+        "Zhiwei Li",
+        "et al."
+      ],
+      "link": "http://arxiv.org/abs/2611.37952v1",
+      "published": "2026-11-27T18:59:26Z",
+      "category": "cs.AI"
+    },
+    {
+      "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+      "summary": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling frameworks. While they have delivered increasingly strong results, we investiga…",
+      "authors": [
+        "Yaobo Liang",
+        "Lin Luo",
+        "Chengtang Yao",
+        "et al."
+      ],
+      "link": "http://arxiv.org/abs/2611.37948v1",
+      "published": "2026-11-27T18:59:03Z",
+      "category": "cs.RO"
+    },
+    {
+      "title": "Agnostic Online Learning with Reliable Abstention",
+      "summary": "We study online learning in the adversarial injection model (Goel, Hanneke, Moran, and Shetty, 2023), where each instance is either drawn i.i.d. from an unknown distribution or is an arbitrary adversarial injection. The learner never knows which rounds are adversarial, but may ab…",
+      "authors": [
+        "Omar Montasser"
+      ],
+      "link": "http://arxiv.org/abs/2611.37947v1",
+      "published": "2026-11-27T18:59:02Z",
+      "category": "stat.ML"
+    },
+    {
+      "title": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
+      "summary": "It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR research and a major expense in training frontier models. We introduce PocketRL, a l…",
+      "authors": [
+        "Stephen Chung",
+        "Wenyu Du"
+      ],
+      "link": "http://arxiv.org/abs/2611.37942v1",
+      "published": "2026-11-27T18:58:10Z",
       "category": "cs.LG"
     },
     {
-      "title": "Attack Policy Selection can Mislead Monitor Evaluators",
-      "summary": "AI monitors, classifiers that flag dangerous behaviour by AI agents, are often evaluated against transcripts generated by attack policies acting as proxies for dangerous behaviour in deployment. We evaluate an ex-production OpenAI monitor as a case study and find that measured fa…",
+      "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
+      "summary": "Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangements, while also performing precise, coordinated actions. Vision-language model (…",
       "authors": [
-        "Charlie Griffin",
-        "Oliver Makins",
-        "Asa Cooper Stickland",
+        "Xiaoshen Han",
+        "Jiahang Cao",
+        "Xinghang Li",
         "et al."
       ],
-      "link": "http://arxiv.org/abs/2611.34934v1",
-      "published": "2026-11-25T18:59:28Z",
+      "link": "http://arxiv.org/abs/2611.37941v1",
+      "published": "2026-11-27T18:58:09Z",
+      "category": "cs.RO"
+    },
+    {
+      "title": "What Can a Time Series of Loss, Weight Norm, or Neuron Activation Reveal About a Neural Network?",
+      "summary": "It is easy to record the loss or weight norm at each step of neural network training. Can one such time series reveal what is changing inside the network? For a scalar quantity $x$ recorded over time, we form delay vectors from samples taken at fixed time lags. We estimate the lo…",
+      "authors": [
+        "Nickolay Karlov",
+        "Alexey Kravatskiy"
+      ],
+      "link": "http://arxiv.org/abs/2611.37938v1",
+      "published": "2026-11-27T18:57:53Z",
       "category": "cs.LG"
     },
     {
-      "title": "A gene informed benchmark for BioScoring of pathology foundation models",
-      "summary": "Pathology foundation models are usually compared by their performance on downstream tasks such as classification and retrieval. While such benchmarks measure how useful a model is, they provide no insight into the biology it represents. We introduce BioScore, a benchmark that qua…",
+      "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
+      "summary": "Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents. We introduce Bench the Weights, a benchmark that tests whether AI agents can debug neural networks in weight space. Each of its …",
       "authors": [
-        "Paul Vilars",
-        "Vincent Quoc-Huy Trinh",
-        "Maria Vakalopoulou",
+        "Robin Faro",
+        "Antonio Lopardo",
+        "Andrea Miele",
         "et al."
       ],
-      "link": "http://arxiv.org/abs/2611.34930v1",
-      "published": "2026-11-25T18:59:13Z",
+      "link": "http://arxiv.org/abs/2611.37936v1",
+      "published": "2026-11-27T18:57:10Z",
       "category": "cs.LG"
     },
     {
-      "title": "Diverse Alternative Reasoning Traces for Hard Math Problems",
-      "summary": "Post-training large language models (LLMs) for mathematical reasoning often relies on accepted traces whose final answers pass a verifier. For hard math problems, however, such traces can be rare under independent Monte Carlo (MC) sampling. To address this, we propose Diverse Alt…",
+      "title": "A Quantum Duality for Grokking Transformers",
+      "summary": "We present a quantum duality for Transformers, and use it to study Grokking. This duality originates from the exact correspondence between the kernel formulation of Transformers and coherent-state representation of bosonic quantum dynamical systems. We highlight its usefulness th…",
       "authors": [
-        "Lukas Aichberger",
-        "Adam Golinski",
-        "Arno Blaas",
-        "et al."
+        "Yu-An Chen",
+        "Henry Liao",
+        "Jerry Yao-Chieh Hu"
       ],
-      "link": "http://arxiv.org/abs/2611.34928v1",
-      "published": "2026-11-25T18:59:11Z",
-      "category": "cs.CL"
-    },
-    {
-      "title": "Mixture-of-Loops Transformer",
-      "summary": "Looped Transformers boost expressivity by reusing shared layers across loops, yet at the cost of efficiency. Pushing their expressivity-efficiency frontier requires rethinking the core mechanism connecting adjacent loops: What should be passed as a Transformer loops? We introduce…",
-      "authors": [
-        "Lianghui Zhu",
-        "Shijie Wang",
-        "Xinggang Wang",
-        "et al."
-      ],
-      "link": "http://arxiv.org/abs/2611.34923v1",
-      "published": "2026-11-25T18:58:53Z",
+      "link": "http://arxiv.org/abs/2611.37934v1",
+      "published": "2026-11-27T18:56:43Z",
       "category": "cs.LG"
     },
     {
-      "title": "$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
-      "summary": "Voice agents in shared spaces must satisfy interdependent multi-user requests while upholding per-user authority, privacy, and task constraints. Existing evaluations offer limited coverage when participants react throughout a session. We introduce $μ$-Bench, a benchmark for joint…",
+      "title": "Sat3D-Bench: Benchmarking Large-Scale 3D Scene Generation from a Single Satellite Image",
+      "summary": "Generating a large-scale 3D urban scene from a single satellite image requires preserving scene-wide layout, surface appearance, and relative vertical structure. Visual plausibility alone does not establish fidelity to the corresponding environment, motivating evaluation against …",
       "authors": [
-        "Qihao Lin",
-        "Guanxu Chen",
-        "Shuhang Zheng",
+        "Congyi Fan",
+        "Dezhi Zhu",
+        "Youtian Lin",
         "et al."
       ],
-      "link": "http://arxiv.org/abs/2611.34920v1",
-      "published": "2026-11-25T18:58:42Z",
-      "category": "cs.CL"
-    },
-    {
-      "title": "Enhancing Maritime Domain Awareness using Latent Space Representations",
-      "summary": "This work presents a novel application of Earth Observation (EO) embeddings for Maritime Domain Awareness (MDA) from the perspective of the geospatial foundation model TerraMind. By operating directly on compressed latent-space representations rather than on the original Sentinel…",
-      "authors": [
-        "Rikard Vinge",
-        "Miguel A. Belenguer-Plomer",
-        "Isabelle Wittmann",
-        "et al."
-      ],
-      "link": "http://arxiv.org/abs/2611.34899v1",
-      "published": "2026-11-25T18:51:36Z",
-      "category": "cs.CV"
-    },
-    {
-      "title": "What a Drop Reveals: Sim-to-Real Material Estimation for Deformable Objects from Video",
-      "summary": "How an object deforms when it hits the ground reveals what it is made of. From a single real video of a drop, we estimate a deformable object's density-normalized stiffness $E/ρ$, and its yield stress $σ_Y/ρ$ when the impact causes plastic deformation, with a feed-forward predict…",
-      "authors": [
-        "Ziyue Peng",
-        "Yanxi Hu",
-        "Junyoung Kim",
-        "et al."
-      ],
-      "link": "http://arxiv.org/abs/2611.34894v1",
-      "published": "2026-11-25T18:47:56Z",
-      "category": "cs.CV"
-    },
-    {
-      "title": "Interpretable and Accurate Hybrid Decision Trees with Selective Case-Based Splits",
-      "summary": "Decision trees are among the most well-known interpretable models in Machine Learning. Over the years, a wide variety of strategies have been proposed to define split conditions within the greedy learning framework, aiming to guide instance routing and enhance predictive performa…",
-      "authors": [
-        "Cristiano Landi",
-        "Alessio Cascione",
-        "Riccardo Guidotti"
-      ],
-      "link": "http://arxiv.org/abs/2611.34887v1",
-      "published": "2026-11-25T18:45:35Z",
-      "category": "cs.LG"
-    },
-    {
-      "title": "Stranger Things: When Objects Appear Without Their Typical Neighbors",
-      "summary": "Visual context is a powerful cue for object recognition: scenes inform what, where, and at what scale objects are likely to appear. Yet over-reliance on context becomes a failure mode when models predict objects based on their typical neighbors rather than the objects' own visual…",
-      "authors": [
-        "Siddhartha Gairola",
-        "Jiahao Xie",
-        "Anna Kukleva",
-        "et al."
-      ],
-      "link": "http://arxiv.org/abs/2611.34881v1",
-      "published": "2026-11-25T18:39:28Z",
+      "link": "http://arxiv.org/abs/2611.37929v1",
+      "published": "2026-11-27T18:56:01Z",
       "category": "cs.CV"
     }
   ]

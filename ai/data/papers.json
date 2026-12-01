@@ -1,151 +1,152 @@
 {
-  "generated_at": "2026-11-30T12:50:35+00:00",
+  "generated_at": "2026-12-01T05:24:14+00:00",
   "items": [
     {
-      "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
-      "summary": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools …",
+      "title": "The Illusion of Expertise: Narrow Finetuning Induces Persistent Domain Priors in Vision-Language Models",
+      "summary": "Narrow-domain finetuning makes vision-language models (VLMs) sound like domain experts while quietly making them less attentive to the image. We attribute this gap to a persistent domain prior: an input-agnostic shift in hidden state, installed by narrow finetuning, that biases t…",
       "authors": [
-        "Sohee Yang",
-        "Selcuk Gun",
-        "Nora Kassner",
+        "Qinglin Zeng",
+        "Jusheng Zhang",
+        "Jiangqi Huang",
         "et al."
       ],
-      "link": "http://arxiv.org/abs/2611.37957v1",
-      "published": "2026-11-27T18:59:57Z",
-      "category": "cs.AI"
-    },
-    {
-      "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
-      "summary": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require planning that is grounded in imagination: driven not only by the observed state, but …",
-      "authors": [
-        "Anqi Li",
-        "Yijia Weng",
-        "Yang You",
-        "et al."
-      ],
-      "link": "http://arxiv.org/abs/2611.37955v1",
-      "published": "2026-11-27T18:59:52Z",
-      "category": "cs.AI"
-    },
-    {
-      "title": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
-      "summary": "This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different granularities of calibration requirements for probabilistic forecasting models and a…",
-      "authors": [
-        "Manush Sanchela",
-        "Pritam Anand"
-      ],
-      "link": "http://arxiv.org/abs/2611.37953v1",
-      "published": "2026-11-27T18:59:45Z",
-      "category": "stat.ML"
-    },
-    {
-      "title": "Native Position Reindexing for Sparse Attention",
-      "summary": "Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodings retain large original-sequence distances poorly covered or unseen during tra…",
-      "authors": [
-        "Lei Zhu",
-        "Zexuan Qiu",
-        "Zhiwei Li",
-        "et al."
-      ],
-      "link": "http://arxiv.org/abs/2611.37952v1",
-      "published": "2026-11-27T18:59:26Z",
-      "category": "cs.AI"
-    },
-    {
-      "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
-      "summary": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling frameworks. While they have delivered increasingly strong results, we investiga…",
-      "authors": [
-        "Yaobo Liang",
-        "Lin Luo",
-        "Chengtang Yao",
-        "et al."
-      ],
-      "link": "http://arxiv.org/abs/2611.37948v1",
-      "published": "2026-11-27T18:59:03Z",
-      "category": "cs.RO"
-    },
-    {
-      "title": "Agnostic Online Learning with Reliable Abstention",
-      "summary": "We study online learning in the adversarial injection model (Goel, Hanneke, Moran, and Shetty, 2023), where each instance is either drawn i.i.d. from an unknown distribution or is an arbitrary adversarial injection. The learner never knows which rounds are adversarial, but may ab…",
-      "authors": [
-        "Omar Montasser"
-      ],
-      "link": "http://arxiv.org/abs/2611.37947v1",
-      "published": "2026-11-27T18:59:02Z",
-      "category": "stat.ML"
-    },
-    {
-      "title": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
-      "summary": "It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR research and a major expense in training frontier models. We introduce PocketRL, a l…",
-      "authors": [
-        "Stephen Chung",
-        "Wenyu Du"
-      ],
-      "link": "http://arxiv.org/abs/2611.37942v1",
-      "published": "2026-11-27T18:58:10Z",
-      "category": "cs.LG"
-    },
-    {
-      "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
-      "summary": "Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangements, while also performing precise, coordinated actions. Vision-language model (…",
-      "authors": [
-        "Xiaoshen Han",
-        "Jiahang Cao",
-        "Xinghang Li",
-        "et al."
-      ],
-      "link": "http://arxiv.org/abs/2611.37941v1",
-      "published": "2026-11-27T18:58:09Z",
-      "category": "cs.RO"
-    },
-    {
-      "title": "What Can a Time Series of Loss, Weight Norm, or Neuron Activation Reveal About a Neural Network?",
-      "summary": "It is easy to record the loss or weight norm at each step of neural network training. Can one such time series reveal what is changing inside the network? For a scalar quantity $x$ recorded over time, we form delay vectors from samples taken at fixed time lags. We estimate the lo…",
-      "authors": [
-        "Nickolay Karlov",
-        "Alexey Kravatskiy"
-      ],
-      "link": "http://arxiv.org/abs/2611.37938v1",
-      "published": "2026-11-27T18:57:53Z",
-      "category": "cs.LG"
-    },
-    {
-      "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
-      "summary": "Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents. We introduce Bench the Weights, a benchmark that tests whether AI agents can debug neural networks in weight space. Each of its …",
-      "authors": [
-        "Robin Faro",
-        "Antonio Lopardo",
-        "Andrea Miele",
-        "et al."
-      ],
-      "link": "http://arxiv.org/abs/2611.37936v1",
-      "published": "2026-11-27T18:57:10Z",
-      "category": "cs.LG"
-    },
-    {
-      "title": "A Quantum Duality for Grokking Transformers",
-      "summary": "We present a quantum duality for Transformers, and use it to study Grokking. This duality originates from the exact correspondence between the kernel formulation of Transformers and coherent-state representation of bosonic quantum dynamical systems. We highlight its usefulness th…",
-      "authors": [
-        "Yu-An Chen",
-        "Henry Liao",
-        "Jerry Yao-Chieh Hu"
-      ],
-      "link": "http://arxiv.org/abs/2611.37934v1",
-      "published": "2026-11-27T18:56:43Z",
-      "category": "cs.LG"
-    },
-    {
-      "title": "Sat3D-Bench: Benchmarking Large-Scale 3D Scene Generation from a Single Satellite Image",
-      "summary": "Generating a large-scale 3D urban scene from a single satellite image requires preserving scene-wide layout, surface appearance, and relative vertical structure. Visual plausibility alone does not establish fidelity to the corresponding environment, motivating evaluation against …",
-      "authors": [
-        "Congyi Fan",
-        "Dezhi Zhu",
-        "Youtian Lin",
-        "et al."
-      ],
-      "link": "http://arxiv.org/abs/2611.37929v1",
-      "published": "2026-11-27T18:56:01Z",
+      "link": "http://arxiv.org/abs/2611.39855v1",
+      "published": "2026-11-29T16:45:40Z",
       "category": "cs.CV"
+    },
+    {
+      "title": "Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop",
+      "summary": "Self-evolving memory systems use large language model (LLM) agents to evaluate performance, diagnose failures, and revise shared memory components. These loops often improve early and then plateau. Their logic rests on three assumptions: evaluation identifies failures, edits repa…",
+      "authors": [
+        "Bowen Fang",
+        "Xiaobin Wang",
+        "Tianshu Xiao",
+        "et al."
+      ],
+      "link": "http://arxiv.org/abs/2611.39847v1",
+      "published": "2026-11-29T16:38:04Z",
+      "category": "cs.AI"
+    },
+    {
+      "title": "Fork Preference Distillation",
+      "summary": "In sampled-token on-policy distillation (OPD), the teacher scores only the token the student chose on its own rollout. Discouraging an unfavorable choice leaves open what should replace it, giving little direct feedback when the student rarely tries the teacher's preferred altern…",
+      "authors": [
+        "Jingwei Song",
+        "Haofeng Xu",
+        "Jiacheng Liu",
+        "et al."
+      ],
+      "link": "http://arxiv.org/abs/2611.39843v1",
+      "published": "2026-11-29T16:35:56Z",
+      "category": "cs.LG"
+    },
+    {
+      "title": "Osler: Open Medical Decision Models and MedDecide-Bench",
+      "summary": "Routine medical workflows -- verifying whether a discharge summary supports a documented diagnosis, assigning an MS-DRG, screening trial eligibility, or flagging drug warnings -- are bounded decisions over noisy text rather than prose generation. Decision models score options in …",
+      "authors": [
+        "Abhinand Balachandran"
+      ],
+      "link": "http://arxiv.org/abs/2611.39842v1",
+      "published": "2026-11-29T16:33:47Z",
+      "category": "cs.LG"
+    },
+    {
+      "title": "Rethinking On-Policy Distillation in Diffusion Models: Phenomenology and Insights",
+      "summary": "On-policy distillation combines diffusion specialists into one student by supervising the student's own denoising trajectories. Yet its transfer mechanisms remain unclear. We study on-policy distillation across text-to-image generation, image editing, and multi-image composition …",
+      "authors": [
+        "Wei Chow",
+        "XiuYu Zhang",
+        "Yuxiang Wei",
+        "et al."
+      ],
+      "link": "http://arxiv.org/abs/2611.39838v1",
+      "published": "2026-11-29T16:31:49Z",
+      "category": "cs.CV"
+    },
+    {
+      "title": "Selecting the Minimizer: Test-Time Depth Completion Beyond the Measured Pixels",
+      "summary": "Recent test-time optimization for depth completion adapts a frozen monocular metric-depth model to the sparse measurements of a single image through a low-rank adapter, and so needs no completion training set. Eliminating its scale-and-shift alignment analytically puts the object…",
+      "authors": [
+        "Yuhyun Kim",
+        "TaeSeop Kim",
+        "Dong-Geol Choi"
+      ],
+      "link": "http://arxiv.org/abs/2611.39837v1",
+      "published": "2026-11-29T16:31:46Z",
+      "category": "cs.CV"
+    },
+    {
+      "title": "Flow2Act: Learning to Act through Geometrically Grounded Motion Anticipation",
+      "summary": "Successful manipulation requires understanding scene geometry and anticipating how scene points will move during interaction. Action imitation supervises robot commands, but does not explicitly shape the vision-language-action (VLA) model's representations of these spatial and te…",
+      "authors": [
+        "Lijun Guo",
+        "Haoyu Zhao",
+        "Xianda Guo",
+        "et al."
+      ],
+      "link": "http://arxiv.org/abs/2611.39834v1",
+      "published": "2026-11-29T16:28:43Z",
+      "category": "cs.CV"
+    },
+    {
+      "title": "TF-MoE-USS: Time-Frequency Mixture-of-Experts for Universal Sound Separation",
+      "summary": "The acoustic diversity of universal sound separation (USS) calls for models that balance capacity and computational cost. We propose TF-MoE-USS with two complementary contributions. First, we extend TF-MoE from speech separation to USS, using its load-balanced time- and frequency…",
+      "authors": [
+        "Bohan Liu",
+        "Tianhua Li",
+        "Chenda Li",
+        "et al."
+      ],
+      "link": "http://arxiv.org/abs/2611.39830v1",
+      "published": "2026-11-29T16:25:01Z",
+      "category": "cs.SD"
+    },
+    {
+      "title": "Learning Programs as Neural Networks for Generalization and Reuse",
+      "summary": "We investigate knowledge acquisition through human-like logical reasoning by learning executable computations from examples and retaining them for later use. Generalization is sought through acquiring a program that expresses the rule behind the examples. Neural NP4G represents p…",
+      "authors": [
+        "Shoichiro Hara",
+        "Yuji Watanabe"
+      ],
+      "link": "http://arxiv.org/abs/2611.39825v1",
+      "published": "2026-11-29T16:19:11Z",
+      "category": "cs.AI"
+    },
+    {
+      "title": "MaRFlow: Observation-Mediated and Recursive Multiplicative--Additive Velocity Factorization for Flow-Matching Speech Enhancement",
+      "summary": "Conditional flow matching (CFM) models speech enhancement via a learned spectral velocity field, usually predicted directly by a neural network. We introduce MaRFlow, a multiplicative-additive velocity factorization framework expressing the instantaneous field in compressed compl…",
+      "authors": [
+        "Adhiraj Banerjee"
+      ],
+      "link": "http://arxiv.org/abs/2611.39824v1",
+      "published": "2026-11-29T16:17:30Z",
+      "category": "eess.AS"
+    },
+    {
+      "title": "MoP: Mixture of Predictors",
+      "summary": "Cross-layer key--value sharing lets a language model construct the history of a sequence before its final layers predict the next token. We use this separation to reduce the average cost of generating tokens. In \\emph{Mixture of Predictors} (MoP), the original prefix updates the …",
+      "authors": [
+        "Bohang Sun",
+        "Max Zhu",
+        "Pietro Lio",
+        "et al."
+      ],
+      "link": "http://arxiv.org/abs/2611.39820v1",
+      "published": "2026-11-29T16:12:00Z",
+      "category": "cs.CL"
+    },
+    {
+      "title": "OPUS: Selective reuse in continual learning of scientific field operators",
+      "summary": "We introduce OPUS (Operator Primitives for Unified Simulation), a modular unrolled operator library trained sequentially on heterogeneous field pairs. Using source-removal interventions, in which we disable one prior source at a time and refit on identical support fields without …",
+      "authors": [
+        "Samrendra Roy",
+        "Yoon Pyo Lee",
+        "Kazuma Kobayashi",
+        "et al."
+      ],
+      "link": "http://arxiv.org/abs/2611.39817v1",
+      "published": "2026-11-29T16:09:12Z",
+      "category": "cs.LG"
     }
   ]
 }

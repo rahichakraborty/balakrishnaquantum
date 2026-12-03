@@ -1,25 +1,25 @@
 {
   "last_updated": {
-    "date": "02 Dec 2026",
-    "time": "03:18 IST",
-    "iso": "2026-12-02T03:18:01.979265+00:00"
+    "date": "03 Dec 2026",
+    "time": "08:23 IST",
+    "iso": "2026-12-03T08:23:58.556347+00:00"
   },
   "overall": {
     "emoji": "\ud83d\udfe1",
     "bias": "Neutral",
-    "confidence": 48,
+    "confidence": 47,
     "todays_trade": "Wait For Confirmation",
     "preferred_asset": "ETH",
-    "risk_level": "Medium",
-    "risk_note": "Watch Headlines",
-    "conviction": 48
+    "risk_level": "Low",
+    "risk_note": "Normal Conditions",
+    "conviction": 47
   },
   "assets": {
     "BTC": {
       "name": "Bitcoin",
       "bias": "Bearish",
-      "confidence": 32,
-      "support": 58012.72,
+      "confidence": 30,
+      "support": 58045.83,
       "resistance": 61701.34,
       "trade_plan": "Fade rallies while below resistance."
     },
@@ -33,31 +33,19 @@
     }
   },
   "scores": {
-    "macro": 45,
-    "flow": 62,
-    "technical": 41,
-    "risk": 50
+    "macro": 38,
+    "flow": 48,
+    "technical": 40,
+    "risk": 15
   },
   "drivers": [
     {
       "emoji": "\ud83d\udfe1",
-      "text": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?"
+      "text": "California becomes 14th state to sue Kalshi over sports contracts"
     },
     {
-      "emoji": "\ud83d\udfe1",
-      "text": "Cypherpunk brings Zcash mining home with $8M data center deal"
-    },
-    {
-      "emoji": "\ud83d\udfe1",
-      "text": "Nvidia CEO faces closed-door congressional panel over China security concerns"
-    },
-    {
-      "emoji": "\ud83d\udfe1",
-      "text": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high"
-    },
-    {
-      "emoji": "\ud83d\udfe1",
-      "text": "ECB digital euro initiative draws interest from 130 institutions"
+      "emoji": "\ud83d\udd34",
+      "text": "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M"
     },
     {
       "emoji": "\ud83d\udfe1",
@@ -65,11 +53,23 @@
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "What if AI breaks Bitcoin\u2019s SHA-256? Satoshi had a plan"
+      "text": "Bitcoin may stay in $60K\u2013$90K range until inflation eases: CoinShares"
     },
     {
-      "emoji": "\ud83d\udd34",
-      "text": "Judge backs six-week deadline to return crypto from Binance hack"
+      "emoji": "\ud83d\udfe1",
+      "text": "NSA urges immediate shift to quantum-resistant security after AI breakthroughs"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Brazil probes former economy minister over alleged crypto Ponzi scheme: Report"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Why Coinbase took its stablecoin rewards case to the Fed"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure"
     }
   ],
   "events": [
@@ -86,7 +86,7 @@
     "Open Interest": "green",
     "Fear & Greed": "yellow",
     "Macro": "green",
-    "News": "yellow",
+    "News": "red",
     "Risk": "green"
   }
 }

@@ -1,74 +1,74 @@
 {
-  "generated_at": "2026-12-02T12:49:25+00:00",
+  "generated_at": "2026-12-03T16:59:16+00:00",
   "items": [
     {
       "id": "Amazon-FMR/Ergo",
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
-      "downloads": 3035,
-      "likes": 1173,
+      "downloads": 10312,
+      "likes": 1892,
       "pipeline_tag": "text-generation"
     },
     {
       "id": "baidu/Unlimited-SVG",
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
-      "downloads": 5610,
-      "likes": 1122,
+      "downloads": 20060,
+      "likes": 1515,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "thinkingmachines/Inkling-2-Mini",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-      "downloads": 286752,
-      "likes": 7101,
+      "downloads": 300528,
+      "likes": 3974,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-      "downloads": 881090,
-      "likes": 1129,
+      "downloads": 962541,
+      "likes": 1117,
       "pipeline_tag": "text-generation"
     },
     {
       "id": "kandinskylab/Kandinsky-ImageSR-2.0",
       "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
-      "downloads": 5452,
-      "likes": 599,
+      "downloads": 7870,
+      "likes": 597,
       "pipeline_tag": "image-to-image"
-    },
-    {
-      "id": "SulphurAI/Sulphur-3",
-      "url": "https://huggingface.co/SulphurAI/Sulphur-3",
-      "downloads": 1105896,
-      "likes": 1610,
-      "pipeline_tag": null
     },
     {
       "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
       "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-      "downloads": 230289,
-      "likes": 514,
+      "downloads": 261617,
+      "likes": 471,
       "pipeline_tag": "text-generation"
-    },
-    {
-      "id": "unsloth/Inkling-2-Mini-GGUF",
-      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-      "downloads": 4862336,
-      "likes": 1860,
-      "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "Lightricks/LTX-2.5",
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
-      "downloads": 3059203,
-      "likes": 14287,
+      "downloads": 3030400,
+      "likes": 13858,
       "pipeline_tag": "image-to-video"
+    },
+    {
+      "id": "SulphurAI/Sulphur-3",
+      "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+      "downloads": 1189108,
+      "likes": 1357,
+      "pipeline_tag": null
+    },
+    {
+      "id": "unsloth/Inkling-2-Mini-GGUF",
+      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "downloads": 5151924,
+      "likes": 1722,
+      "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "ibm-granite/granite-docling-v2-2b",
       "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
-      "downloads": 3088,
-      "likes": 302,
+      "downloads": 6054,
+      "likes": 364,
       "pipeline_tag": "image-text-to-text"
     }
   ]

@@ -1,25 +1,25 @@
 {
   "last_updated": {
-    "date": "03 Dec 2026",
-    "time": "08:23 IST",
-    "iso": "2026-12-03T08:23:58.556347+00:00"
+    "date": "04 Dec 2026",
+    "time": "10:11 IST",
+    "iso": "2026-12-04T10:11:07.947432+00:00"
   },
   "overall": {
-    "emoji": "\ud83d\udfe1",
-    "bias": "Neutral",
-    "confidence": 47,
-    "todays_trade": "Wait For Confirmation",
+    "emoji": "\ud83d\udd34",
+    "bias": "Mild Bearish",
+    "confidence": 27,
+    "todays_trade": "Reduce Size",
     "preferred_asset": "ETH",
-    "risk_level": "Low",
-    "risk_note": "Normal Conditions",
-    "conviction": 47
+    "risk_level": "High",
+    "risk_note": "Reduce Size",
+    "conviction": 27
   },
   "assets": {
     "BTC": {
       "name": "Bitcoin",
       "bias": "Bearish",
-      "confidence": 30,
-      "support": 58045.83,
+      "confidence": 20,
+      "support": 51288.58,
       "resistance": 61701.34,
       "trade_plan": "Fade rallies while below resistance."
     },
@@ -27,25 +27,25 @@
       "name": "Ethereum",
       "bias": "Neutral",
       "confidence": 50,
-      "support": 1614.24,
+      "support": 1506.5,
       "resistance": 1739.54,
       "trade_plan": "Wait for confirmed breakout."
     }
   },
   "scores": {
-    "macro": 38,
-    "flow": 48,
-    "technical": 40,
-    "risk": 15
+    "macro": 40,
+    "flow": 10,
+    "technical": 35,
+    "risk": 100
   },
   "drivers": [
     {
       "emoji": "\ud83d\udfe1",
-      "text": "California becomes 14th state to sue Kalshi over sports contracts"
+      "text": "Trump signs law making data centers pay their own grid costs"
     },
     {
       "emoji": "\ud83d\udd34",
-      "text": "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M"
+      "text": "Metaplanet expands to US and plunges 15%, Nvidia\u2019s Chinese chips: Asia Express"
     },
     {
       "emoji": "\ud83d\udfe1",
@@ -53,23 +53,23 @@
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Bitcoin may stay in $60K\u2013$90K range until inflation eases: CoinShares"
+      "text": "Upbit parent co-founder tenders resignation over regulatory hurdles"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "NSA urges immediate shift to quantum-resistant security after AI breakthroughs"
+      "text": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Brazil probes former economy minister over alleged crypto Ponzi scheme: Report"
+      "text": "Coinbase declares \u2018Code Red\u2019 as quantum fears could reshape crypto investing"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Why Coinbase took its stablecoin rewards case to the Fed"
+      "text": "Nvidia CEO tells Senate he believes company\u2019s chips are being smuggled to China"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure"
+      "text": "Crypto stocks plunge as cybersecurity shares rally on AI security fears"
     }
   ],
   "events": [
@@ -86,7 +86,7 @@
     "Open Interest": "green",
     "Fear & Greed": "yellow",
     "Macro": "green",
-    "News": "red",
+    "News": "yellow",
     "Risk": "green"
   }
 }

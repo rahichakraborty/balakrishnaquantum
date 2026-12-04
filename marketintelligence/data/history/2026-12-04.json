@@ -1,0 +1,92 @@
+{
+  "last_updated": {
+    "date": "04 Dec 2026",
+    "time": "10:11 IST",
+    "iso": "2026-12-04T10:11:07.947432+00:00"
+  },
+  "overall": {
+    "emoji": "\ud83d\udd34",
+    "bias": "Mild Bearish",
+    "confidence": 27,
+    "todays_trade": "Reduce Size",
+    "preferred_asset": "ETH",
+    "risk_level": "High",
+    "risk_note": "Reduce Size",
+    "conviction": 27
+  },
+  "assets": {
+    "BTC": {
+      "name": "Bitcoin",
+      "bias": "Bearish",
+      "confidence": 20,
+      "support": 51288.58,
+      "resistance": 61701.34,
+      "trade_plan": "Fade rallies while below resistance."
+    },
+    "ETH": {
+      "name": "Ethereum",
+      "bias": "Neutral",
+      "confidence": 50,
+      "support": 1506.5,
+      "resistance": 1739.54,
+      "trade_plan": "Wait for confirmed breakout."
+    }
+  },
+  "scores": {
+    "macro": 40,
+    "flow": 10,
+    "technical": 35,
+    "risk": 100
+  },
+  "drivers": [
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Trump signs law making data centers pay their own grid costs"
+    },
+    {
+      "emoji": "\ud83d\udd34",
+      "text": "Metaplanet expands to US and plunges 15%, Nvidia\u2019s Chinese chips: Asia Express"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Here\u2019s what happened in crypto today"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Upbit parent co-founder tenders resignation over regulatory hurdles"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Coinbase declares \u2018Code Red\u2019 as quantum fears could reshape crypto investing"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Nvidia CEO tells Senate he believes company\u2019s chips are being smuggled to China"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Crypto stocks plunge as cybersecurity shares rally on AI security fears"
+    }
+  ],
+  "events": [
+    {
+      "label": "CLARITY Act",
+      "when": "Awaiting Senate",
+      "raw_days": null,
+      "note": "Digital Asset Market CLARITY Act - Senate vote pending, targeting before Aug 10 recess"
+    }
+  ],
+  "checklist": {
+    "ETF": "green",
+    "Funding": "green",
+    "Open Interest": "green",
+    "Fear & Greed": "yellow",
+    "Macro": "green",
+    "News": "yellow",
+    "Risk": "green"
+  }
+}

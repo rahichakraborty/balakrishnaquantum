@@ -1,152 +1,148 @@
 {
-  "generated_at": "2026-12-03T16:59:09+00:00",
+  "generated_at": "2026-12-04T13:44:15+00:00",
   "items": [
     {
-      "title": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying",
-      "summary": "Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking or prescribed motion guidance. We propose EgoCo, a hierarchical framework that …",
+      "title": "Agentic Geometric Perception",
+      "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motio…",
       "authors": [
-        "Qixin Xiao",
-        "Zhengjie Xu",
-        "Ye Li",
+        "Seokju Cho",
+        "Chan Hee Song",
+        "Abhishek Badki",
         "et al."
       ],
-      "link": "http://arxiv.org/abs/2612.04361v1",
-      "published": "2026-12-02T18:59:55Z",
-      "category": "cs.RO"
-    },
-    {
-      "title": "Grounded Policy Learning for Computer Use Agents",
-      "summary": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given …",
-      "authors": [
-        "Hyunseo Yang",
-        "Byungwoo Jeon",
-        "Jinheon Baek",
-        "et al."
-      ],
-      "link": "http://arxiv.org/abs/2612.04357v1",
-      "published": "2026-12-02T18:59:45Z",
-      "category": "cs.AI"
-    },
-    {
-      "title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
-      "summary": "The Lipschitz constant of neural networks is widely used in robustness, control, generalization bounds, and training stability. As modern neural networks continue to scale, existing methods for Lipschitz estimation are either very time-consuming or overly loose. In this work, we …",
-      "authors": [
-        "Hongbo Chen",
-        "Zihao Ren"
-      ],
-      "link": "http://arxiv.org/abs/2612.04353v1",
-      "published": "2026-12-02T18:59:21Z",
-      "category": "cs.LG"
-    },
-    {
-      "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
-      "summary": "Multi-horizon demand forecasting presents challenges related to temporal accuracy and cumulative demand volume estimation, even when forecasts are already available. This study proposes Double Conditioning Architecture (DCA), a hybrid and modular neural architecture designed to r…",
-      "authors": [
-        "Adolfo Gonzalez",
-        "Victor Parada"
-      ],
-      "link": "http://arxiv.org/abs/2612.04348v1",
-      "published": "2026-12-02T18:59:02Z",
-      "category": "cs.LG"
-    },
-    {
-      "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
-      "summary": "Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much of the gap is procedural, not perceptual: the model often sees the right evidence but combines it wrongly…",
-      "authors": [
-        "Shwetha Ram",
-        "Fabian Caba Heilbron",
-        "Pankaj Nathani"
-      ],
-      "link": "http://arxiv.org/abs/2612.04338v1",
-      "published": "2026-12-02T18:55:16Z",
+      "link": "http://arxiv.org/abs/2612.06322v1",
+      "published": "2026-12-03T18:59:57Z",
       "category": "cs.CV"
     },
     {
-      "title": "Inferring cognitive profiles with cognition-conditioned deep inverse planning",
-      "summary": "Bounded rationality proposes that humans think and act as best they can given limited cognitive resources. For example, to solve complex problems, people routinely engage in subtasking, in which they chain together solutions to simpler subtasks. But the boundedly rational solutio…",
+      "title": "Linear? Representation? Hypothesis?",
+      "summary": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yielding hypotheses with distinct empirical claims. Building on prior work, we develop a framework that organizes these claims into seve…",
       "authors": [
-        "Sounak Banerjee",
-        "Deepak Edakkattil Gopinath",
-        "Bonnie Yang",
-        "et al."
+        "Benjamin Heinzerling",
+        "Kentaro Inui"
       ],
-      "link": "http://arxiv.org/abs/2612.04336v1",
-      "published": "2026-12-02T18:54:53Z",
-      "category": "cs.AI"
-    },
-    {
-      "title": "AfterMath: Predicting 3D World Motion from Human and Robot Actions",
-      "summary": "Anticipating how the world will respond to our actions is a central aspect of physical intelligence. We study this problem through action-conditioned 3D point trajectory prediction: given an initial image, its 3D pointmap, and a sequence of intended human or robot motions, we pre…",
-      "authors": [
-        "Suyu Ye",
-        "Yash Jangir",
-        "Tianmin Shu",
-        "et al."
-      ],
-      "link": "http://arxiv.org/abs/2612.04328v1",
-      "published": "2026-12-02T18:50:23Z",
-      "category": "cs.CV"
-    },
-    {
-      "title": "Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks",
-      "summary": "Recent works have developed control barrier function (CBF) based methods for enforcing safety and temporal constraints in robotic systems. However, synthesizing feedback controllers for nonlinear systems under metric temporal logic specifications remains challenging, due to the s…",
-      "authors": [
-        "Shubham Sanjeev Kolhe",
-        "Jie Fu"
-      ],
-      "link": "http://arxiv.org/abs/2612.04327v1",
-      "published": "2026-12-02T18:49:55Z",
-      "category": "cs.RO"
-    },
-    {
-      "title": "Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Matching",
-      "summary": "Image-text matching compares two representations tacitly assumed to describe the same content at comparable granularity. They usually do not: a caption names a handful of concepts while its image affords many more, or the reverse. We formalise this as semantic coverage imbalance …",
-      "authors": [
-        "Guangyuan Dong",
-        "Xuanbo Su",
-        "Yufei Luo",
-        "et al."
-      ],
-      "link": "http://arxiv.org/abs/2612.04324v1",
-      "published": "2026-12-02T18:48:04Z",
-      "category": "cs.MM"
-    },
-    {
-      "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
-      "summary": "Why do some model traits become more common during RL training, and which training pressures drive these changes? Identifying the training pressures that make misaligned traits more common is crucial to develop principled interventions that address the root cause. We introduce Tr…",
-      "authors": [
-        "Teun van der Weij",
-        "Paul M. Schindler",
-        "Joschka Braun",
-        "et al."
-      ],
-      "link": "http://arxiv.org/abs/2612.04323v1",
-      "published": "2026-12-02T18:48:01Z",
-      "category": "cs.LG"
-    },
-    {
-      "title": "What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA",
-      "summary": "LLM judges and model agreement are increasingly used as inexpensive substitutes for answer keys, yet it is often unclear what these signals actually measure. We study this question using 19,269 financial QA items whose reference answers can be verified by executing their calculat…",
-      "authors": [
-        "Jekaterina Novikova",
-        "Lovedeep Gondara",
-        "Sagarika Suresh",
-        "et al."
-      ],
-      "link": "http://arxiv.org/abs/2612.04322v1",
-      "published": "2026-12-02T18:47:52Z",
+      "link": "http://arxiv.org/abs/2612.06321v1",
+      "published": "2026-12-03T18:59:56Z",
       "category": "cs.CL"
     },
     {
-      "title": "Unwrite: Deleting Records from Linear Attention Memory without Replay",
-      "summary": "Deleting a record read at inference time is important for language model assistants when a user has entered wrong or sensitive information. Softmax attention can drop the keys and values of the record, but linear attention mixes every token into fixed-size recurrent states withou…",
+      "title": "Learning to Learn Experiential Knowledge",
+      "summary": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory…",
       "authors": [
-        "Yihao Qiao",
-        "Sihao Hu"
+        "Tong Chen",
+        "Teng Xiao",
+        "Mohan Cao",
+        "et al."
       ],
-      "link": "http://arxiv.org/abs/2612.04321v1",
-      "published": "2026-12-02T18:47:33Z",
+      "link": "http://arxiv.org/abs/2612.06319v1",
+      "published": "2026-12-03T18:59:55Z",
+      "category": "cs.CL"
+    },
+    {
+      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+      "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, …",
+      "authors": [
+        "Mian-Heng Shan",
+        "Cheng-De Fan",
+        "Cheng-Yu Yang",
+        "et al."
+      ],
+      "link": "http://arxiv.org/abs/2612.06318v1",
+      "published": "2026-12-03T18:59:52Z",
+      "category": "cs.CV"
+    },
+    {
+      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+      "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-so…",
+      "authors": [
+        "Jerry Xiong",
+        "Ying Shen",
+        "Ismini Lourentzou"
+      ],
+      "link": "http://arxiv.org/abs/2612.06312v1",
+      "published": "2026-12-03T18:59:23Z",
+      "category": "cs.CV"
+    },
+    {
+      "title": "Sphere Encoders for One-Step Text-to-Image Generation",
+      "summary": "One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging alternative to diffusion that natively support fast, single-step generation. We …",
+      "authors": [
+        "Ruchit Rawal",
+        "Menglin Jia",
+        "Kaiyu Yue",
+        "et al."
+      ],
+      "link": "http://arxiv.org/abs/2612.06311v1",
+      "published": "2026-12-03T18:59:22Z",
+      "category": "cs.CV"
+    },
+    {
+      "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+      "summary": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships among internal signals, such as attention weights, value vectors,…",
+      "authors": [
+        "Ziyao Shangguan",
+        "Ann Song",
+        "Tesca Fitzgerald"
+      ],
+      "link": "http://arxiv.org/abs/2612.06308v1",
+      "published": "2026-12-03T18:59:09Z",
+      "category": "cs.RO"
+    },
+    {
+      "title": "Low-entanglement tensor-network reservoir computing with memory provided by width",
+      "summary": "We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $χ$ as a reservoir in its own right, not as an approximation of the original quantum reservoir, and call it the tensor-network reservoir computer (TNRC). The quantum reservo…",
+      "authors": [
+        "Ryo Sakai",
+        "Kohei Suzuki"
+      ],
+      "link": "http://arxiv.org/abs/2612.06309v1",
+      "published": "2026-12-03T18:59:09Z",
+      "category": "quant-ph"
+    },
+    {
+      "title": "Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information",
+      "summary": "We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves such a model underdetermined. Every channel, attached to a qubit or a coupler, is …",
+      "authors": [
+        "Ryo Sakai",
+        "Yu Yamashiro"
+      ],
+      "link": "http://arxiv.org/abs/2612.06305v1",
+      "published": "2026-12-03T18:59:02Z",
+      "category": "quant-ph"
+    },
+    {
+      "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
+      "summary": "Modern visual foundation models have demonstrated remarkable semantic representation capabilities. Yet, their dense features often lack the instance-level discrimination needed to separate individual objects, particularly those belonging to the same category. As a result, extract…",
+      "authors": [
+        "Florent Chiaroni",
+        "Ola Ahmad"
+      ],
+      "link": "http://arxiv.org/abs/2612.06304v1",
+      "published": "2026-12-03T18:59:00Z",
+      "category": "cs.CV"
+    },
+    {
+      "title": "What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weight-Tied and Untied Stages",
+      "summary": "Residual blocks compute x + f(x), the form of one explicit Euler step, but whether trained residual networks behave as integrators of an ordinary differential equation (ODE) is still debated. We probe trained networks at inference without retraining: each block is applied R times…",
+      "authors": [
+        "Jaume Ivars Grimalt"
+      ],
+      "link": "http://arxiv.org/abs/2612.06303v1",
+      "published": "2026-12-03T18:58:53Z",
       "category": "cs.LG"
+    },
+    {
+      "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
+      "summary": "Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training data, their creative capacity remains limited. In this paper, we present a method …",
+      "authors": [
+        "Maya Vishnevsky",
+        "Shelly Golan",
+        "Guy Ohayon",
+        "et al."
+      ],
+      "link": "http://arxiv.org/abs/2612.06302v1",
+      "published": "2026-12-03T18:58:47Z",
+      "category": "cs.CV"
     }
   ]
 }

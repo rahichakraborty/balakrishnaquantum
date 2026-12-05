@@ -1,74 +1,74 @@
 {
-  "generated_at": "2026-12-05T11:26:30+00:00",
+  "generated_at": "2026-12-05T22:07:00+00:00",
   "items": [
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "downloads": 63617,
-      "likes": 4703,
+      "likes": 5131,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "Amazon-FMR/Ergo",
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
       "downloads": 20274,
-      "likes": 2291,
+      "likes": 2351,
       "pipeline_tag": "text-generation"
-    },
-    {
-      "id": "baidu/Unlimited-SVG",
-      "url": "https://huggingface.co/baidu/Unlimited-SVG",
-      "downloads": 24016,
-      "likes": 1856,
-      "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "unsloth/Qwen4-35B-A3B-GGUF",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
       "downloads": 7423061,
-      "likes": 1576,
+      "likes": 1791,
+      "pipeline_tag": "image-text-to-text"
+    },
+    {
+      "id": "baidu/Unlimited-SVG",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "downloads": 24016,
+      "likes": 1916,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "thinkingmachines/Inkling-2-Mini",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
       "downloads": 335645,
-      "likes": 3958,
+      "likes": 3996,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "downloads": 1100607,
-      "likes": 1251,
+      "likes": 1285,
       "pipeline_tag": "text-generation"
     },
     {
       "id": "kandinskylab/Kandinsky-ImageSR-2.0",
       "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
       "downloads": 9381,
-      "likes": 732,
+      "likes": 768,
       "pipeline_tag": "image-to-image"
     },
     {
       "id": "ibm-granite/granite-docling-v2-2b",
       "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
       "downloads": 10472,
-      "likes": 518,
+      "likes": 551,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "google/cellgemma-e4b",
       "url": "https://huggingface.co/google/cellgemma-e4b",
       "downloads": 12619,
-      "likes": 530,
+      "likes": 575,
       "pipeline_tag": "text-generation"
     },
     {
-      "id": "Qwen/Qwen4-35B-A3B-FP8",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
-      "downloads": 36015,
-      "likes": 461,
+      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "downloads": 472538,
+      "likes": 662,
       "pipeline_tag": "image-text-to-text"
     }
   ]

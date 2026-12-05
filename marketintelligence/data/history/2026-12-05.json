@@ -1,0 +1,92 @@
+{
+  "last_updated": {
+    "date": "05 Dec 2026",
+    "time": "17:56 IST",
+    "iso": "2026-12-05T17:56:15.936682+00:00"
+  },
+  "overall": {
+    "emoji": "\ud83d\udd34",
+    "bias": "Mild Bearish",
+    "confidence": 30,
+    "todays_trade": "Reduce Size",
+    "preferred_asset": "ETH",
+    "risk_level": "High",
+    "risk_note": "Reduce Size",
+    "conviction": 30
+  },
+  "assets": {
+    "BTC": {
+      "name": "Bitcoin",
+      "bias": "Bearish",
+      "confidence": 20,
+      "support": 42417.77,
+      "resistance": 61242.97,
+      "trade_plan": "Fade rallies while below resistance."
+    },
+    "ETH": {
+      "name": "Ethereum",
+      "bias": "Neutral",
+      "confidence": 50,
+      "support": 1340.05,
+      "resistance": 1715.43,
+      "trade_plan": "Wait for confirmed breakout."
+    }
+  },
+  "scores": {
+    "macro": 48,
+    "flow": 10,
+    "technical": 35,
+    "risk": 100
+  },
+  "drivers": [
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Why Metaplanet might sell Bitcoin to buy back its stock"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Here\u2019s what happened in crypto today"
+    },
+    {
+      "emoji": "\ud83d\udd34",
+      "text": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution"
+    },
+    {
+      "emoji": "\u2705",
+      "text": "Binance warns Chrome flaw could expose Android users\u2019 saved passwords"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec"
+    },
+    {
+      "emoji": "\u2705",
+      "text": "Bitcoin exchange inflows reach highest level since FTX collapse"
+    }
+  ],
+  "events": [
+    {
+      "label": "CLARITY Act",
+      "when": "Awaiting Senate",
+      "raw_days": null,
+      "note": "Digital Asset Market CLARITY Act - Senate vote pending, targeting before Aug 10 recess"
+    }
+  ],
+  "checklist": {
+    "ETF": "green",
+    "Funding": "green",
+    "Open Interest": "red",
+    "Fear & Greed": "yellow",
+    "Macro": "green",
+    "News": "yellow",
+    "Risk": "green"
+  }
+}

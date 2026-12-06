@@ -1,25 +1,25 @@
 {
   "last_updated": {
-    "date": "05 Dec 2026",
-    "time": "17:56 IST",
-    "iso": "2026-12-05T17:56:15.936682+00:00"
+    "date": "06 Dec 2026",
+    "time": "17:52 IST",
+    "iso": "2026-12-06T17:52:32.169058+00:00"
   },
   "overall": {
     "emoji": "\ud83d\udd34",
     "bias": "Mild Bearish",
-    "confidence": 30,
+    "confidence": 41,
     "todays_trade": "Reduce Size",
     "preferred_asset": "ETH",
     "risk_level": "High",
     "risk_note": "Reduce Size",
-    "conviction": 30
+    "conviction": 41
   },
   "assets": {
     "BTC": {
       "name": "Bitcoin",
       "bias": "Bearish",
       "confidence": 20,
-      "support": 42417.77,
+      "support": 41334.39,
       "resistance": 61242.97,
       "trade_plan": "Fade rallies while below resistance."
     },
@@ -27,18 +27,34 @@
       "name": "Ethereum",
       "bias": "Neutral",
       "confidence": 50,
-      "support": 1340.05,
+      "support": 1280.62,
       "resistance": 1715.43,
       "trade_plan": "Wait for confirmed breakout."
     }
   },
   "scores": {
-    "macro": 48,
-    "flow": 10,
+    "macro": 42,
+    "flow": 76,
     "technical": 35,
-    "risk": 100
+    "risk": 97
   },
   "drivers": [
+    {
+      "emoji": "\ud83d\udd34",
+      "text": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Here\u2019s what happened in crypto today"
+    },
+    {
+      "emoji": "\u2705",
+      "text": "Binance announces post-quantum upgrade for blockchain security"
+    },
     {
       "emoji": "\ud83d\udfe1",
       "text": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud"
@@ -52,24 +68,8 @@
       "text": "Why Metaplanet might sell Bitcoin to buy back its stock"
     },
     {
-      "emoji": "\ud83d\udfe1",
-      "text": "Here\u2019s what happened in crypto today"
-    },
-    {
       "emoji": "\ud83d\udd34",
       "text": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution"
-    },
-    {
-      "emoji": "\u2705",
-      "text": "Binance warns Chrome flaw could expose Android users\u2019 saved passwords"
-    },
-    {
-      "emoji": "\ud83d\udfe1",
-      "text": "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec"
-    },
-    {
-      "emoji": "\u2705",
-      "text": "Bitcoin exchange inflows reach highest level since FTX collapse"
     }
   ],
   "events": [
@@ -83,7 +83,7 @@
   "checklist": {
     "ETF": "green",
     "Funding": "green",
-    "Open Interest": "red",
+    "Open Interest": "green",
     "Fear & Greed": "yellow",
     "Macro": "green",
     "News": "yellow",

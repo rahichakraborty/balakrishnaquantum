@@ -1,75 +1,75 @@
 {
-  "generated_at": "2026-12-05T22:07:00+00:00",
+  "generated_at": "2026-12-06T11:17:50+00:00",
   "items": [
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "downloads": 63617,
-      "likes": 5131,
+      "downloads": 102783,
+      "likes": 5478,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "Amazon-FMR/Ergo",
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
-      "downloads": 20274,
-      "likes": 2351,
+      "downloads": 22534,
+      "likes": 2425,
       "pipeline_tag": "text-generation"
     },
     {
       "id": "unsloth/Qwen4-35B-A3B-GGUF",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-      "downloads": 7423061,
-      "likes": 1791,
+      "downloads": 11246009,
+      "likes": 1946,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "baidu/Unlimited-SVG",
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
-      "downloads": 24016,
-      "likes": 1916,
+      "downloads": 25432,
+      "likes": 2393,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "thinkingmachines/Inkling-2-Mini",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-      "downloads": 335645,
-      "likes": 3996,
+      "downloads": 350195,
+      "likes": 3999,
+      "pipeline_tag": "image-text-to-text"
+    },
+    {
+      "id": "ibm-granite/granite-docling-v2-2b",
+      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+      "downloads": 12872,
+      "likes": 593,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-      "downloads": 1100607,
-      "likes": 1285,
-      "pipeline_tag": "text-generation"
-    },
-    {
-      "id": "kandinskylab/Kandinsky-ImageSR-2.0",
-      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
-      "downloads": 9381,
-      "likes": 768,
-      "pipeline_tag": "image-to-image"
-    },
-    {
-      "id": "ibm-granite/granite-docling-v2-2b",
-      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
-      "downloads": 10472,
-      "likes": 551,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "id": "google/cellgemma-e4b",
-      "url": "https://huggingface.co/google/cellgemma-e4b",
-      "downloads": 12619,
-      "likes": 575,
+      "downloads": 1163594,
+      "likes": 1317,
       "pipeline_tag": "text-generation"
     },
     {
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "downloads": 472538,
-      "likes": 662,
+      "downloads": 1876298,
+      "likes": 831,
       "pipeline_tag": "image-text-to-text"
+    },
+    {
+      "id": "google/cellgemma-e4b",
+      "url": "https://huggingface.co/google/cellgemma-e4b",
+      "downloads": 14517,
+      "likes": 607,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "id": "kandinskylab/Kandinsky-ImageSR-2.0",
+      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+      "downloads": 10023,
+      "likes": 804,
+      "pipeline_tag": "image-to-image"
     }
   ]
 }

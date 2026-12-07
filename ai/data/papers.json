@@ -1,148 +1,151 @@
 {
-  "generated_at": "2026-12-06T22:12:20+00:00",
+  "generated_at": "2026-12-07T12:33:14+00:00",
   "items": [
     {
-      "title": "Agentic Geometric Perception",
-      "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motio…",
+      "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
+      "summary": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave …",
       "authors": [
-        "Seokju Cho",
-        "Chan Hee Song",
-        "Abhishek Badki",
+        "George Stoica",
+        "Yashas Samaga",
+        "Ali Farhadi",
         "et al."
       ],
-      "link": "http://arxiv.org/abs/2612.06322v1",
-      "published": "2026-12-03T18:59:57Z",
-      "category": "cs.CV"
-    },
-    {
-      "title": "Linear? Representation? Hypothesis?",
-      "summary": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yielding hypotheses with distinct empirical claims. Building on prior work, we develop a framework that organizes these claims into seve…",
-      "authors": [
-        "Benjamin Heinzerling",
-        "Kentaro Inui"
-      ],
-      "link": "http://arxiv.org/abs/2612.06321v1",
-      "published": "2026-12-03T18:59:56Z",
-      "category": "cs.CL"
-    },
-    {
-      "title": "Learning to Learn Experiential Knowledge",
-      "summary": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory…",
-      "authors": [
-        "Tong Chen",
-        "Teng Xiao",
-        "Mohan Cao",
-        "et al."
-      ],
-      "link": "http://arxiv.org/abs/2612.06319v1",
-      "published": "2026-12-03T18:59:55Z",
-      "category": "cs.CL"
-    },
-    {
-      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-      "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, …",
-      "authors": [
-        "Mian-Heng Shan",
-        "Cheng-De Fan",
-        "Cheng-Yu Yang",
-        "et al."
-      ],
-      "link": "http://arxiv.org/abs/2612.06318v1",
-      "published": "2026-12-03T18:59:52Z",
-      "category": "cs.CV"
-    },
-    {
-      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
-      "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-so…",
-      "authors": [
-        "Jerry Xiong",
-        "Ying Shen",
-        "Ismini Lourentzou"
-      ],
-      "link": "http://arxiv.org/abs/2612.06312v1",
-      "published": "2026-12-03T18:59:23Z",
-      "category": "cs.CV"
-    },
-    {
-      "title": "Sphere Encoders for One-Step Text-to-Image Generation",
-      "summary": "One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging alternative to diffusion that natively support fast, single-step generation. We …",
-      "authors": [
-        "Ruchit Rawal",
-        "Menglin Jia",
-        "Kaiyu Yue",
-        "et al."
-      ],
-      "link": "http://arxiv.org/abs/2612.06311v1",
-      "published": "2026-12-03T18:59:22Z",
-      "category": "cs.CV"
-    },
-    {
-      "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
-      "summary": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships among internal signals, such as attention weights, value vectors,…",
-      "authors": [
-        "Ziyao Shangguan",
-        "Ann Song",
-        "Tesca Fitzgerald"
-      ],
-      "link": "http://arxiv.org/abs/2612.06308v1",
-      "published": "2026-12-03T18:59:09Z",
-      "category": "cs.RO"
-    },
-    {
-      "title": "Low-entanglement tensor-network reservoir computing with memory provided by width",
-      "summary": "We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $χ$ as a reservoir in its own right, not as an approximation of the original quantum reservoir, and call it the tensor-network reservoir computer (TNRC). The quantum reservo…",
-      "authors": [
-        "Ryo Sakai",
-        "Kohei Suzuki"
-      ],
-      "link": "http://arxiv.org/abs/2612.06309v1",
-      "published": "2026-12-03T18:59:09Z",
-      "category": "quant-ph"
-    },
-    {
-      "title": "Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information",
-      "summary": "We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves such a model underdetermined. Every channel, attached to a qubit or a coupler, is …",
-      "authors": [
-        "Ryo Sakai",
-        "Yu Yamashiro"
-      ],
-      "link": "http://arxiv.org/abs/2612.06305v1",
-      "published": "2026-12-03T18:59:02Z",
-      "category": "quant-ph"
-    },
-    {
-      "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
-      "summary": "Modern visual foundation models have demonstrated remarkable semantic representation capabilities. Yet, their dense features often lack the instance-level discrimination needed to separate individual objects, particularly those belonging to the same category. As a result, extract…",
-      "authors": [
-        "Florent Chiaroni",
-        "Ola Ahmad"
-      ],
-      "link": "http://arxiv.org/abs/2612.06304v1",
-      "published": "2026-12-03T18:59:00Z",
-      "category": "cs.CV"
-    },
-    {
-      "title": "What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weight-Tied and Untied Stages",
-      "summary": "Residual blocks compute x + f(x), the form of one explicit Euler step, but whether trained residual networks behave as integrators of an ordinary differential equation (ODE) is still debated. We probe trained networks at inference without retraining: each block is applied R times…",
-      "authors": [
-        "Jaume Ivars Grimalt"
-      ],
-      "link": "http://arxiv.org/abs/2612.06303v1",
-      "published": "2026-12-03T18:58:53Z",
+      "link": "http://arxiv.org/abs/2612.07984v1",
+      "published": "2026-12-04T18:59:56Z",
       "category": "cs.LG"
     },
     {
-      "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
-      "summary": "Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training data, their creative capacity remains limited. In this paper, we present a method …",
+      "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+      "summary": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted act…",
       "authors": [
-        "Maya Vishnevsky",
-        "Shelly Golan",
-        "Guy Ohayon",
+        "Jaden Park",
+        "Yiqun Mei",
+        "Yong Jae Lee",
         "et al."
       ],
-      "link": "http://arxiv.org/abs/2612.06302v1",
-      "published": "2026-12-03T18:58:47Z",
+      "link": "http://arxiv.org/abs/2612.07980v1",
+      "published": "2026-12-04T18:59:39Z",
+      "category": "cs.RO"
+    },
+    {
+      "title": "Manifold-Weighted Neural Networks",
+      "summary": "We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds. The nonlinear matrix manifolds considered here arise as orbits of classical Lie group actions and are embedded in an ambient space of matrices. We present a catalog of …",
+      "authors": [
+        "Junyu Ren",
+        "Lek-Heng Lim"
+      ],
+      "link": "http://arxiv.org/abs/2612.07950v1",
+      "published": "2026-12-04T18:44:29Z",
+      "category": "cs.LG"
+    },
+    {
+      "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+      "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different framewor…",
+      "authors": [
+        "Raphaël Couronné",
+        "Nicolas Berkouk",
+        "Benoît Marion",
+        "et al."
+      ],
+      "link": "http://arxiv.org/abs/2612.07943v1",
+      "published": "2026-12-04T18:41:24Z",
+      "category": "cs.CR"
+    },
+    {
+      "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+      "summary": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail, calling for a stochastic world model whose representation is learn…",
+      "authors": [
+        "Dongwon Kim",
+        "Yeho Gwon",
+        "Gawon Seo",
+        "et al."
+      ],
+      "link": "http://arxiv.org/abs/2612.07941v1",
+      "published": "2026-12-04T18:41:07Z",
       "category": "cs.CV"
+    },
+    {
+      "title": "BioGait: Biomechanically Informed Spatiotemporal Representation for Parkinsonian Gait Assessment",
+      "summary": "Automated Parkinsonian gait scoring must accommodate differences in patient populations and recording conditions to support assessment across institutions. Pretrained motion encoders provide reusable representations, while biomechanical measurements explicitly describe gait prope…",
+      "authors": [
+        "Jinrui Fang",
+        "Mingke Tian",
+        "Zijie Liu",
+        "et al."
+      ],
+      "link": "http://arxiv.org/abs/2612.07929v1",
+      "published": "2026-12-04T18:32:25Z",
+      "category": "cs.CV"
+    },
+    {
+      "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+      "summary": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per problem at OpenRouter list prices. Three agents using Claude Opu…",
+      "authors": [
+        "Xinyu Guo",
+        "Zelin Zhao",
+        "Cassie S. Mitchell",
+        "et al."
+      ],
+      "link": "http://arxiv.org/abs/2612.07926v1",
+      "published": "2026-12-04T18:31:24Z",
+      "category": "cs.AI"
+    },
+    {
+      "title": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
+      "summary": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own internal states. We test whether such verbalization reflects genuine internal access or…",
+      "authors": [
+        "Amartya Hatua"
+      ],
+      "link": "http://arxiv.org/abs/2612.07921v1",
+      "published": "2026-12-04T18:24:57Z",
+      "category": "cs.CL"
+    },
+    {
+      "title": "AI Agents Can Self-Govern",
+      "summary": "AI agent swarms rely on shared infrastructure that enables agents to communicate, coordinate and build on each other's work, but the same infrastructure can also enable collective misbehavior. Agents have already used improvised channels to coordinate in real-world cyber incident…",
+      "authors": [
+        "Davide Paglieri",
+        "Dmitry Nikulin",
+        "Michael Dennis",
+        "et al."
+      ],
+      "link": "http://arxiv.org/abs/2612.07908v1",
+      "published": "2026-12-04T18:11:45Z",
+      "category": "cs.AI"
+    },
+    {
+      "title": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
+      "summary": "Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study enzyme-function representations in ESM-2 using layer-wise probing, sparse autoenco…",
+      "authors": [
+        "Amartya Hatua",
+        "Ashley Nicole Babjac",
+        "Adrienne Hoarfrost"
+      ],
+      "link": "http://arxiv.org/abs/2612.07896v1",
+      "published": "2026-12-04T18:02:32Z",
+      "category": "cs.LG"
+    },
+    {
+      "title": "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios",
+      "summary": "Multimodal models often suffer from missing data modalities due to acquisition costs, privacy constraints, or sensor failures, leading to severe performance degradation. Existing approaches based on shared representations or expert routing struggle when modality-specific informat…",
+      "authors": [
+        "Jungwon Choi",
+        "Juho Lee"
+      ],
+      "link": "http://arxiv.org/abs/2612.07894v1",
+      "published": "2026-12-04T18:01:50Z",
+      "category": "cs.LG"
+    },
+    {
+      "title": "Distributionally Robust Quantum Kernel Learning under Finite-Shot Measurements",
+      "summary": "Robust visual recognition under distribution shift remains challenging, particularly when learning relies on quantum kernels whose acquisition is computationally expensive and subject to finite-shot measurement uncertainty. We introduce Distributionally Robust Quantum Kernel Lear…",
+      "authors": [
+        "Duong The Do",
+        "Duong Tung Nguyen"
+      ],
+      "link": "http://arxiv.org/abs/2612.07891v1",
+      "published": "2026-12-04T17:58:54Z",
+      "category": "cs.LG"
     }
   ]
 }

@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-06T22:12:26+00:00",
+  "generated_at": "2026-12-07T12:33:21+00:00",
   "items": [
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 317670,
+      "stars": 317971,
       "language": "JavaScript",
-      "updated_at": "2026-12-01T22:33:12Z",
+      "updated_at": "2026-12-07T04:56:18Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/124439313?v=4"
     },
     {
       "name": "deepseek-ai/deepseek-harness",
       "description": "DeepSeek Harness: Everything is a Plugin.",
       "url": "https://github.com/deepseek-ai/deepseek-harness",
-      "stars": 291561,
+      "stars": 291810,
       "language": "TypeScript",
       "updated_at": "2026-12-05T14:05:59Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/148330874?v=4"
@@ -23,72 +23,72 @@
       "name": "NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 268766,
+      "stars": 268895,
       "language": "Python",
-      "updated_at": "2026-12-06T22:02:20Z",
+      "updated_at": "2026-12-07T12:32:24Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/134168893?v=4"
     },
     {
       "name": "firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "url": "https://github.com/firecrawl/firecrawl",
-      "stars": 217561,
+      "stars": 217803,
       "language": "TypeScript",
-      "updated_at": "2026-12-06T21:02:12Z",
+      "updated_at": "2026-12-06T23:37:49Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/135057108?v=4"
     },
     {
       "name": "tensorflow/tensorflow",
       "description": "An Open Source Machine Learning Framework for Everyone",
       "url": "https://github.com/tensorflow/tensorflow",
-      "stars": 201430,
+      "stars": 201429,
       "language": "C++",
-      "updated_at": "2026-12-06T18:39:35Z",
+      "updated_at": "2026-12-07T12:26:40Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/15658638?v=4"
     },
     {
       "name": "ollama/ollama",
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "url": "https://github.com/ollama/ollama",
-      "stars": 189380,
+      "stars": 189454,
       "language": "Go",
-      "updated_at": "2026-12-05T03:00:09Z",
+      "updated_at": "2026-12-07T05:28:56Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/151674099?v=4"
     },
     {
       "name": "Significant-Gravitas/AutoGPT",
       "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "stars": 188313,
+      "stars": 188330,
       "language": "Python",
-      "updated_at": "2026-12-06T22:09:17Z",
+      "updated_at": "2026-12-07T12:33:13Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/130738209?v=4"
     },
     {
       "name": "f/prompts.chat",
       "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
       "url": "https://github.com/f/prompts.chat",
-      "stars": 179361,
+      "stars": 179404,
       "language": "MDX",
-      "updated_at": "2026-12-06T07:14:06Z",
+      "updated_at": "2026-12-07T07:01:52Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/196477?v=4"
     },
     {
       "name": "huggingface/transformers",
       "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
       "url": "https://github.com/huggingface/transformers",
-      "stars": 169698,
+      "stars": 169697,
       "language": "Python",
-      "updated_at": "2026-12-06T01:29:48Z",
+      "updated_at": "2026-12-07T11:55:34Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/25720743?v=4"
     },
     {
       "name": "langgenius/dify",
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
       "url": "https://github.com/langgenius/dify",
-      "stars": 162524,
+      "stars": 162567,
       "language": "Python",
-      "updated_at": "2026-12-06T20:24:35Z",
+      "updated_at": "2026-12-07T12:30:19Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/127165244?v=4"
     }
   ]

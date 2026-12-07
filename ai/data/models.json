@@ -1,75 +1,75 @@
 {
-  "generated_at": "2026-12-06T22:12:27+00:00",
+  "generated_at": "2026-12-07T12:33:22+00:00",
   "items": [
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "downloads": 102783,
-      "likes": 5790,
+      "likes": 6148,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "Amazon-FMR/Ergo",
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
       "downloads": 22534,
-      "likes": 2483,
+      "likes": 2594,
       "pipeline_tag": "text-generation"
     },
     {
       "id": "unsloth/Qwen4-35B-A3B-GGUF",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
       "downloads": 11246009,
-      "likes": 2086,
+      "likes": 2279,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "baidu/Unlimited-SVG",
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "downloads": 25432,
-      "likes": 2473,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "id": "thinkingmachines/Inkling-2-Mini",
-      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-      "downloads": 350195,
-      "likes": 4017,
+      "likes": 2622,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "downloads": 1876298,
-      "likes": 1057,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "id": "google/cellgemma-e4b",
-      "url": "https://huggingface.co/google/cellgemma-e4b",
-      "downloads": 14517,
-      "likes": 622,
-      "pipeline_tag": "text-generation"
-    },
-    {
-      "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-      "downloads": 1163594,
-      "likes": 1324,
-      "pipeline_tag": "text-generation"
-    },
-    {
-      "id": "Qwen/Qwen4-35B-A3B-FP8",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
-      "downloads": 62978,
-      "likes": 546,
+      "likes": 1269,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "downloads": 0,
-      "likes": 456,
+      "likes": 717,
       "pipeline_tag": "text-generation"
+    },
+    {
+      "id": "google/cellgemma-e4b",
+      "url": "https://huggingface.co/google/cellgemma-e4b",
+      "downloads": 14517,
+      "likes": 679,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "id": "Qwen/Qwen4-35B-A3B-FP8",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+      "downloads": 62978,
+      "likes": 611,
+      "pipeline_tag": "image-text-to-text"
+    },
+    {
+      "id": "google/medgemma-2-26B-A4B-it",
+      "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+      "downloads": 5446,
+      "likes": 519,
+      "pipeline_tag": "image-text-to-text"
+    },
+    {
+      "id": "thinkingmachines/Inkling-2-Mini",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "downloads": 350195,
+      "likes": 4545,
+      "pipeline_tag": "image-text-to-text"
     }
   ]
 }

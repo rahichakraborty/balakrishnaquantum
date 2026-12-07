@@ -1,18 +1,18 @@
 {
   "last_updated": {
-    "date": "06 Dec 2026",
-    "time": "17:52 IST",
-    "iso": "2026-12-06T17:52:32.169058+00:00"
+    "date": "07 Dec 2026",
+    "time": "19:29 IST",
+    "iso": "2026-12-07T19:29:04.295510+00:00"
   },
   "overall": {
-    "emoji": "\ud83d\udd34",
-    "bias": "Mild Bearish",
-    "confidence": 41,
-    "todays_trade": "Reduce Size",
+    "emoji": "\ud83d\udfe1",
+    "bias": "Neutral",
+    "confidence": 46,
+    "todays_trade": "Wait For Confirmation",
     "preferred_asset": "ETH",
-    "risk_level": "High",
-    "risk_note": "Reduce Size",
-    "conviction": 41
+    "risk_level": "Medium",
+    "risk_note": "Watch Headlines",
+    "conviction": 46
   },
   "assets": {
     "BTC": {
@@ -33,43 +33,43 @@
     }
   },
   "scores": {
-    "macro": 42,
-    "flow": 76,
+    "macro": 40,
+    "flow": 59,
     "technical": 35,
-    "risk": 97
+    "risk": 40
   },
   "drivers": [
     {
-      "emoji": "\ud83d\udd34",
-      "text": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters"
+      "emoji": "\ud83d\udfe1",
+      "text": "UK to extend digital securities sandbox to 2032 under Project Athena"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat"
+      "text": "Strategy buys 500 Bitcoin despite $24B in unrealized losses"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Here\u2019s what happened in crypto today"
-    },
-    {
-      "emoji": "\u2705",
-      "text": "Binance announces post-quantum upgrade for blockchain security"
+      "text": "Bitcoin\u2019s AI security risks are harder to predict than quantum threats"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud"
+      "text": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report"
+      "text": "BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Why Metaplanet might sell Bitcoin to buy back its stock"
+      "text": "UK targets near-final tokenized securities framework by mid-2028"
     },
     {
       "emoji": "\ud83d\udd34",
-      "text": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution"
+      "text": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "BN254 explained: What Ethereum\u2019s warning means for crypto"
     }
   ],
   "events": [

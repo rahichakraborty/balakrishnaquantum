@@ -1,151 +1,145 @@
 {
-  "generated_at": "2026-12-07T12:33:14+00:00",
+  "generated_at": "2026-12-08T03:56:56+00:00",
   "items": [
     {
-      "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
-      "summary": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave …",
+      "title": "Stability-Guided Multi-Agent Deep Reinforcement Learning for Communication-Efficient and Safety-Constrained Consensus",
+      "summary": "Two key challenges in multi-agent deep reinforcement learning (MADRL) are achieving consensus and ensuring safe behavior, such as collision avoidance, throughout system operation. Consensus requires repeated local information exchange among neighboring agents, which can impose su…",
       "authors": [
-        "George Stoica",
-        "Yashas Samaga",
-        "Ali Farhadi",
-        "et al."
+        "Muhammad Ibrahim",
+        "Atefeh Termehchi",
+        "Ekram Hossain"
       ],
-      "link": "http://arxiv.org/abs/2612.07984v1",
-      "published": "2026-12-04T18:59:56Z",
+      "link": "http://arxiv.org/abs/2612.09235v1",
+      "published": "2026-12-05T23:14:17Z",
       "category": "cs.LG"
     },
     {
-      "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
-      "summary": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted act…",
+      "title": "ClimaSignal: A Multi-Platform Corpus and Multi-Task Framework for Climate and Extreme-Event Discourse",
+      "summary": "Online discourse surrounding climate and other extreme events evolves rapidly across platforms, creating a heterogeneous data environment in which models trained on static benchmarks may not retain their apparent performance. We introduce ClimaSignal, a multi-task transformer fra…",
       "authors": [
-        "Jaden Park",
-        "Yiqun Mei",
-        "Yong Jae Lee",
-        "et al."
+        "Pouya Shaeri",
+        "Yasaman Mohammadpour",
+        "Ariane Middel"
       ],
-      "link": "http://arxiv.org/abs/2612.07980v1",
-      "published": "2026-12-04T18:59:39Z",
-      "category": "cs.RO"
-    },
-    {
-      "title": "Manifold-Weighted Neural Networks",
-      "summary": "We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds. The nonlinear matrix manifolds considered here arise as orbits of classical Lie group actions and are embedded in an ambient space of matrices. We present a catalog of …",
-      "authors": [
-        "Junyu Ren",
-        "Lek-Heng Lim"
-      ],
-      "link": "http://arxiv.org/abs/2612.07950v1",
-      "published": "2026-12-04T18:44:29Z",
-      "category": "cs.LG"
-    },
-    {
-      "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
-      "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different framewor…",
-      "authors": [
-        "Raphaël Couronné",
-        "Nicolas Berkouk",
-        "Benoît Marion",
-        "et al."
-      ],
-      "link": "http://arxiv.org/abs/2612.07943v1",
-      "published": "2026-12-04T18:41:24Z",
-      "category": "cs.CR"
-    },
-    {
-      "title": "Denoising Predictive Coding: End-to-End Generative World Models",
-      "summary": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail, calling for a stochastic world model whose representation is learn…",
-      "authors": [
-        "Dongwon Kim",
-        "Yeho Gwon",
-        "Gawon Seo",
-        "et al."
-      ],
-      "link": "http://arxiv.org/abs/2612.07941v1",
-      "published": "2026-12-04T18:41:07Z",
-      "category": "cs.CV"
-    },
-    {
-      "title": "BioGait: Biomechanically Informed Spatiotemporal Representation for Parkinsonian Gait Assessment",
-      "summary": "Automated Parkinsonian gait scoring must accommodate differences in patient populations and recording conditions to support assessment across institutions. Pretrained motion encoders provide reusable representations, while biomechanical measurements explicitly describe gait prope…",
-      "authors": [
-        "Jinrui Fang",
-        "Mingke Tian",
-        "Zijie Liu",
-        "et al."
-      ],
-      "link": "http://arxiv.org/abs/2612.07929v1",
-      "published": "2026-12-04T18:32:25Z",
-      "category": "cs.CV"
-    },
-    {
-      "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
-      "summary": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per problem at OpenRouter list prices. Three agents using Claude Opu…",
-      "authors": [
-        "Xinyu Guo",
-        "Zelin Zhao",
-        "Cassie S. Mitchell",
-        "et al."
-      ],
-      "link": "http://arxiv.org/abs/2612.07926v1",
-      "published": "2026-12-04T18:31:24Z",
-      "category": "cs.AI"
-    },
-    {
-      "title": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
-      "summary": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own internal states. We test whether such verbalization reflects genuine internal access or…",
-      "authors": [
-        "Amartya Hatua"
-      ],
-      "link": "http://arxiv.org/abs/2612.07921v1",
-      "published": "2026-12-04T18:24:57Z",
+      "link": "http://arxiv.org/abs/2612.09233v1",
+      "published": "2026-12-05T23:12:39Z",
       "category": "cs.CL"
     },
     {
-      "title": "AI Agents Can Self-Govern",
-      "summary": "AI agent swarms rely on shared infrastructure that enables agents to communicate, coordinate and build on each other's work, but the same infrastructure can also enable collective misbehavior. Agents have already used improvised channels to coordinate in real-world cyber incident…",
+      "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
+      "summary": "The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable understanding of physical reality, methods that natively model and generate across…",
       "authors": [
-        "Davide Paglieri",
-        "Dmitry Nikulin",
-        "Michael Dennis",
+        "Jason Toskov",
+        "Oriol Barbany",
+        "Rishubh Singh",
         "et al."
       ],
-      "link": "http://arxiv.org/abs/2612.07908v1",
-      "published": "2026-12-04T18:11:45Z",
-      "category": "cs.AI"
+      "link": "http://arxiv.org/abs/2612.09231v1",
+      "published": "2026-12-05T22:58:43Z",
+      "category": "cs.CV"
     },
     {
-      "title": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
-      "summary": "Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study enzyme-function representations in ESM-2 using layer-wise probing, sparse autoenco…",
+      "title": "Imperio Argentina no es un nombre de PER. An analysis of spans in Spanish NER datasets",
+      "summary": "Named entity recognition (NER) systems are usually compared by a single F1 score on a fixed test set. That score says little about what the test set asks of a system: how many test spans were already seen in training, whether they carry consistent labels, and whether new spans re…",
       "authors": [
-        "Amartya Hatua",
-        "Ashley Nicole Babjac",
-        "Adrienne Hoarfrost"
+        "Elena Alvarez-Mellado"
       ],
-      "link": "http://arxiv.org/abs/2612.07896v1",
-      "published": "2026-12-04T18:02:32Z",
+      "link": "http://arxiv.org/abs/2612.09226v1",
+      "published": "2026-12-05T22:48:34Z",
+      "category": "cs.CL"
+    },
+    {
+      "title": "An EHR foundation model for clinical decision-making in intensive care",
+      "summary": "Foundation models pretrained on large-scale electronic health records (EHRs) can leverage patients' medical histories to support a wide range of clinical decisions. However, many existing EHR foundation models are designed for sparse longitudinal records and are poorly suited to …",
+      "authors": [
+        "Xiao Yang",
+        "Xuejiao Zhao",
+        "Zhiqi Shen"
+      ],
+      "link": "http://arxiv.org/abs/2612.09222v1",
+      "published": "2026-12-05T22:37:43Z",
       "category": "cs.LG"
     },
     {
-      "title": "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios",
-      "summary": "Multimodal models often suffer from missing data modalities due to acquisition costs, privacy constraints, or sensor failures, leading to severe performance degradation. Existing approaches based on shared representations or expert routing struggle when modality-specific informat…",
+      "title": "TASC: Sparse Attention for Video Diffusion with User-Specified Speedup Targets",
+      "summary": "Diffusion Transformers (DiTs) enable high-quality video generation but incur substantial computational costs due to quadratic spatiotemporal attention, particularly at high resolutions and long video durations. Existing sparse attention methods reduce these costs by selectively c…",
       "authors": [
-        "Jungwon Choi",
-        "Juho Lee"
+        "Hossein Entezari Zarch",
+        "Lingyi Liu",
+        "Binh Tang",
+        "et al."
       ],
-      "link": "http://arxiv.org/abs/2612.07894v1",
-      "published": "2026-12-04T18:01:50Z",
+      "link": "http://arxiv.org/abs/2612.09221v1",
+      "published": "2026-12-05T22:34:58Z",
+      "category": "cs.CV"
+    },
+    {
+      "title": "Rarity is Specificity: A Zipf Scaling Law of Context for Rare Words in Large Language Models",
+      "summary": "Rare words carry more context than frequent ones, but how much more, and how language models use it, has not been measured cleanly. Using bias-free collision estimators calibrated to read zero on shuffled text, we find a model-free Zipf law of context: a word's topical specificit…",
+      "authors": [
+        "Galen J. Wilkerson"
+      ],
+      "link": "http://arxiv.org/abs/2612.09209v1",
+      "published": "2026-12-05T22:04:01Z",
+      "category": "cs.CL"
+    },
+    {
+      "title": "MERLIN: A Benchmark for Adversarial Decision-Making under Imperfect Information",
+      "summary": "In this initial report, we introduce MERLIN, a reinforcement learning benchmark based on an adversarial, asymmetric, imperfect-information Anti-Submarine Warfare (ASW) wargame created by the British military. We describe the game and our implementation. Moreover, we train two bas…",
+      "authors": [
+        "Felix Rydell",
+        "Mika Cohen"
+      ],
+      "link": "http://arxiv.org/abs/2612.09207v1",
+      "published": "2026-12-05T22:02:04Z",
       "category": "cs.LG"
     },
     {
-      "title": "Distributionally Robust Quantum Kernel Learning under Finite-Shot Measurements",
-      "summary": "Robust visual recognition under distribution shift remains challenging, particularly when learning relies on quantum kernels whose acquisition is computationally expensive and subject to finite-shot measurement uncertainty. We introduce Distributionally Robust Quantum Kernel Lear…",
+      "title": "Cache Prefetching for ML-Relevant DSP Kernels: A Trace-Driven Characterization",
+      "summary": "Similar prefetching performance need not require similar prefetch activity in CPU-executed computational kernels relevant to machine learning (ML). In a fixed, trace-driven matrix-multiplication pilot, L1D IPCP and Berti achieve 0.99799 and 0.99678 instructions per cycle (IPC), r…",
       "authors": [
-        "Duong The Do",
-        "Duong Tung Nguyen"
+        "Tushar Dhananjay Kale",
+        "Prathamesh Kanchan Redkar",
+        "Soma N. Ghosh",
+        "et al."
       ],
-      "link": "http://arxiv.org/abs/2612.07891v1",
-      "published": "2026-12-04T17:58:54Z",
+      "link": "http://arxiv.org/abs/2612.09203v1",
+      "published": "2026-12-05T21:56:54Z",
+      "category": "cs.AR"
+    },
+    {
+      "title": "Marginal-Utility Gating: Context Engineering by Answer-Movement, Not Intrinsic Relevance",
+      "summary": "Retrieval-augmented generation helps large language models (LLMs) on some questions and hurts them on others, and it is rarely clear in advance which. We propose deciding whether to admit a passage by its marginal utility: whether it moves the answer (influence) and whether the m…",
+      "authors": [
+        "Prashanth Kumar Murali"
+      ],
+      "link": "http://arxiv.org/abs/2612.09200v1",
+      "published": "2026-12-05T21:51:16Z",
+      "category": "cs.CL"
+    },
+    {
+      "title": "Outbidding and Outbluffing Elite Humans: Mastering Liar's Poker via Self-Play and Reinforcement Learning",
+      "summary": "AI researchers have long focused on poker-like games as a testbed for environments characterized by multi-player dynamics, imperfect information, and reasoning under uncertainty. While recent breakthroughs have matched elite human play at no-limit Texas hold'em (NLTH), the multi-…",
+      "authors": [
+        "Richard Dewey",
+        "János Botyánszki",
+        "Ciamac C. Moallemi",
+        "et al."
+      ],
+      "link": "http://arxiv.org/abs/2612.09196v1",
+      "published": "2026-12-05T21:46:27Z",
       "category": "cs.LG"
+    },
+    {
+      "title": "Out of Sight, Out of Place: Colour Survives Occlusion in Video-Language Models, Location Does Not",
+      "summary": "When an object is hidden, humans remember both what it looks like and where it is. We ask whether video-language models (VLMs) do. In rendered scenes, a moving camera passes through a pose from which every object is hidden behind a block; while all objects are hidden, two of them…",
+      "authors": [
+        "Giulio Trovato",
+        "Cristian Sbrolli"
+      ],
+      "link": "http://arxiv.org/abs/2612.09192v1",
+      "published": "2026-12-05T21:39:31Z",
+      "category": "cs.CV"
     }
   ]
 }

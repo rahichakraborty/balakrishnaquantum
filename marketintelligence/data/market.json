@@ -1,8 +1,8 @@
 {
   "last_updated": {
-    "date": "07 Dec 2026",
-    "time": "19:29 IST",
-    "iso": "2026-12-07T19:29:04.295510+00:00"
+    "date": "08 Dec 2026",
+    "time": "20:16 IST",
+    "iso": "2026-12-08T20:16:17.093645+00:00"
   },
   "overall": {
     "emoji": "\ud83d\udfe1",
@@ -10,8 +10,8 @@
     "confidence": 46,
     "todays_trade": "Wait For Confirmation",
     "preferred_asset": "ETH",
-    "risk_level": "Medium",
-    "risk_note": "Watch Headlines",
+    "risk_level": "Low",
+    "risk_note": "Normal Conditions",
     "conviction": 46
   },
   "assets": {
@@ -20,7 +20,7 @@
       "bias": "Bearish",
       "confidence": 20,
       "support": 41334.39,
-      "resistance": 61242.97,
+      "resistance": 61042.45,
       "trade_plan": "Fade rallies while below resistance."
     },
     "ETH": {
@@ -28,48 +28,48 @@
       "bias": "Neutral",
       "confidence": 50,
       "support": 1280.62,
-      "resistance": 1715.43,
+      "resistance": 1707.29,
       "trade_plan": "Wait for confirmed breakout."
     }
   },
   "scores": {
-    "macro": 40,
-    "flow": 59,
+    "macro": 42,
+    "flow": 49,
     "technical": 35,
-    "risk": 40
+    "risk": 30
   },
   "drivers": [
     {
       "emoji": "\ud83d\udfe1",
-      "text": "UK to extend digital securities sandbox to 2032 under Project Athena"
+      "text": "ECB to start Pontes testing on May 3, 2027, as participants reach 34"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Strategy buys 500 Bitcoin despite $24B in unrealized losses"
+      "text": "Here\u2019s what happened in crypto today"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Bitcoin\u2019s AI security risks are harder to predict than quantum threats"
+      "text": "Zcash poll sees near-unanimous support for quantum security measures"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M"
+      "text": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week"
-    },
-    {
-      "emoji": "\ud83d\udfe1",
-      "text": "UK targets near-final tokenized securities framework by mid-2028"
+      "text": "Qivalis begins euro stablecoin rollout on Ethereum with select partners"
     },
     {
       "emoji": "\ud83d\udd34",
-      "text": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare"
+      "text": "EU weighs KuCoin transaction ban in new Russia sanctions package"
     },
     {
-      "emoji": "\ud83d\udfe1",
-      "text": "BN254 explained: What Ethereum\u2019s warning means for crypto"
+      "emoji": "\ud83d\udd34",
+      "text": "ApeChain plans restart after $9.9M exploit and OpenAI security checks"
+    },
+    {
+      "emoji": "\ud83d\udd34",
+      "text": "Singapore\u2019s largest bank opens its gold vault to retail with 1-gram tokens"
     }
   ],
   "events": [

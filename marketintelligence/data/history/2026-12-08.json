@@ -1,0 +1,92 @@
+{
+  "last_updated": {
+    "date": "08 Dec 2026",
+    "time": "20:16 IST",
+    "iso": "2026-12-08T20:16:17.093645+00:00"
+  },
+  "overall": {
+    "emoji": "\ud83d\udfe1",
+    "bias": "Neutral",
+    "confidence": 46,
+    "todays_trade": "Wait For Confirmation",
+    "preferred_asset": "ETH",
+    "risk_level": "Low",
+    "risk_note": "Normal Conditions",
+    "conviction": 46
+  },
+  "assets": {
+    "BTC": {
+      "name": "Bitcoin",
+      "bias": "Bearish",
+      "confidence": 20,
+      "support": 41334.39,
+      "resistance": 61042.45,
+      "trade_plan": "Fade rallies while below resistance."
+    },
+    "ETH": {
+      "name": "Ethereum",
+      "bias": "Neutral",
+      "confidence": 50,
+      "support": 1280.62,
+      "resistance": 1707.29,
+      "trade_plan": "Wait for confirmed breakout."
+    }
+  },
+  "scores": {
+    "macro": 42,
+    "flow": 49,
+    "technical": 35,
+    "risk": 30
+  },
+  "drivers": [
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "ECB to start Pontes testing on May 3, 2027, as participants reach 34"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Here\u2019s what happened in crypto today"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Zcash poll sees near-unanimous support for quantum security measures"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Qivalis begins euro stablecoin rollout on Ethereum with select partners"
+    },
+    {
+      "emoji": "\ud83d\udd34",
+      "text": "EU weighs KuCoin transaction ban in new Russia sanctions package"
+    },
+    {
+      "emoji": "\ud83d\udd34",
+      "text": "ApeChain plans restart after $9.9M exploit and OpenAI security checks"
+    },
+    {
+      "emoji": "\ud83d\udd34",
+      "text": "Singapore\u2019s largest bank opens its gold vault to retail with 1-gram tokens"
+    }
+  ],
+  "events": [
+    {
+      "label": "CLARITY Act",
+      "when": "Awaiting Senate",
+      "raw_days": null,
+      "note": "Digital Asset Market CLARITY Act - Senate vote pending, targeting before Aug 10 recess"
+    }
+  ],
+  "checklist": {
+    "ETF": "green",
+    "Funding": "green",
+    "Open Interest": "green",
+    "Fear & Greed": "yellow",
+    "Macro": "green",
+    "News": "yellow",
+    "Risk": "green"
+  }
+}

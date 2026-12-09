@@ -1,18 +1,18 @@
 {
   "last_updated": {
-    "date": "08 Dec 2026",
-    "time": "20:16 IST",
-    "iso": "2026-12-08T20:16:17.093645+00:00"
+    "date": "09 Dec 2026",
+    "time": "22:40 IST",
+    "iso": "2026-12-09T22:40:36.710714+00:00"
   },
   "overall": {
     "emoji": "\ud83d\udfe1",
     "bias": "Neutral",
-    "confidence": 46,
-    "todays_trade": "Wait For Confirmation",
+    "confidence": 47,
+    "todays_trade": "Reduce Size",
     "preferred_asset": "ETH",
-    "risk_level": "Low",
-    "risk_note": "Normal Conditions",
-    "conviction": 46
+    "risk_level": "High",
+    "risk_note": "Reduce Size",
+    "conviction": 47
   },
   "assets": {
     "BTC": {
@@ -20,7 +20,7 @@
       "bias": "Bearish",
       "confidence": 20,
       "support": 41334.39,
-      "resistance": 61042.45,
+      "resistance": 59745.44,
       "trade_plan": "Fade rallies while below resistance."
     },
     "ETH": {
@@ -28,20 +28,36 @@
       "bias": "Neutral",
       "confidence": 50,
       "support": 1280.62,
-      "resistance": 1707.29,
+      "resistance": 1676.21,
       "trade_plan": "Wait for confirmed breakout."
     }
   },
   "scores": {
-    "macro": 42,
-    "flow": 49,
+    "macro": 50,
+    "flow": 90,
     "technical": 35,
-    "risk": 30
+    "risk": 100
   },
   "drivers": [
     {
       "emoji": "\ud83d\udfe1",
-      "text": "ECB to start Pontes testing on May 3, 2027, as participants reach 34"
+      "text": "Bitcoin reclaims $50K as markets await Fed rate decision"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Polymarket says secured funds and pledges top fundraising target"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Google researchers\u2019 Bitcoin quantum attack scenario needs up to 37 machines"
+    },
+    {
+      "emoji": "\u2705",
+      "text": "Bitcoin\u2019s race to PQAI: Will it upgrade in time?"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi"
     },
     {
       "emoji": "\ud83d\udfe1",
@@ -49,27 +65,11 @@
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Zcash poll sees near-unanimous support for quantum security measures"
-    },
-    {
-      "emoji": "\ud83d\udfe1",
-      "text": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu"
-    },
-    {
-      "emoji": "\ud83d\udfe1",
-      "text": "Qivalis begins euro stablecoin rollout on Ethereum with select partners"
+      "text": "AI anxiety and housing costs push young US adults toward speculation"
     },
     {
       "emoji": "\ud83d\udd34",
-      "text": "EU weighs KuCoin transaction ban in new Russia sanctions package"
-    },
-    {
-      "emoji": "\ud83d\udd34",
-      "text": "ApeChain plans restart after $9.9M exploit and OpenAI security checks"
-    },
-    {
-      "emoji": "\ud83d\udd34",
-      "text": "Singapore\u2019s largest bank opens its gold vault to retail with 1-gram tokens"
+      "text": "Bitcoin\u2019s realized price fell for a month before crash to $40.8K"
     }
   ],
   "events": [

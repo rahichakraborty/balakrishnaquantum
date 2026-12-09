@@ -1,151 +1,150 @@
 {
-  "generated_at": "2026-12-09T01:06:45+00:00",
+  "generated_at": "2026-12-09T15:51:51+00:00",
   "items": [
     {
-      "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
-      "summary": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against…",
+      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+      "summary": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direc…",
       "authors": [
-        "Ananta R. Bhattarai",
-        "Helge Rhodin",
-        "Vladislav Golyanik",
+        "Jiaqi Li",
+        "Yutong Bian",
+        "Yanglin Zhang",
         "et al."
       ],
-      "link": "http://arxiv.org/abs/2612.11716v1",
-      "published": "2026-12-07T18:59:56Z",
-      "category": "cs.CV"
-    },
-    {
-      "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
-      "summary": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligned w…",
-      "authors": [
-        "Yujie Guo",
-        "Lingteng Qiu",
-        "Yihui Yang",
-        "et al."
-      ],
-      "link": "http://arxiv.org/abs/2612.11717v1",
-      "published": "2026-12-07T18:59:56Z",
-      "category": "cs.CV"
-    },
-    {
-      "title": "Action Decision Models for Computer Use",
-      "summary": "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and actor improvement. A teacher uses privileged lookahead to compare short continuat…",
-      "authors": [
-        "Zixian Ma",
-        "Piotr Teterwak",
-        "David An",
-        "et al."
-      ],
-      "link": "http://arxiv.org/abs/2612.11711v1",
-      "published": "2026-12-07T18:59:22Z",
-      "category": "cs.AI"
-    },
-    {
-      "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
-      "summary": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluat…",
-      "authors": [
-        "Shantanu Jaiswal",
-        "Mihir Prabhudesai",
-        "Nikash Bhardwaj",
-        "et al."
-      ],
-      "link": "http://arxiv.org/abs/2612.11710v1",
-      "published": "2026-12-07T18:59:22Z",
-      "category": "cs.CV"
-    },
-    {
-      "title": "Data-Aware Inductive Miner (Extended Version)",
-      "summary": "Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central task in this setting is process discovery, which aims at automatically synthesizing …",
-      "authors": [
-        "Margarida Ferreira",
-        "Inês Lynce",
-        "Ruben Martins",
-        "et al."
-      ],
-      "link": "http://arxiv.org/abs/2612.11704v1",
-      "published": "2026-12-07T18:58:19Z",
-      "category": "cs.AI"
-    },
-    {
-      "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
-      "summary": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a tracer with a known owner. We follow teachers' natural mistakes through three routes …",
-      "authors": [
-        "Liang Yue",
-        "Lekai Chen",
-        "Alvaro Velasquez",
-        "et al."
-      ],
-      "link": "http://arxiv.org/abs/2612.11691v1",
-      "published": "2026-12-07T18:54:29Z",
-      "category": "cs.LG"
-    },
-    {
-      "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
-      "summary": "Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can overestimate performance when the model cannot rely on familiar table names and key v…",
-      "authors": [
-        "Arjun Rao",
-        "Nishant Gopinath"
-      ],
-      "link": "http://arxiv.org/abs/2612.11688v1",
-      "published": "2026-12-07T18:54:03Z",
-      "category": "cs.IR"
-    },
-    {
-      "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
-      "summary": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules that change every year. We present MedNav, which grounds larg…",
-      "authors": [
-        "Amir Aghdam",
-        "Shawn Bonk",
-        "Mahdi Alizadeh"
-      ],
-      "link": "http://arxiv.org/abs/2612.11687v1",
-      "published": "2026-12-07T18:53:35Z",
+      "link": "http://arxiv.org/abs/2612.13684v1",
+      "published": "2026-12-08T18:56:50Z",
       "category": "cs.CL"
     },
     {
-      "title": "BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack",
-      "summary": "Graph neural networks (GNNs) are widely deployed in high-stakes applications yet remain vulnerable to backdoor attacks that induce misclassification when a trigger is present. Early graph backdoor methods rely on both node attribute and topology modification yet overlook the stru…",
+      "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+      "summary": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects…",
       "authors": [
-        "Md Nabi Newaz Khan",
-        "Yu Bi"
-      ],
-      "link": "http://arxiv.org/abs/2612.11681v1",
-      "published": "2026-12-07T18:52:31Z",
-      "category": "cs.LG"
-    },
-    {
-      "title": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
-      "summary": "In a competitive market for AI models, should it be possible to substantially outperform the best single model at a given price simply by combining cheaper models already on the market? Motivated by the no-arbitrage principle underlying the efficient market hypothesis from financ…",
-      "authors": [
-        "Surbhi Goel",
-        "Meena Jagadeesan",
-        "Michael Kearns",
+        "Niladri Shekhar Dutt",
+        "Hyeonho Jeong",
+        "Niloy J. Mitra",
         "et al."
       ],
-      "link": "http://arxiv.org/abs/2612.11677v1",
-      "published": "2026-12-07T18:51:25Z",
+      "link": "http://arxiv.org/abs/2612.13678v1",
+      "published": "2026-12-08T18:55:21Z",
+      "category": "cs.CV"
+    },
+    {
+      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+      "summary": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent…",
+      "authors": [
+        "Yaoyin Zhang",
+        "Chongjun Tu",
+        "Zhibo Wang",
+        "et al."
+      ],
+      "link": "http://arxiv.org/abs/2612.13675v1",
+      "published": "2026-12-08T18:54:25Z",
       "category": "cs.AI"
     },
     {
-      "title": "Learning One Decision Tree Across Survival Prediction Horizons",
-      "summary": "Survival predictions are often reported at several future times, raising a practical question: can separate decision trees fitted at each prediction horizon be replaced by one small tree that uses the same subgroup definitions across horizons without substantially reducing predic…",
+      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+      "summary": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large langua…",
       "authors": [
-        "Pedro Chumpitaz-Flores",
-        "Oscar Miranda"
+        "Laurentiu-Georgian Vasilescu",
+        "Ritvik Gupta",
+        "Pavlos Andreadis"
       ],
-      "link": "http://arxiv.org/abs/2612.11676v1",
-      "published": "2026-12-07T18:50:59Z",
+      "link": "http://arxiv.org/abs/2612.13673v1",
+      "published": "2026-12-08T18:53:15Z",
       "category": "cs.LG"
     },
     {
-      "title": "HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models",
-      "summary": "Beyond scaling individual model capacity, we investigate scaling intelligence through learned organization, coordination, and collective adaptation. Multi-agent language model systems typically communicate by decoding internal representations into language and re-encoding the res…",
+      "title": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
+      "summary": "Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode information that the model does not necessarily output. We test this gap on the Corr2Cause…",
       "authors": [
-        "Omer Haq"
+        "Mina Mikhael"
       ],
-      "link": "http://arxiv.org/abs/2612.11675v1",
-      "published": "2026-12-07T18:50:24Z",
+      "link": "http://arxiv.org/abs/2612.13667v1",
+      "published": "2026-12-08T18:46:57Z",
       "category": "cs.LG"
+    },
+    {
+      "title": "Why Does Deep Learning Generalize? Coherent Fitting",
+      "summary": "Why do deep learning models memorize 100% random labels yet generalize on structured data? How do they avoid overfitting? We find a ratchet mechanism in which Cancellation Tension forces models to progress from simple, shared features to finer ones ahead of memorization--whereas …",
+      "authors": [
+        "Takuo Hamaguchi"
+      ],
+      "link": "http://arxiv.org/abs/2612.13660v1",
+      "published": "2026-12-08T18:41:26Z",
+      "category": "cs.LG"
+    },
+    {
+      "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
+      "summary": "Coordinated communication between cortical regions relies on white matter (WM) structural connectivity, which makes up half of human brain volume and is vital for understanding development, aging, and disease. Advances in diffusion MRI (dMRI) and tractography allow in vivo mappin…",
+      "authors": [
+        "Stephen Kiilu",
+        "Kimberly L. Ray",
+        "Austin J. Leigh",
+        "et al."
+      ],
+      "link": "http://arxiv.org/abs/2612.13658v1",
+      "published": "2026-12-08T18:40:24Z",
+      "category": "q-bio.NC"
+    },
+    {
+      "title": "Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders",
+      "summary": "Collider simulations jointly encode whether an event is signal or background, the physics parameters governing signal events, and the kinematics used to define the signal regions. Standard pipelines with machine learning treat these as separate problems: training a classifier for…",
+      "authors": [
+        "Yong Sheng Koay",
+        "Thorsten Glüsenkamp",
+        "Stefano Moretti",
+        "et al."
+      ],
+      "link": "http://arxiv.org/abs/2612.13657v1",
+      "published": "2026-12-08T18:38:55Z",
+      "category": "hep-ph"
+    },
+    {
+      "title": "When Early Offline Evaluation Rejects Better Conversion Models",
+      "summary": "Conversion-rate models are often compared offline on recent clicks whose conversions are still arriving. Such comparisons favor the model with lower average logits on the pending conversions. On Criteo data with 30-day labels, a network trained with a delayed-feedback loss had th…",
+      "authors": [
+        "Zhe Dong"
+      ],
+      "link": "http://arxiv.org/abs/2612.13650v1",
+      "published": "2026-12-08T18:35:04Z",
+      "category": "cs.LG"
+    },
+    {
+      "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
+      "summary": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains convention…",
+      "authors": [
+        "Sweta Jena",
+        "Shruthi Muthukumar",
+        "Adithya Casichetty Addepalli",
+        "et al."
+      ],
+      "link": "http://arxiv.org/abs/2612.13645v1",
+      "published": "2026-12-08T18:28:55Z",
+      "category": "cs.AI"
+    },
+    {
+      "title": "The $G$--Equivariant Gromov--Wasserstein distance",
+      "summary": "For $p\\in[1,\\infty]$, we introduce the $G$--Equivariant Gromov--Wasserstein distance on metric measure spaces with a continuous $G$--action of a fixed topological group $G$ and a $G$--invariant probability measure, by restricting the Gromov--Wasserstein problem to couplings invar…",
+      "authors": [
+        "Facundo Mémoli",
+        "Tom Needham",
+        "Trung Nghia Nguyen"
+      ],
+      "link": "http://arxiv.org/abs/2612.13644v1",
+      "published": "2026-12-08T18:28:40Z",
+      "category": "math.MG"
+    },
+    {
+      "title": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation",
+      "summary": "Recent advances in text-image-to-video (TI2V) generation have transformed unrealistic outputs into visually convincing videos. Existing benchmarks primarily assess visual quality, temporal consistency, and physical plausibility. However, industrial task fidelity, structural integ…",
+      "authors": [
+        "Donggang Li",
+        "Yifan Zhou",
+        "Peiyuan Zhang",
+        "et al."
+      ],
+      "link": "http://arxiv.org/abs/2612.13637v1",
+      "published": "2026-12-08T18:24:07Z",
+      "category": "cs.CV"
     }
   ]
 }

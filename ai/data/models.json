@@ -1,74 +1,74 @@
 {
-  "generated_at": "2026-12-09T01:06:53+00:00",
+  "generated_at": "2026-12-09T15:51:55+00:00",
   "items": [
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "downloads": 155467,
-      "likes": 7000,
+      "downloads": 185717,
+      "likes": 7330,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "unsloth/Qwen4-35B-A3B-GGUF",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-      "downloads": 17046819,
-      "likes": 2713,
+      "downloads": 19657794,
+      "likes": 2876,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "Amazon-FMR/Ergo",
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
-      "downloads": 31798,
-      "likes": 2734,
+      "downloads": 35188,
+      "likes": 2821,
       "pipeline_tag": "text-generation"
     },
     {
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "downloads": 4287411,
-      "likes": 1693,
+      "downloads": 5282855,
+      "likes": 1941,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "downloads": 951905,
-      "likes": 1054,
+      "downloads": 1597387,
+      "likes": 1187,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "baidu/Unlimited-SVG",
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
-      "downloads": 30993,
-      "likes": 2828,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "id": "thinkingmachines/Inkling-2-Mini",
-      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-      "downloads": 382728,
-      "likes": 4141,
+      "downloads": 33180,
+      "likes": 2912,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "CohereLabs/cohere-transcribe-2.0",
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-      "downloads": 3334,
-      "likes": 473,
+      "downloads": 10709,
+      "likes": 591,
       "pipeline_tag": "automatic-speech-recognition"
+    },
+    {
+      "id": "thinkingmachines/Inkling-2-Mini",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "downloads": 399778,
+      "likes": 4105,
+      "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "openbmb/MiniCPM5-15B-A2.5B",
       "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
-      "downloads": 22164,
-      "likes": 1040,
+      "downloads": 28078,
+      "likes": 1111,
       "pipeline_tag": "text-generation"
     },
     {
       "id": "google/medgemma-2-E4B-it",
       "url": "https://huggingface.co/google/medgemma-2-E4B-it",
-      "downloads": 6873,
-      "likes": 486,
+      "downloads": 8424,
+      "likes": 549,
       "pipeline_tag": "any-to-any"
     }
   ]

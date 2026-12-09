@@ -1,145 +1,151 @@
 {
-  "generated_at": "2026-12-08T03:56:56+00:00",
+  "generated_at": "2026-12-09T01:06:45+00:00",
   "items": [
     {
-      "title": "Stability-Guided Multi-Agent Deep Reinforcement Learning for Communication-Efficient and Safety-Constrained Consensus",
-      "summary": "Two key challenges in multi-agent deep reinforcement learning (MADRL) are achieving consensus and ensuring safe behavior, such as collision avoidance, throughout system operation. Consensus requires repeated local information exchange among neighboring agents, which can impose su…",
+      "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+      "summary": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against…",
       "authors": [
-        "Muhammad Ibrahim",
-        "Atefeh Termehchi",
-        "Ekram Hossain"
-      ],
-      "link": "http://arxiv.org/abs/2612.09235v1",
-      "published": "2026-12-05T23:14:17Z",
-      "category": "cs.LG"
-    },
-    {
-      "title": "ClimaSignal: A Multi-Platform Corpus and Multi-Task Framework for Climate and Extreme-Event Discourse",
-      "summary": "Online discourse surrounding climate and other extreme events evolves rapidly across platforms, creating a heterogeneous data environment in which models trained on static benchmarks may not retain their apparent performance. We introduce ClimaSignal, a multi-task transformer fra…",
-      "authors": [
-        "Pouya Shaeri",
-        "Yasaman Mohammadpour",
-        "Ariane Middel"
-      ],
-      "link": "http://arxiv.org/abs/2612.09233v1",
-      "published": "2026-12-05T23:12:39Z",
-      "category": "cs.CL"
-    },
-    {
-      "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
-      "summary": "The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable understanding of physical reality, methods that natively model and generate across…",
-      "authors": [
-        "Jason Toskov",
-        "Oriol Barbany",
-        "Rishubh Singh",
+        "Ananta R. Bhattarai",
+        "Helge Rhodin",
+        "Vladislav Golyanik",
         "et al."
       ],
-      "link": "http://arxiv.org/abs/2612.09231v1",
-      "published": "2026-12-05T22:58:43Z",
+      "link": "http://arxiv.org/abs/2612.11716v1",
+      "published": "2026-12-07T18:59:56Z",
       "category": "cs.CV"
     },
     {
-      "title": "Imperio Argentina no es un nombre de PER. An analysis of spans in Spanish NER datasets",
-      "summary": "Named entity recognition (NER) systems are usually compared by a single F1 score on a fixed test set. That score says little about what the test set asks of a system: how many test spans were already seen in training, whether they carry consistent labels, and whether new spans re…",
+      "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+      "summary": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligned w…",
       "authors": [
-        "Elena Alvarez-Mellado"
-      ],
-      "link": "http://arxiv.org/abs/2612.09226v1",
-      "published": "2026-12-05T22:48:34Z",
-      "category": "cs.CL"
-    },
-    {
-      "title": "An EHR foundation model for clinical decision-making in intensive care",
-      "summary": "Foundation models pretrained on large-scale electronic health records (EHRs) can leverage patients' medical histories to support a wide range of clinical decisions. However, many existing EHR foundation models are designed for sparse longitudinal records and are poorly suited to …",
-      "authors": [
-        "Xiao Yang",
-        "Xuejiao Zhao",
-        "Zhiqi Shen"
-      ],
-      "link": "http://arxiv.org/abs/2612.09222v1",
-      "published": "2026-12-05T22:37:43Z",
-      "category": "cs.LG"
-    },
-    {
-      "title": "TASC: Sparse Attention for Video Diffusion with User-Specified Speedup Targets",
-      "summary": "Diffusion Transformers (DiTs) enable high-quality video generation but incur substantial computational costs due to quadratic spatiotemporal attention, particularly at high resolutions and long video durations. Existing sparse attention methods reduce these costs by selectively c…",
-      "authors": [
-        "Hossein Entezari Zarch",
-        "Lingyi Liu",
-        "Binh Tang",
+        "Yujie Guo",
+        "Lingteng Qiu",
+        "Yihui Yang",
         "et al."
       ],
-      "link": "http://arxiv.org/abs/2612.09221v1",
-      "published": "2026-12-05T22:34:58Z",
+      "link": "http://arxiv.org/abs/2612.11717v1",
+      "published": "2026-12-07T18:59:56Z",
       "category": "cs.CV"
     },
     {
-      "title": "Rarity is Specificity: A Zipf Scaling Law of Context for Rare Words in Large Language Models",
-      "summary": "Rare words carry more context than frequent ones, but how much more, and how language models use it, has not been measured cleanly. Using bias-free collision estimators calibrated to read zero on shuffled text, we find a model-free Zipf law of context: a word's topical specificit…",
+      "title": "Action Decision Models for Computer Use",
+      "summary": "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and actor improvement. A teacher uses privileged lookahead to compare short continuat…",
       "authors": [
-        "Galen J. Wilkerson"
-      ],
-      "link": "http://arxiv.org/abs/2612.09209v1",
-      "published": "2026-12-05T22:04:01Z",
-      "category": "cs.CL"
-    },
-    {
-      "title": "MERLIN: A Benchmark for Adversarial Decision-Making under Imperfect Information",
-      "summary": "In this initial report, we introduce MERLIN, a reinforcement learning benchmark based on an adversarial, asymmetric, imperfect-information Anti-Submarine Warfare (ASW) wargame created by the British military. We describe the game and our implementation. Moreover, we train two bas…",
-      "authors": [
-        "Felix Rydell",
-        "Mika Cohen"
-      ],
-      "link": "http://arxiv.org/abs/2612.09207v1",
-      "published": "2026-12-05T22:02:04Z",
-      "category": "cs.LG"
-    },
-    {
-      "title": "Cache Prefetching for ML-Relevant DSP Kernels: A Trace-Driven Characterization",
-      "summary": "Similar prefetching performance need not require similar prefetch activity in CPU-executed computational kernels relevant to machine learning (ML). In a fixed, trace-driven matrix-multiplication pilot, L1D IPCP and Berti achieve 0.99799 and 0.99678 instructions per cycle (IPC), r…",
-      "authors": [
-        "Tushar Dhananjay Kale",
-        "Prathamesh Kanchan Redkar",
-        "Soma N. Ghosh",
+        "Zixian Ma",
+        "Piotr Teterwak",
+        "David An",
         "et al."
       ],
-      "link": "http://arxiv.org/abs/2612.09203v1",
-      "published": "2026-12-05T21:56:54Z",
-      "category": "cs.AR"
+      "link": "http://arxiv.org/abs/2612.11711v1",
+      "published": "2026-12-07T18:59:22Z",
+      "category": "cs.AI"
     },
     {
-      "title": "Marginal-Utility Gating: Context Engineering by Answer-Movement, Not Intrinsic Relevance",
-      "summary": "Retrieval-augmented generation helps large language models (LLMs) on some questions and hurts them on others, and it is rarely clear in advance which. We propose deciding whether to admit a passage by its marginal utility: whether it moves the answer (influence) and whether the m…",
+      "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+      "summary": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluat…",
       "authors": [
-        "Prashanth Kumar Murali"
-      ],
-      "link": "http://arxiv.org/abs/2612.09200v1",
-      "published": "2026-12-05T21:51:16Z",
-      "category": "cs.CL"
-    },
-    {
-      "title": "Outbidding and Outbluffing Elite Humans: Mastering Liar's Poker via Self-Play and Reinforcement Learning",
-      "summary": "AI researchers have long focused on poker-like games as a testbed for environments characterized by multi-player dynamics, imperfect information, and reasoning under uncertainty. While recent breakthroughs have matched elite human play at no-limit Texas hold'em (NLTH), the multi-…",
-      "authors": [
-        "Richard Dewey",
-        "János Botyánszki",
-        "Ciamac C. Moallemi",
+        "Shantanu Jaiswal",
+        "Mihir Prabhudesai",
+        "Nikash Bhardwaj",
         "et al."
       ],
-      "link": "http://arxiv.org/abs/2612.09196v1",
-      "published": "2026-12-05T21:46:27Z",
-      "category": "cs.LG"
-    },
-    {
-      "title": "Out of Sight, Out of Place: Colour Survives Occlusion in Video-Language Models, Location Does Not",
-      "summary": "When an object is hidden, humans remember both what it looks like and where it is. We ask whether video-language models (VLMs) do. In rendered scenes, a moving camera passes through a pose from which every object is hidden behind a block; while all objects are hidden, two of them…",
-      "authors": [
-        "Giulio Trovato",
-        "Cristian Sbrolli"
-      ],
-      "link": "http://arxiv.org/abs/2612.09192v1",
-      "published": "2026-12-05T21:39:31Z",
+      "link": "http://arxiv.org/abs/2612.11710v1",
+      "published": "2026-12-07T18:59:22Z",
       "category": "cs.CV"
+    },
+    {
+      "title": "Data-Aware Inductive Miner (Extended Version)",
+      "summary": "Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central task in this setting is process discovery, which aims at automatically synthesizing …",
+      "authors": [
+        "Margarida Ferreira",
+        "Inês Lynce",
+        "Ruben Martins",
+        "et al."
+      ],
+      "link": "http://arxiv.org/abs/2612.11704v1",
+      "published": "2026-12-07T18:58:19Z",
+      "category": "cs.AI"
+    },
+    {
+      "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+      "summary": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a tracer with a known owner. We follow teachers' natural mistakes through three routes …",
+      "authors": [
+        "Liang Yue",
+        "Lekai Chen",
+        "Alvaro Velasquez",
+        "et al."
+      ],
+      "link": "http://arxiv.org/abs/2612.11691v1",
+      "published": "2026-12-07T18:54:29Z",
+      "category": "cs.LG"
+    },
+    {
+      "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
+      "summary": "Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can overestimate performance when the model cannot rely on familiar table names and key v…",
+      "authors": [
+        "Arjun Rao",
+        "Nishant Gopinath"
+      ],
+      "link": "http://arxiv.org/abs/2612.11688v1",
+      "published": "2026-12-07T18:54:03Z",
+      "category": "cs.IR"
+    },
+    {
+      "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+      "summary": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules that change every year. We present MedNav, which grounds larg…",
+      "authors": [
+        "Amir Aghdam",
+        "Shawn Bonk",
+        "Mahdi Alizadeh"
+      ],
+      "link": "http://arxiv.org/abs/2612.11687v1",
+      "published": "2026-12-07T18:53:35Z",
+      "category": "cs.CL"
+    },
+    {
+      "title": "BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack",
+      "summary": "Graph neural networks (GNNs) are widely deployed in high-stakes applications yet remain vulnerable to backdoor attacks that induce misclassification when a trigger is present. Early graph backdoor methods rely on both node attribute and topology modification yet overlook the stru…",
+      "authors": [
+        "Md Nabi Newaz Khan",
+        "Yu Bi"
+      ],
+      "link": "http://arxiv.org/abs/2612.11681v1",
+      "published": "2026-12-07T18:52:31Z",
+      "category": "cs.LG"
+    },
+    {
+      "title": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
+      "summary": "In a competitive market for AI models, should it be possible to substantially outperform the best single model at a given price simply by combining cheaper models already on the market? Motivated by the no-arbitrage principle underlying the efficient market hypothesis from financ…",
+      "authors": [
+        "Surbhi Goel",
+        "Meena Jagadeesan",
+        "Michael Kearns",
+        "et al."
+      ],
+      "link": "http://arxiv.org/abs/2612.11677v1",
+      "published": "2026-12-07T18:51:25Z",
+      "category": "cs.AI"
+    },
+    {
+      "title": "Learning One Decision Tree Across Survival Prediction Horizons",
+      "summary": "Survival predictions are often reported at several future times, raising a practical question: can separate decision trees fitted at each prediction horizon be replaced by one small tree that uses the same subgroup definitions across horizons without substantially reducing predic…",
+      "authors": [
+        "Pedro Chumpitaz-Flores",
+        "Oscar Miranda"
+      ],
+      "link": "http://arxiv.org/abs/2612.11676v1",
+      "published": "2026-12-07T18:50:59Z",
+      "category": "cs.LG"
+    },
+    {
+      "title": "HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models",
+      "summary": "Beyond scaling individual model capacity, we investigate scaling intelligence through learned organization, coordination, and collective adaptation. Multi-agent language model systems typically communicate by decoding internal representations into language and re-encoding the res…",
+      "authors": [
+        "Omer Haq"
+      ],
+      "link": "http://arxiv.org/abs/2612.11675v1",
+      "published": "2026-12-07T18:50:24Z",
+      "category": "cs.LG"
     }
   ]
 }

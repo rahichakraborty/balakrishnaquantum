@@ -1,18 +1,18 @@
 {
   "last_updated": {
-    "date": "09 Dec 2026",
-    "time": "22:40 IST",
-    "iso": "2026-12-09T22:40:36.710714+00:00"
+    "date": "11 Dec 2026",
+    "time": "00:13 IST",
+    "iso": "2026-12-11T00:13:55.193577+00:00"
   },
   "overall": {
-    "emoji": "\ud83d\udfe1",
-    "bias": "Neutral",
-    "confidence": 47,
+    "emoji": "\ud83d\udd34",
+    "bias": "Mild Bearish",
+    "confidence": 36,
     "todays_trade": "Reduce Size",
     "preferred_asset": "ETH",
     "risk_level": "High",
     "risk_note": "Reduce Size",
-    "conviction": 47
+    "conviction": 36
   },
   "assets": {
     "BTC": {
@@ -20,7 +20,7 @@
       "bias": "Bearish",
       "confidence": 20,
       "support": 41334.39,
-      "resistance": 59745.44,
+      "resistance": 53677.15,
       "trade_plan": "Fade rallies while below resistance."
     },
     "ETH": {
@@ -28,36 +28,32 @@
       "bias": "Neutral",
       "confidence": 50,
       "support": 1280.62,
-      "resistance": 1676.21,
+      "resistance": 1635.44,
       "trade_plan": "Wait for confirmed breakout."
     }
   },
   "scores": {
     "macro": 50,
-    "flow": 90,
+    "flow": 26,
     "technical": 35,
-    "risk": 100
+    "risk": 89
   },
   "drivers": [
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Bitcoin reclaims $50K as markets await Fed rate decision"
+      "text": "Nasdaq steps up tokenization push with plans for 2027 stock trading venue"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Polymarket says secured funds and pledges top fundraising target"
+      "text": "US inflation holds at 3.7%, offers little relief for battered crypto markets"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Google researchers\u2019 Bitcoin quantum attack scenario needs up to 37 machines"
-    },
-    {
-      "emoji": "\u2705",
-      "text": "Bitcoin\u2019s race to PQAI: Will it upgrade in time?"
+      "text": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi"
+      "text": "Aptos Labs names new CTO to lead post-quantum push"
     },
     {
       "emoji": "\ud83d\udfe1",
@@ -65,11 +61,15 @@
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "AI anxiety and housing costs push young US adults toward speculation"
+      "text": "Ethereum Foundation sets first Kernel funding review for Q2 2027"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Dolomite\u2019s USD1 pool has less than a cent available for withdrawals"
     },
     {
       "emoji": "\ud83d\udd34",
-      "text": "Bitcoin\u2019s realized price fell for a month before crash to $40.8K"
+      "text": "US bill targets anonymous access to foreign AI hacking tools"
     }
   ],
   "events": [

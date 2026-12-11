@@ -1,153 +1,156 @@
 {
-  "generated_at": "2026-12-10T17:36:54+00:00",
+  "generated_at": "2026-12-11T18:56:55+00:00",
   "items": [
     {
-      "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
-      "summary": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trai…",
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after wh…",
       "authors": [
-        "Yunjae Won",
-        "Hyeonbin Hwang",
-        "Minjoon Seo",
+        "Kartik Narayan",
+        "Tian Cao",
+        "Zhen Yang",
         "et al."
       ],
-      "link": "http://arxiv.org/abs/2612.15491v1",
-      "published": "2026-12-09T18:59:52Z",
-      "category": "cs.LG"
-    },
-    {
-      "title": "On the science of autonomous research and discovery I",
-      "summary": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, …",
-      "authors": [
-        "Tianze Jiang",
-        "Dayal Singh Kalra",
-        "Dhruva Karkada",
-        "et al."
-      ],
-      "link": "http://arxiv.org/abs/2612.15488v1",
-      "published": "2026-12-09T18:59:03Z",
-      "category": "cs.AI"
-    },
-    {
-      "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
-      "summary": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with…",
-      "authors": [
-        "Congrong Xu",
-        "Siyuan Bian",
-        "Jun Gao"
-      ],
-      "link": "http://arxiv.org/abs/2612.15487v1",
-      "published": "2026-12-09T18:58:34Z",
+      "link": "http://arxiv.org/abs/2612.17347v1",
+      "published": "2026-12-10T18:59:59Z",
       "category": "cs.CV"
     },
     {
-      "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
-      "summary": "As the usage of artificial intelligence (AI) models grows, it becomes crucial to quantify and track their ensuing environmental impacts. The CLEER (Closed-model Latent Energy Estimation Range) methodology aims to estimate the energy consumption of closed AI models, expressed as a…",
+      "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+      "summary": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate w…",
       "authors": [
-        "Nidhal Jegham",
-        "Chan Young Koh",
-        "Boris Gamazaychikov",
+        "Md Haider Zama",
+        "David Romero",
+        "Salman Khan",
         "et al."
       ],
-      "link": "http://arxiv.org/abs/2612.15475v1",
-      "published": "2026-12-09T18:54:52Z",
+      "link": "http://arxiv.org/abs/2612.17344v1",
+      "published": "2026-12-10T18:59:55Z",
+      "category": "cs.CV"
+    },
+    {
+      "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+      "summary": "All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate the density, restricting simulations to small systems and short timescales. Mac…",
+      "authors": [
+        "Alejandro J. Garza",
+        "Duccio Malinverni",
+        "Nidhin Thomas",
+        "et al."
+      ],
+      "link": "http://arxiv.org/abs/2612.17340v1",
+      "published": "2026-12-10T18:59:51Z",
+      "category": "physics.chem-ph"
+    },
+    {
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction…",
+      "authors": [
+        "Cheng-De Fan",
+        "Mian-Heng Shan",
+        "Ming-Lun Lee",
+        "et al."
+      ],
+      "link": "http://arxiv.org/abs/2612.17336v1",
+      "published": "2026-12-10T18:59:33Z",
+      "category": "cs.CV"
+    },
+    {
+      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access.…",
+      "authors": [
+        "Jiacheng Zhu",
+        "Yuxiang Wei",
+        "Fred Zhang",
+        "et al."
+      ],
+      "link": "http://arxiv.org/abs/2612.17333v1",
+      "published": "2026-12-10T18:59:30Z",
       "category": "cs.AI"
     },
     {
-      "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
-      "summary": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines concatenate every past frame and thought …",
+      "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+      "summary": "Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival currency. Cognitively, there is a tax on all information we input, output, process…",
       "authors": [
-        "Xvyuan Liu",
-        "Honglin Zhang",
-        "Zhiheng Zheng",
+        "Nataliya Kosmyna",
+        "Eugene Hauptmann",
+        "Diane Balallo",
         "et al."
       ],
-      "link": "http://arxiv.org/abs/2612.15470v1",
-      "published": "2026-12-09T18:51:44Z",
+      "link": "http://arxiv.org/abs/2612.17326v1",
+      "published": "2026-12-10T18:58:48Z",
+      "category": "cs.HC"
+    },
+    {
+      "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+      "summary": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to \"rinse the test tube,\" but not that water enters only beneath the running spout or that a f…",
+      "authors": [
+        "Jieneng Chen",
+        "Ruihong Shen",
+        "Chengxin Qian",
+        "et al."
+      ],
+      "link": "http://arxiv.org/abs/2612.17324v1",
+      "published": "2026-12-10T18:58:45Z",
       "category": "cs.RO"
     },
     {
-      "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
-      "summary": "Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-intensive tasks. Recent looped architectures realize this paradigm by recurrently applying the same stack of Transformer layers before generating each token, dec…",
+      "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
+      "summary": "We study the problem of multi-objective layout optimization for automated warehouses, where hundreds to thousands of robots are coordinated to transport packages from one location to another. Previous works have attempted to optimize the system throughput of warehouses by optimiz…",
       "authors": [
-        "Yongjun He",
-        "Boran Han",
-        "Annan Yu",
+        "Yulun Zhang",
+        "Ren-jian Wang",
+        "Zixiang Jiang",
         "et al."
       ],
-      "link": "http://arxiv.org/abs/2612.15467v1",
-      "published": "2026-12-09T18:50:22Z",
-      "category": "cs.LG"
+      "link": "http://arxiv.org/abs/2612.17322v1",
+      "published": "2026-12-10T18:58:23Z",
+      "category": "cs.RO"
     },
     {
-      "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
-      "summary": "AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable these breakthroughs also enable increasingly sophisticated hacks. Consider the recent candidate proof of the Riemann Hypothesis by Levent Alpöge and Claude: 17 mill…",
+      "title": "A reliable AI-powered Kaplan-Meier estimator",
+      "summary": "A major failure mode for clinical trials is enrolling too few patients to draw meaningful conclusions, particularly when the outcome of interest is an event time---the duration of time until some adverse event, such as a cardiac event or cancer progression---which we may not obse…",
       "authors": [
-        "Hongzhou Lin",
-        "Mikhail Belkin"
-      ],
-      "link": "http://arxiv.org/abs/2612.15466v1",
-      "published": "2026-12-09T18:50:10Z",
-      "category": "cs.AI"
-    },
-    {
-      "title": "Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection",
-      "summary": "Similarity search includes pairwise distance computation followed by top candidate selection, is critical in any classification tasks spanning classical machine learning to advanced large language model. In this work, we present an energy efficient, fast and scalable time-domain …",
-      "authors": [
-        "Md Mizanur Rahaman Nayan",
-        "Azad J Naeemi"
-      ],
-      "link": "http://arxiv.org/abs/2612.15449v1",
-      "published": "2026-12-09T18:43:20Z",
-      "category": "cs.LG"
-    },
-    {
-      "title": "Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization",
-      "summary": "Pretrained optimizers have shown promise in learning reusable search strategies across black-box optimization problems. However, existing pretrained optimizers primarily address unconstrained problems, while learning-based approaches to constrained multi-objective optimization pr…",
-      "authors": [
-        "Weibo Gao",
-        "Xingyu Wu",
-        "Kay Chen Tan"
-      ],
-      "link": "http://arxiv.org/abs/2612.15448v1",
-      "published": "2026-12-09T18:42:44Z",
-      "category": "cs.LG"
-    },
-    {
-      "title": "Training LLMs to Guide Research by Studying AI Research Papers",
-      "summary": "Training language models to make progress on open-ended research problems is difficult because useful feedback is hard to predictably attribute to individual research decisions, such as proposing an idea, developing a method, or designing an experiment. Directly specifying reward…",
-      "authors": [
-        "Yuxiao Qu",
-        "David Acuna",
-        "Jan Kautz",
+        "Rebecca Farina",
+        "Allen Goodman",
+        "Nikita Makarov",
         "et al."
       ],
-      "link": "http://arxiv.org/abs/2612.15445v1",
-      "published": "2026-12-09T18:40:59Z",
-      "category": "cs.AI"
+      "link": "http://arxiv.org/abs/2612.17321v1",
+      "published": "2026-12-10T18:58:07Z",
+      "category": "stat.ML"
     },
     {
-      "title": "Can Language Models Learn from Failures Alone at Test Time?",
-      "summary": "Test-time training (TTT), where language models (LMs) undergo parameter updates during inference, has emerged as a promising approach for adapting LMs to individual problems. Prior work on problem-specific TTT often operates in hill-climbing settings, where candidate solutions ca…",
+      "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+      "summary": "On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task. It has been reported to match or outperform reinforcement learning with veri…",
       "authors": [
-        "Songtao Wang",
-        "Quang Hieu Pham",
-        "Xi Ye"
+        "Tommaso Green",
+        "Ava Batchkala",
+        "Henry Conklin",
+        "et al."
       ],
-      "link": "http://arxiv.org/abs/2612.15433v1",
-      "published": "2026-12-09T18:33:24Z",
+      "link": "http://arxiv.org/abs/2612.17319v1",
+      "published": "2026-12-10T18:57:36Z",
       "category": "cs.LG"
     },
     {
-      "title": "$π^2$-Flow: Analyzing and Improving $π$-Flow",
-      "summary": "Few-step distillation of diffusion models is widely performed with distribution matching distillation (DMD), which achieves high visual quality at the cost of sample diversity. Recently, $π$-Flow has emerged as a promising alternative that preserves diversity by training a veloci…",
+      "title": "Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need",
+      "summary": "Backward-differentiable beam dynamics simulations compute gradients with respect to many beam and lattice parameters at a computational cost that does not grow with the number of parameters, which makes them attractive for inverse problems and digital twins of particle accelerato…",
       "authors": [
-        "Yong-Hyun Park",
-        "Guande He",
-        "Jiatao Gu",
-        "et al."
+        "Axel Huebl",
+        "Chad E. Mitchell"
       ],
-      "link": "http://arxiv.org/abs/2612.15428v1",
-      "published": "2026-12-09T18:29:36Z",
+      "link": "http://arxiv.org/abs/2612.17314v1",
+      "published": "2026-12-10T18:56:30Z",
+      "category": "physics.acc-ph"
+    },
+    {
+      "title": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
+      "summary": "Domain-incremental learning (DIL) requires adapting to sequential domains without catastrophic forgetting or access to domain identities at inference. We propose ScePA, a rehearsal-free framework that integrates spherical prototype-based domain routing with parameter-efficient co…",
+      "authors": [
+        "Soham Lahiri",
+        "Bikash Santra"
+      ],
+      "link": "http://arxiv.org/abs/2612.17312v1",
+      "published": "2026-12-10T18:56:02Z",
       "category": "cs.CV"
     }
   ]

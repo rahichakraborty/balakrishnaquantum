@@ -1,4 +1,95 @@
 {
-  "generated_at": "2026-12-10T17:36:58+00:00",
-  "items": []
+  "generated_at": "2026-12-11T18:57:01+00:00",
+  "items": [
+    {
+      "name": "affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "url": "https://github.com/affaan-m/ECC",
+      "stars": 321269,
+      "language": "JavaScript",
+      "updated_at": "2026-12-10T04:25:46Z",
+      "avatar_url": "https://avatars.githubusercontent.com/u/124439313?v=4"
+    },
+    {
+      "name": "deepseek-ai/deepseek-harness",
+      "description": "DeepSeek Harness: Everything is a Plugin.",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "stars": 293529,
+      "language": "TypeScript",
+      "updated_at": "2026-12-11T13:38:09Z",
+      "avatar_url": "https://avatars.githubusercontent.com/u/148330874?v=4"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "stars": 270647,
+      "language": "Python",
+      "updated_at": "2026-12-11T18:56:30Z",
+      "avatar_url": "https://avatars.githubusercontent.com/u/134168893?v=4"
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "stars": 219387,
+      "language": "TypeScript",
+      "updated_at": "2026-12-11T18:49:14Z",
+      "avatar_url": "https://avatars.githubusercontent.com/u/135057108?v=4"
+    },
+    {
+      "name": "DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "stars": 209166,
+      "language": "JavaScript",
+      "updated_at": "2026-12-11T16:02:30Z",
+      "avatar_url": "https://avatars.githubusercontent.com/u/137048761?v=4"
+    },
+    {
+      "name": "tensorflow/tensorflow",
+      "description": "An Open Source Machine Learning Framework for Everyone",
+      "url": "https://github.com/tensorflow/tensorflow",
+      "stars": 201395,
+      "language": "C++",
+      "updated_at": "2026-12-11T18:53:09Z",
+      "avatar_url": "https://avatars.githubusercontent.com/u/15658638?v=4"
+    },
+    {
+      "name": "ollama/ollama",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "url": "https://github.com/ollama/ollama",
+      "stars": 189947,
+      "language": "Go",
+      "updated_at": "2026-12-11T18:56:17Z",
+      "avatar_url": "https://avatars.githubusercontent.com/u/151674099?v=4"
+    },
+    {
+      "name": "Significant-Gravitas/AutoGPT",
+      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "stars": 188449,
+      "language": "Python",
+      "updated_at": "2026-12-11T18:54:41Z",
+      "avatar_url": "https://avatars.githubusercontent.com/u/130738209?v=4"
+    },
+    {
+      "name": "f/prompts.chat",
+      "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "url": "https://github.com/f/prompts.chat",
+      "stars": 179851,
+      "language": "MDX",
+      "updated_at": "2026-12-11T15:22:07Z",
+      "avatar_url": "https://avatars.githubusercontent.com/u/196477?v=4"
+    },
+    {
+      "name": "stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "url": "https://github.com/stablyai/orca",
+      "stars": 175497,
+      "language": "TypeScript",
+      "updated_at": "2026-12-11T18:56:49Z",
+      "avatar_url": "https://avatars.githubusercontent.com/u/127256420?v=4"
+    }
+  ]
 }

@@ -1,75 +1,75 @@
 {
   "last_updated": {
-    "date": "12 Dec 2026",
-    "time": "01:27 IST",
-    "iso": "2026-12-12T01:27:48.495102+00:00"
+    "date": "13 Dec 2026",
+    "time": "00:14 IST",
+    "iso": "2026-12-13T00:14:17.213634+00:00"
   },
   "overall": {
     "emoji": "\ud83d\udfe1",
     "bias": "Neutral",
-    "confidence": 48,
+    "confidence": 49,
     "todays_trade": "Wait For Confirmation",
-    "preferred_asset": "BTC",
-    "risk_level": "Medium",
-    "risk_note": "Watch Headlines",
-    "conviction": 48
+    "preferred_asset": "ETH",
+    "risk_level": "Low",
+    "risk_note": "Normal Conditions",
+    "conviction": 49
   },
   "assets": {
     "BTC": {
       "name": "Bitcoin",
-      "bias": "Neutral",
-      "confidence": 50,
-      "support": 41334.39,
+      "bias": "Bearish",
+      "confidence": 20,
+      "support": 42902.1,
       "resistance": 50893.7,
-      "trade_plan": "Wait for confirmed breakout."
+      "trade_plan": "Fade rallies while below resistance."
     },
     "ETH": {
       "name": "Ethereum",
       "bias": "Neutral",
       "confidence": 50,
-      "support": 1280.62,
-      "resistance": 1546.59,
+      "support": 1311.48,
+      "resistance": 1526.63,
       "trade_plan": "Wait for confirmed breakout."
     }
   },
   "scores": {
     "macro": 48,
-    "flow": 40,
-    "technical": 50,
-    "risk": 43
+    "flow": 57,
+    "technical": 35,
+    "risk": 34
   },
   "drivers": [
-    {
-      "emoji": "\ud83d\udfe1",
-      "text": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound"
-    },
-    {
-      "emoji": "\ud83d\udfe1",
-      "text": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook"
-    },
     {
       "emoji": "\ud83d\udfe1",
       "text": "Here\u2019s what happened in crypto today"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Robinhood event contracts increase 117% as crypto trading volume nearly halves"
+      "text": "Coinbase chief Armstrong says crypto will become preferred currency of AI"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Zcash testnet adds post-quantum addresses, freezes Sapling deposits"
+      "text": "Scaramucci says Bitcoin\u2019s price may drop into the low-$30,000 range: Report"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Ledger says Bitcoin Taproot flaw was patched in November"
+      "text": "ECB considering adaptable digital euro protected by \u2018cryptoagility,\u2019 report says"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "THORChain proposal offers nodes a way to turn away illicit funds"
+      "text": "US lawmaker moves to block CFTC\u2019s prediction market framework"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Blockchain.com among first crypto exchanges registered by Nigerian SEC"
+      "text": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Ledger finds 7 more apps affected by private key vulnerability"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound"
     }
   ],
   "events": [

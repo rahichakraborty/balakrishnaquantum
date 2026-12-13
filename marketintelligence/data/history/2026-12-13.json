@@ -1,25 +1,25 @@
 {
   "last_updated": {
     "date": "13 Dec 2026",
-    "time": "00:14 IST",
-    "iso": "2026-12-13T00:14:17.213634+00:00"
+    "time": "23:43 IST",
+    "iso": "2026-12-13T23:43:19.013827+00:00"
   },
   "overall": {
     "emoji": "\ud83d\udfe1",
     "bias": "Neutral",
-    "confidence": 49,
+    "confidence": 46,
     "todays_trade": "Wait For Confirmation",
     "preferred_asset": "ETH",
     "risk_level": "Low",
     "risk_note": "Normal Conditions",
-    "conviction": 49
+    "conviction": 46
   },
   "assets": {
     "BTC": {
       "name": "Bitcoin",
       "bias": "Bearish",
       "confidence": 20,
-      "support": 42902.1,
+      "support": 45689.58,
       "resistance": 50893.7,
       "trade_plan": "Fade rallies while below resistance."
     },
@@ -27,21 +27,33 @@
       "name": "Ethereum",
       "bias": "Neutral",
       "confidence": 50,
-      "support": 1311.48,
+      "support": 1409.11,
       "resistance": 1526.63,
       "trade_plan": "Wait for confirmed breakout."
     }
   },
   "scores": {
-    "macro": 48,
-    "flow": 57,
+    "macro": 38,
+    "flow": 53,
     "technical": 35,
-    "risk": 34
+    "risk": 21
   },
   "drivers": [
     {
       "emoji": "\ud83d\udfe1",
       "text": "Here\u2019s what happened in crypto today"
+    },
+    {
+      "emoji": "\ud83d\udd34",
+      "text": "Sports betting reportedly linked to increases in US bankruptcy, suicide"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20"
+    },
+    {
+      "emoji": "\ud83d\udd34",
+      "text": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit"
     },
     {
       "emoji": "\ud83d\udfe1",
@@ -58,18 +70,6 @@
     {
       "emoji": "\ud83d\udfe1",
       "text": "US lawmaker moves to block CFTC\u2019s prediction market framework"
-    },
-    {
-      "emoji": "\ud83d\udfe1",
-      "text": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network"
-    },
-    {
-      "emoji": "\ud83d\udfe1",
-      "text": "Ledger finds 7 more apps affected by private key vulnerability"
-    },
-    {
-      "emoji": "\ud83d\udfe1",
-      "text": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound"
     }
   ],
   "events": [
@@ -86,7 +86,7 @@
     "Open Interest": "green",
     "Fear & Greed": "yellow",
     "Macro": "green",
-    "News": "yellow",
+    "News": "red",
     "Risk": "green"
   }
 }

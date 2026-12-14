@@ -1,18 +1,18 @@
 {
   "last_updated": {
-    "date": "13 Dec 2026",
-    "time": "23:43 IST",
-    "iso": "2026-12-13T23:43:19.013827+00:00"
+    "date": "15 Dec 2026",
+    "time": "01:22 IST",
+    "iso": "2026-12-15T01:22:49.795259+00:00"
   },
   "overall": {
-    "emoji": "\ud83d\udfe1",
-    "bias": "Neutral",
-    "confidence": 46,
+    "emoji": "\ud83d\udd34",
+    "bias": "Mild Bearish",
+    "confidence": 41,
     "todays_trade": "Wait For Confirmation",
     "preferred_asset": "ETH",
-    "risk_level": "Low",
-    "risk_note": "Normal Conditions",
-    "conviction": 46
+    "risk_level": "Medium",
+    "risk_note": "Watch Headlines",
+    "conviction": 41
   },
   "assets": {
     "BTC": {
@@ -27,49 +27,49 @@
       "name": "Ethereum",
       "bias": "Neutral",
       "confidence": 50,
-      "support": 1409.11,
-      "resistance": 1526.63,
+      "support": null,
+      "resistance": null,
       "trade_plan": "Wait for confirmed breakout."
     }
   },
   "scores": {
-    "macro": 38,
-    "flow": 53,
+    "macro": 42,
+    "flow": 39,
     "technical": 35,
-    "risk": 21
+    "risk": 48
   },
   "drivers": [
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Here\u2019s what happened in crypto today"
+      "text": "Drift\u2019s $150M recovery plan falls apart as successor exchange shuts down"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "UK launches inquiry into stablecoins, digital pound and tokenization"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Vitalik Buterin floats 2-day window to cancel crypto transfers"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Bitwise lines up 10 crypto ETPs for Italy\u2019s retail market"
     },
     {
       "emoji": "\ud83d\udd34",
-      "text": "Sports betting reportedly linked to increases in US bankruptcy, suicide"
+      "text": "Japan\u2019s SBI and Upbit\u2019s banking partner eye cross-border stablecoin payments"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20"
-    },
-    {
-      "emoji": "\ud83d\udd34",
-      "text": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit"
-    },
-    {
-      "emoji": "\ud83d\udfe1",
-      "text": "Coinbase chief Armstrong says crypto will become preferred currency of AI"
-    },
-    {
-      "emoji": "\ud83d\udfe1",
-      "text": "Scaramucci says Bitcoin\u2019s price may drop into the low-$30,000 range: Report"
-    },
-    {
-      "emoji": "\ud83d\udfe1",
-      "text": "ECB considering adaptable digital euro protected by \u2018cryptoagility,\u2019 report says"
-    },
-    {
-      "emoji": "\ud83d\udfe1",
-      "text": "US lawmaker moves to block CFTC\u2019s prediction market framework"
+      "text": "Worst December in 13 years? Three things to know in Bitcoin this week"
     }
   ],
   "events": [
@@ -86,7 +86,7 @@
     "Open Interest": "green",
     "Fear & Greed": "yellow",
     "Macro": "green",
-    "News": "red",
+    "News": "yellow",
     "Risk": "green"
   }
 }

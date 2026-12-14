@@ -1,0 +1,92 @@
+{
+  "last_updated": {
+    "date": "15 Dec 2026",
+    "time": "01:22 IST",
+    "iso": "2026-12-15T01:22:49.795259+00:00"
+  },
+  "overall": {
+    "emoji": "\ud83d\udd34",
+    "bias": "Mild Bearish",
+    "confidence": 41,
+    "todays_trade": "Wait For Confirmation",
+    "preferred_asset": "ETH",
+    "risk_level": "Medium",
+    "risk_note": "Watch Headlines",
+    "conviction": 41
+  },
+  "assets": {
+    "BTC": {
+      "name": "Bitcoin",
+      "bias": "Bearish",
+      "confidence": 20,
+      "support": 45689.58,
+      "resistance": 50893.7,
+      "trade_plan": "Fade rallies while below resistance."
+    },
+    "ETH": {
+      "name": "Ethereum",
+      "bias": "Neutral",
+      "confidence": 50,
+      "support": null,
+      "resistance": null,
+      "trade_plan": "Wait for confirmed breakout."
+    }
+  },
+  "scores": {
+    "macro": 42,
+    "flow": 39,
+    "technical": 35,
+    "risk": 48
+  },
+  "drivers": [
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Drift\u2019s $150M recovery plan falls apart as successor exchange shuts down"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "UK launches inquiry into stablecoins, digital pound and tokenization"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Vitalik Buterin floats 2-day window to cancel crypto transfers"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Bitwise lines up 10 crypto ETPs for Italy\u2019s retail market"
+    },
+    {
+      "emoji": "\ud83d\udd34",
+      "text": "Japan\u2019s SBI and Upbit\u2019s banking partner eye cross-border stablecoin payments"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Worst December in 13 years? Three things to know in Bitcoin this week"
+    }
+  ],
+  "events": [
+    {
+      "label": "CLARITY Act",
+      "when": "Awaiting Senate",
+      "raw_days": null,
+      "note": "Digital Asset Market CLARITY Act - Senate vote pending, targeting before Aug 10 recess"
+    }
+  ],
+  "checklist": {
+    "ETF": "green",
+    "Funding": "green",
+    "Open Interest": "green",
+    "Fear & Greed": "yellow",
+    "Macro": "green",
+    "News": "yellow",
+    "Risk": "green"
+  }
+}

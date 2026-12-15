@@ -1,75 +1,75 @@
 {
   "last_updated": {
-    "date": "15 Dec 2026",
-    "time": "01:22 IST",
-    "iso": "2026-12-15T01:22:49.795259+00:00"
+    "date": "16 Dec 2026",
+    "time": "05:08 IST",
+    "iso": "2026-12-16T05:08:15.899745+00:00"
   },
   "overall": {
-    "emoji": "\ud83d\udd34",
-    "bias": "Mild Bearish",
-    "confidence": 41,
+    "emoji": "\ud83d\udfe1",
+    "bias": "Neutral",
+    "confidence": 47,
     "todays_trade": "Wait For Confirmation",
-    "preferred_asset": "ETH",
+    "preferred_asset": "BTC",
     "risk_level": "Medium",
     "risk_note": "Watch Headlines",
-    "conviction": 41
+    "conviction": 47
   },
   "assets": {
     "BTC": {
       "name": "Bitcoin",
-      "bias": "Bearish",
-      "confidence": 20,
-      "support": 45689.58,
+      "bias": "Neutral",
+      "confidence": 50,
+      "support": 43685.0,
       "resistance": 50893.7,
-      "trade_plan": "Fade rallies while below resistance."
+      "trade_plan": "Wait for confirmed breakout."
     },
     "ETH": {
       "name": "Ethereum",
       "bias": "Neutral",
       "confidence": 50,
-      "support": null,
-      "resistance": null,
+      "support": 1356.42,
+      "resistance": 1526.63,
       "trade_plan": "Wait for confirmed breakout."
     }
   },
   "scores": {
     "macro": 42,
-    "flow": 39,
-    "technical": 35,
-    "risk": 48
+    "flow": 41,
+    "technical": 50,
+    "risk": 40
   },
   "drivers": [
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Drift\u2019s $150M recovery plan falls apart as successor exchange shuts down"
+      "text": "Here\u2019s what happened in crypto today"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks"
+      "text": "Bitcoin dormant for 15 years moves at record pace: Galaxy"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B"
+      "text": "WisdomTree secures SEC relief for tokenized ETF shares"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "UK launches inquiry into stablecoins, digital pound and tokenization"
-    },
-    {
-      "emoji": "\ud83d\udfe1",
-      "text": "Vitalik Buterin floats 2-day window to cancel crypto transfers"
-    },
-    {
-      "emoji": "\ud83d\udfe1",
-      "text": "Bitwise lines up 10 crypto ETPs for Italy\u2019s retail market"
+      "text": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue"
     },
     {
       "emoji": "\ud83d\udd34",
-      "text": "Japan\u2019s SBI and Upbit\u2019s banking partner eye cross-border stablecoin payments"
+      "text": "Bank of England lays out final terms for sterling stablecoins"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Worst December in 13 years? Three things to know in Bitcoin this week"
+      "text": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "US stablecoin rules could push Circle and SoFi toward Treasurys"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "US producer prices fall less than expected as Bitcoin slides to $44K"
     }
   ],
   "events": [

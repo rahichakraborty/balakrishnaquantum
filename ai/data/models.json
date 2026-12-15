@@ -1,75 +1,75 @@
 {
-  "generated_at": "2026-12-14T18:22:10+00:00",
+  "generated_at": "2026-12-15T22:32:29+00:00",
   "items": [
-    {
-      "id": "Qwen/Qwen4-35B-A3B",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "downloads": 313071,
-      "likes": 9506,
-      "pipeline_tag": "image-text-to-text"
-    },
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "downloads": 0,
-      "likes": 1583,
+      "downloads": 22018,
+      "likes": 2806,
       "pipeline_tag": "image-text-to-text"
     },
     {
-      "id": "unsloth/Qwen4-35B-A3B-GGUF",
-      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-      "downloads": 30442817,
-      "likes": 3828,
+      "id": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "downloads": 331870,
+      "likes": 9904,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "downloads": 11152849,
-      "likes": 3556,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "downloads": 4500767,
-      "likes": 2135,
+      "downloads": 12116254,
+      "likes": 3820,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "ideogram-ai/Ideogram-4.6-dev",
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-      "downloads": 7358,
-      "likes": 1065,
+      "downloads": 7989,
+      "likes": 1188,
       "pipeline_tag": "image-to-image"
     },
     {
-      "id": "Nanbeige/Nanbeige4.3-3B",
-      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-      "downloads": 12974,
-      "likes": 1483,
-      "pipeline_tag": "text-generation"
+      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "downloads": 4766974,
+      "likes": 2256,
+      "pipeline_tag": "image-text-to-text"
     },
     {
-      "id": "CohereLabs/cohere-transcribe-2.0",
-      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-      "downloads": 29947,
-      "likes": 1000,
-      "pipeline_tag": "automatic-speech-recognition"
+      "id": "unsloth/Qwen4-35B-A3B-GGUF",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "downloads": 31858394,
+      "likes": 4001,
+      "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "ACE-Music/ACE-Music-V1-Flash",
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-      "downloads": 5367,
-      "likes": 681,
+      "downloads": 6745,
+      "likes": 849,
       "pipeline_tag": "text-to-audio"
+    },
+    {
+      "id": "Nanbeige/Nanbeige4.3-3B",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+      "downloads": 14787,
+      "likes": 1572,
+      "pipeline_tag": "text-generation"
     },
     {
       "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
-      "downloads": 352488,
-      "likes": 865,
+      "downloads": 384341,
+      "likes": 1017,
       "pipeline_tag": "image-to-image"
+    },
+    {
+      "id": "ukisai/Swift-Qwen4-35B-A3B",
+      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+      "downloads": 4050,
+      "likes": 555,
+      "pipeline_tag": "image-text-to-text"
     }
   ]
 }

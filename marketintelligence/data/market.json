@@ -1,42 +1,42 @@
 {
   "last_updated": {
     "date": "16 Dec 2026",
-    "time": "05:08 IST",
-    "iso": "2026-12-16T05:08:15.899745+00:00"
+    "time": "20:13 IST",
+    "iso": "2026-12-16T20:13:54.452072+00:00"
   },
   "overall": {
-    "emoji": "\ud83d\udfe1",
-    "bias": "Neutral",
-    "confidence": 47,
+    "emoji": "\ud83d\udd34",
+    "bias": "Mild Bearish",
+    "confidence": 42,
     "todays_trade": "Wait For Confirmation",
-    "preferred_asset": "BTC",
+    "preferred_asset": "ETH",
     "risk_level": "Medium",
     "risk_note": "Watch Headlines",
-    "conviction": 47
+    "conviction": 42
   },
   "assets": {
     "BTC": {
       "name": "Bitcoin",
-      "bias": "Neutral",
-      "confidence": 50,
-      "support": 43685.0,
+      "bias": "Bearish",
+      "confidence": 20,
+      "support": 43487.24,
       "resistance": 50893.7,
-      "trade_plan": "Wait for confirmed breakout."
+      "trade_plan": "Fade rallies while below resistance."
     },
     "ETH": {
       "name": "Ethereum",
       "bias": "Neutral",
       "confidence": 50,
-      "support": 1356.42,
+      "support": 1341.85,
       "resistance": 1526.63,
       "trade_plan": "Wait for confirmed breakout."
     }
   },
   "scores": {
-    "macro": 42,
-    "flow": 41,
-    "technical": 50,
-    "risk": 40
+    "macro": 52,
+    "flow": 34,
+    "technical": 35,
+    "risk": 63
   },
   "drivers": [
     {
@@ -45,31 +45,31 @@
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Bitcoin dormant for 15 years moves at record pace: Galaxy"
+      "text": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "WisdomTree secures SEC relief for tokenized ETF shares"
+      "text": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat"
+    },
+    {
+      "emoji": "\u2705",
+      "text": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue"
-    },
-    {
-      "emoji": "\ud83d\udd34",
-      "text": "Bank of England lays out final terms for sterling stablecoins"
+      "text": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal"
+      "text": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "US stablecoin rules could push Circle and SoFi toward Treasurys"
+      "text": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "US producer prices fall less than expected as Bitcoin slides to $44K"
+      "text": "Crypto insurers could scrutinize post-quantum plans at next renewals"
     }
   ],
   "events": [

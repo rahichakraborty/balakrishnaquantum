@@ -1,75 +1,75 @@
 {
-  "generated_at": "2026-12-16T22:28:30+00:00",
+  "generated_at": "2026-12-17T09:10:20+00:00",
   "items": [
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "downloads": 44508,
-      "likes": 3228,
+      "likes": 3386,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "downloads": 355962,
-      "likes": 10153,
+      "likes": 10251,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "downloads": 13017502,
-      "likes": 4010,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "downloads": 5044120,
-      "likes": 2355,
+      "likes": 4089,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "ACE-Music/ACE-Music-V1-Flash",
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "downloads": 7849,
-      "likes": 961,
+      "likes": 1019,
       "pipeline_tag": "text-to-audio"
     },
     {
-      "id": "ideogram-ai/Ideogram-4.6-dev",
-      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-      "downloads": 8624,
-      "likes": 1294,
-      "pipeline_tag": "image-to-image"
+      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "downloads": 5044120,
+      "likes": 2395,
+      "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "unsloth/Qwen4-35B-A3B-GGUF",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
       "downloads": 33426285,
-      "likes": 4124,
+      "likes": 4168,
       "pipeline_tag": "image-text-to-text"
+    },
+    {
+      "id": "ideogram-ai/Ideogram-4.6-dev",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "downloads": 8624,
+      "likes": 1322,
+      "pipeline_tag": "image-to-image"
     },
     {
       "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
       "downloads": 409761,
-      "likes": 1122,
+      "likes": 1167,
       "pipeline_tag": "image-to-image"
     },
     {
       "id": "ukisai/Swift-Qwen4-35B-A3B",
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "downloads": 4901,
-      "likes": 618,
+      "likes": 637,
       "pipeline_tag": "image-text-to-text"
     },
     {
-      "id": "Nanbeige/Nanbeige4.3-3B",
-      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-      "downloads": 16770,
-      "likes": 1641,
-      "pipeline_tag": "text-generation"
+      "id": "SteelmanLabs/Dexter-1-0.8B",
+      "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+      "downloads": 2962,
+      "likes": 582,
+      "pipeline_tag": "robotics"
     }
   ]
 }

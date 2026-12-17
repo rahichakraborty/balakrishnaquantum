@@ -1,0 +1,92 @@
+{
+  "last_updated": {
+    "date": "17 Dec 2026",
+    "time": "15:48 IST",
+    "iso": "2026-12-17T15:48:11.651313+00:00"
+  },
+  "overall": {
+    "emoji": "\ud83d\udfe1",
+    "bias": "Neutral",
+    "confidence": 49,
+    "todays_trade": "Wait For Confirmation",
+    "preferred_asset": "ETH",
+    "risk_level": "Medium",
+    "risk_note": "Watch Headlines",
+    "conviction": 49
+  },
+  "assets": {
+    "BTC": {
+      "name": "Bitcoin",
+      "bias": "Bearish",
+      "confidence": 20,
+      "support": 42667.42,
+      "resistance": 48627.37,
+      "trade_plan": "Fade rallies while below resistance."
+    },
+    "ETH": {
+      "name": "Ethereum",
+      "bias": "Neutral",
+      "confidence": 50,
+      "support": 1310.26,
+      "resistance": 1492.44,
+      "trade_plan": "Wait for confirmed breakout."
+    }
+  },
+  "scores": {
+    "macro": 52,
+    "flow": 64,
+    "technical": 35,
+    "risk": 58
+  },
+  "drivers": [
+    {
+      "emoji": "\u2705",
+      "text": "Zcash activates quantum-resistant payments in latest network upgrade"
+    },
+    {
+      "emoji": "\u2705",
+      "text": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Here\u2019s what happened in crypto today"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Justin Drake urges Tornado Cash users to exit \u2018over the coming days\u2019"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "SEC staff says certain DeFi lending activities don\u2019t require registration"
+    },
+    {
+      "emoji": "\ud83d\udd34",
+      "text": "Robinhood joins crypto firms seeking US national bank charters"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Commodity markets split on 24/7 trading as crypto platforms gain ground"
+    }
+  ],
+  "events": [
+    {
+      "label": "CLARITY Act",
+      "when": "Awaiting Senate",
+      "raw_days": null,
+      "note": "Digital Asset Market CLARITY Act - Senate vote pending, targeting before Aug 10 recess"
+    }
+  ],
+  "checklist": {
+    "ETF": "green",
+    "Funding": "green",
+    "Open Interest": "green",
+    "Fear & Greed": "yellow",
+    "Macro": "green",
+    "News": "yellow",
+    "Risk": "green"
+  }
+}

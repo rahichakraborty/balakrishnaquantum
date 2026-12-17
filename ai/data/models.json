@@ -1,75 +1,75 @@
 {
-  "generated_at": "2026-12-17T09:10:20+00:00",
+  "generated_at": "2026-12-17T19:29:38+00:00",
   "items": [
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "downloads": 44508,
-      "likes": 3386,
+      "downloads": 66827,
+      "likes": 3523,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "downloads": 355962,
-      "likes": 10251,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "downloads": 13017502,
-      "likes": 4089,
+      "downloads": 378565,
+      "likes": 10352,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "ACE-Music/ACE-Music-V1-Flash",
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-      "downloads": 7849,
-      "likes": 1019,
+      "downloads": 9008,
+      "likes": 1057,
       "pipeline_tag": "text-to-audio"
+    },
+    {
+      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "downloads": 13846172,
+      "likes": 4161,
+      "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "downloads": 5044120,
-      "likes": 2395,
+      "downloads": 5480647,
+      "likes": 2424,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "unsloth/Qwen4-35B-A3B-GGUF",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-      "downloads": 33426285,
-      "likes": 4168,
+      "downloads": 34959868,
+      "likes": 4209,
+      "pipeline_tag": "image-text-to-text"
+    },
+    {
+      "id": "ukisai/Swift-Qwen4-35B-A3B",
+      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+      "downloads": 5602,
+      "likes": 650,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "ideogram-ai/Ideogram-4.6-dev",
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-      "downloads": 8624,
-      "likes": 1322,
+      "downloads": 9175,
+      "likes": 1334,
       "pipeline_tag": "image-to-image"
     },
     {
       "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
-      "downloads": 409761,
-      "likes": 1167,
+      "downloads": 431816,
+      "likes": 1204,
       "pipeline_tag": "image-to-image"
     },
     {
-      "id": "ukisai/Swift-Qwen4-35B-A3B",
-      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
-      "downloads": 4901,
-      "likes": 637,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "id": "SteelmanLabs/Dexter-1-0.8B",
-      "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
-      "downloads": 2962,
-      "likes": 582,
-      "pipeline_tag": "robotics"
+      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "downloads": 0,
+      "likes": 411,
+      "pipeline_tag": null
     }
   ]
 }

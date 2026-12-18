@@ -1,153 +1,150 @@
 {
-  "generated_at": "2026-12-17T19:29:30+00:00",
+  "generated_at": "2026-12-18T09:04:11+00:00",
   "items": [
     {
-      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
-      "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue…",
+      "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+      "summary": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In th…",
       "authors": [
-        "Shilong Zhang",
-        "Shoufa Chen",
-        "Yatai Ji",
+        "Konstantinos Kalyfommatos",
+        "Andrianos Michail",
+        "Marius Huber",
         "et al."
       ],
-      "link": "http://arxiv.org/abs/2612.27231v1",
-      "published": "2026-12-16T18:59:56Z",
+      "link": "http://arxiv.org/abs/2612.29450v1",
+      "published": "2026-12-17T18:59:59Z",
+      "category": "cs.CL"
+    },
+    {
+      "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+      "summary": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of…",
+      "authors": [
+        "Shravan Venkatraman",
+        "Abdelrahman Shaker",
+        "Rao Muhammad Anwer",
+        "et al."
+      ],
+      "link": "http://arxiv.org/abs/2612.29447v1",
+      "published": "2026-12-17T18:59:58Z",
       "category": "cs.CV"
     },
     {
-      "title": "Sampling a Language Model by Perturbing Its Weights",
-      "summary": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed. We instead do the reverse: we perturb the weights of a …",
+      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+      "summary": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defec…",
       "authors": [
-        "Akshat Gupta",
-        "Alexander Lu",
-        "Janice May Lin",
+        "Umair Nawaz",
+        "Ufaq Khan",
+        "Abdelrahman M. Shaker",
         "et al."
       ],
-      "link": "http://arxiv.org/abs/2612.27227v1",
-      "published": "2026-12-16T18:59:34Z",
-      "category": "cs.AI"
+      "link": "http://arxiv.org/abs/2612.29444v1",
+      "published": "2026-12-17T18:59:57Z",
+      "category": "cs.CV"
     },
     {
-      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
-      "summary": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insuff…",
+      "title": "Joint Discrete Diffusion",
+      "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffu…",
       "authors": [
-        "Tingyi Yang",
-        "Yinghua Zhou",
-        "Hao Gu",
-        "et al."
+        "Andreas Bjerregaard",
+        "Ole Winther"
       ],
-      "link": "http://arxiv.org/abs/2612.27226v1",
-      "published": "2026-12-16T18:59:31Z",
+      "link": "http://arxiv.org/abs/2612.29437v1",
+      "published": "2026-12-17T18:59:35Z",
+      "category": "cs.LG"
+    },
+    {
+      "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
+      "summary": "Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bits jointly by reweighting a learned product distribution with squared degree-two Walsh amplitudes and a positive tail. One network pass per context branch suppo…",
+      "authors": [
+        "Zehao Chen",
+        "Guojun Liu"
+      ],
+      "link": "http://arxiv.org/abs/2612.29435v1",
+      "published": "2026-12-17T18:59:19Z",
+      "category": "cs.CV"
+    },
+    {
+      "title": "Hybrid Analytic Differentiability for Physics Simulation",
+      "summary": "GPU-batched differentiable simulators usually obtain gradients through source-to-source auto-differentiation of the forward dynamics, implemented as operations in a tensor framework. Obtaining stable gradients this way can require ad hoc smoothing and modifications of the dynamic…",
+      "authors": [
+        "Eliot Xing",
+        "Eric Heiden",
+        "Miles Macklin"
+      ],
+      "link": "http://arxiv.org/abs/2612.29429v1",
+      "published": "2026-12-17T18:58:36Z",
       "category": "cs.RO"
     },
     {
-      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-      "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals a…",
+      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+      "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies…",
       "authors": [
-        "Or Tal",
-        "Yossi Adi"
-      ],
-      "link": "http://arxiv.org/abs/2612.27220v1",
-      "published": "2026-12-16T18:59:00Z",
-      "category": "cs.SD"
-    },
-    {
-      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
-      "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time …",
-      "authors": [
-        "Chao Liu",
-        "Ying Shen",
-        "Shaowei Liu",
+        "Qingle Liu",
+        "Chunyu Liu",
+        "Wenyi Li",
         "et al."
       ],
-      "link": "http://arxiv.org/abs/2612.27215v1",
-      "published": "2026-12-16T18:58:10Z",
-      "category": "cs.CV"
-    },
-    {
-      "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
-      "summary": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, conseq…",
-      "authors": [
-        "Mantas Mazeika",
-        "Addison J. Wu",
-        "Richard Ren",
-        "et al."
-      ],
-      "link": "http://arxiv.org/abs/2612.27214v1",
-      "published": "2026-12-16T18:58:06Z",
-      "category": "cs.LG"
-    },
-    {
-      "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
-      "summary": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so violations of those limits surface weeks later on a built board. We present PCBUni…",
-      "authors": [
-        "Ruirong Huang",
-        "Zhe Ou",
-        "Jienan Chen",
-        "et al."
-      ],
-      "link": "http://arxiv.org/abs/2612.27211v1",
-      "published": "2026-12-16T18:56:23Z",
+      "link": "http://arxiv.org/abs/2612.29424v1",
+      "published": "2026-12-17T18:58:00Z",
       "category": "cs.AI"
     },
     {
-      "title": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
-      "summary": "This paper works towards addressing two challenges in large-eddy simulation (LES) subgrid-scale (SGS) modeling: (i) how to scale machine learning (ML) SGS models to high Reynolds numbers when generating direct numerical simulation (DNS) training data is computationally intractabl…",
+      "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+      "summary": "Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as voxel grids or farthest point sampling, so the number of tokens in a region depends on its size rather than the complexity of its content. In this work, we study how the choice of to…",
       "authors": [
-        "Tom Hickling",
-        "Justin Sirignano",
-        "Jonathan MacArt"
+        "Tommaso Galliena",
+        "Austin T. Wang",
+        "Angel X. Chang"
       ],
-      "link": "http://arxiv.org/abs/2612.27198v1",
-      "published": "2026-12-16T18:53:39Z",
-      "category": "physics.flu-dyn"
+      "link": "http://arxiv.org/abs/2612.29421v1",
+      "published": "2026-12-17T18:57:40Z",
+      "category": "cs.CV"
     },
     {
-      "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
-      "summary": "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered during fine-tuning. The extent to which such exposure affects prediction coverage re…",
+      "title": "Executable annotations of SAE features",
+      "summary": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe concepts…",
       "authors": [
-        "Renjitha Kulavil",
-        "Hari Prasad"
+        "Aditya N. Singh"
       ],
-      "link": "http://arxiv.org/abs/2612.27189v1",
-      "published": "2026-12-16T18:51:33Z",
-      "category": "cs.CL"
-    },
-    {
-      "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
-      "summary": "Large language models increasingly interact with humans and other AI agents, raising concerns for multi-agent safety. Yet little is known about how they internally represent their social counterparts and how such representations shape their behavior. We study social representatio…",
-      "authors": [
-        "Jiaxing Wu",
-        "Wenqi Zhang",
-        "Yucheng Wang",
-        "et al."
-      ],
-      "link": "http://arxiv.org/abs/2612.27167v1",
-      "published": "2026-12-16T18:43:22Z",
-      "category": "cs.CL"
-    },
-    {
-      "title": "Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels",
-      "summary": "Medical researchers rely heavily on case reports for tracking rare diseases. These documents are the richest resources for applications such as finding early drug side effects, yet manual annotation of free-text reports is too expensive for large-scale statistical analysis. While…",
-      "authors": [
-        "Jing Wang",
-        "Jie Shen",
-        "Amar Sra",
-        "et al."
-      ],
-      "link": "http://arxiv.org/abs/2612.27149v1",
-      "published": "2026-12-16T18:34:52Z",
+      "link": "http://arxiv.org/abs/2612.29416v1",
+      "published": "2026-12-17T18:56:59Z",
       "category": "cs.LG"
     },
     {
-      "title": "Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeability",
-      "summary": "In Bayesian nonparametric inference, an agent may choose a prior over causal graphs on the grounds of symmetry and full support without having considered what probabilities she wishes to assign to particular causal claims. To what extent are these probabilities already determined…",
+      "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+      "summary": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze wh…",
       "authors": [
-        "Mauricio Gonzalez-Soto"
+        "Jungwon Choi",
+        "Saehoon Kim",
+        "Byungseok Roh",
+        "et al."
       ],
-      "link": "http://arxiv.org/abs/2612.27143v1",
-      "published": "2026-12-16T18:31:25Z",
-      "category": "math.ST"
+      "link": "http://arxiv.org/abs/2612.29415v1",
+      "published": "2026-12-17T18:56:48Z",
+      "category": "cs.CL"
+    },
+    {
+      "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
+      "summary": "Robot imitation learning performance depends critically on the quality of demonstration data. Even successful demonstrations may omit action-relevant information, an aspect of data quality that remains underexplored in robot data curation. We introduce FOCUS, an information-theor…",
+      "authors": [
+        "Tian Gao",
+        "Zhengxu Yan",
+        "Anubha Mahajan",
+        "et al."
+      ],
+      "link": "http://arxiv.org/abs/2612.29411v1",
+      "published": "2026-12-17T18:56:28Z",
+      "category": "cs.RO"
+    },
+    {
+      "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
+      "summary": "Current LLM-based question answering systems provide cited evidence for their claims. However, determining whether each claim within the generated responses is fully supported by its cited evidence is still an ongoing research problem. The task of evaluating attribution quality, …",
+      "authors": [
+        "Arnav Mantro",
+        "Leslie Barrett"
+      ],
+      "link": "http://arxiv.org/abs/2612.29410v1",
+      "published": "2026-12-17T18:55:38Z",
+      "category": "cs.CL"
     }
   ]
 }

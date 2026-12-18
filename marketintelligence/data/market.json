@@ -1,18 +1,18 @@
 {
   "last_updated": {
-    "date": "17 Dec 2026",
-    "time": "15:48 IST",
-    "iso": "2026-12-17T15:48:11.651313+00:00"
+    "date": "18 Dec 2026",
+    "time": "15:26 IST",
+    "iso": "2026-12-18T15:26:33.202645+00:00"
   },
   "overall": {
     "emoji": "\ud83d\udfe1",
     "bias": "Neutral",
-    "confidence": 49,
+    "confidence": 48,
     "todays_trade": "Wait For Confirmation",
     "preferred_asset": "ETH",
-    "risk_level": "Medium",
-    "risk_note": "Watch Headlines",
-    "conviction": 49
+    "risk_level": "Low",
+    "risk_note": "Normal Conditions",
+    "conviction": 48
   },
   "assets": {
     "BTC": {
@@ -33,43 +33,43 @@
     }
   },
   "scores": {
-    "macro": 52,
-    "flow": 64,
+    "macro": 48,
+    "flow": 50,
     "technical": 35,
-    "risk": 58
+    "risk": 31
   },
   "drivers": [
     {
-      "emoji": "\u2705",
-      "text": "Zcash activates quantum-resistant payments in latest network upgrade"
-    },
-    {
-      "emoji": "\u2705",
-      "text": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism"
+      "emoji": "\ud83d\udfe1",
+      "text": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K"
     },
     {
       "emoji": "\ud83d\udfe1",
       "text": "Here\u2019s what happened in crypto today"
     },
     {
-      "emoji": "\ud83d\udfe1",
-      "text": "Justin Drake urges Tornado Cash users to exit \u2018over the coming days\u2019"
+      "emoji": "\u2705",
+      "text": "Crypto firms make case for flexibility in Ethereum\u2019s quantum upgrade"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "SEC staff says certain DeFi lending activities don\u2019t require registration"
+      "text": "Coinbase joins OKX in offering retail perpetual futures in Australia"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Block agrees to $964M penalty over Cash App anti-money laundering failures"
     },
     {
       "emoji": "\ud83d\udd34",
-      "text": "Robinhood joins crypto firms seeking US national bank charters"
+      "text": "North Korean hackers\u2019 record $8B haul, AI IPOs could hit crypto: Asia Express"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist"
+      "text": "Base forms quantum security group with Coinbase, Ledger and Uniswap"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Commodity markets split on 24/7 trading as crypto platforms gain ground"
+      "text": "Japan\u2019s megabanks near stablecoin trading approval: Report"
     }
   ],
   "events": [

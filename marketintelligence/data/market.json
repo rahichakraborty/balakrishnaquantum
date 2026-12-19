@@ -1,24 +1,24 @@
 {
   "last_updated": {
-    "date": "18 Dec 2026",
-    "time": "15:26 IST",
-    "iso": "2026-12-18T15:26:33.202645+00:00"
+    "date": "19 Dec 2026",
+    "time": "15:01 IST",
+    "iso": "2026-12-19T15:01:32.652957+00:00"
   },
   "overall": {
     "emoji": "\ud83d\udfe1",
     "bias": "Neutral",
-    "confidence": 48,
-    "todays_trade": "Wait For Confirmation",
+    "confidence": 49,
+    "todays_trade": "Reduce Size",
     "preferred_asset": "ETH",
-    "risk_level": "Low",
-    "risk_note": "Normal Conditions",
-    "conviction": 48
+    "risk_level": "High",
+    "risk_note": "Reduce Size",
+    "conviction": 49
   },
   "assets": {
     "BTC": {
       "name": "Bitcoin",
       "bias": "Bearish",
-      "confidence": 20,
+      "confidence": 25,
       "support": 42667.42,
       "resistance": 48627.37,
       "trade_plan": "Fade rallies while below resistance."
@@ -28,20 +28,20 @@
       "bias": "Neutral",
       "confidence": 50,
       "support": 1310.26,
-      "resistance": 1492.44,
+      "resistance": 1574.92,
       "trade_plan": "Wait for confirmed breakout."
     }
   },
   "scores": {
-    "macro": 48,
-    "flow": 50,
-    "technical": 35,
-    "risk": 31
+    "macro": 55,
+    "flow": 86,
+    "technical": 38,
+    "risk": 100
   },
   "drivers": [
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K"
+      "text": "Binance restricts KuCoin transactions following EU sanctions"
     },
     {
       "emoji": "\ud83d\udfe1",
@@ -49,27 +49,27 @@
     },
     {
       "emoji": "\u2705",
-      "text": "Crypto firms make case for flexibility in Ethereum\u2019s quantum upgrade"
+      "text": "Bittensor upgrades to quantum-resistant signatures with emergency \u2018kill switch\u2019"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Coinbase joins OKX in offering retail perpetual futures in Australia"
+      "text": "Texas adopts new power grid fees for Bitcoin miners, AI data centers"
+    },
+    {
+      "emoji": "\u2705",
+      "text": "French Parliament passes 2027 budget without stablecoin swap tax"
+    },
+    {
+      "emoji": "\u2705",
+      "text": "SEC staff grants relief for Bullish, Equiniti stock tokenization"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Block agrees to $964M penalty over Cash App anti-money laundering failures"
-    },
-    {
-      "emoji": "\ud83d\udd34",
-      "text": "North Korean hackers\u2019 record $8B haul, AI IPOs could hit crypto: Asia Express"
+      "text": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Base forms quantum security group with Coinbase, Ledger and Uniswap"
-    },
-    {
-      "emoji": "\ud83d\udfe1",
-      "text": "Japan\u2019s megabanks near stablecoin trading approval: Report"
+      "text": "Bitget secures Dubai license for spot and margin crypto trading"
     }
   ],
   "events": [

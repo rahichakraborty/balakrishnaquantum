@@ -1,0 +1,92 @@
+{
+  "last_updated": {
+    "date": "20 Dec 2026",
+    "time": "15:09 IST",
+    "iso": "2026-12-20T15:09:38.895384+00:00"
+  },
+  "overall": {
+    "emoji": "\ud83d\udfe1",
+    "bias": "Neutral",
+    "confidence": 54,
+    "todays_trade": "Wait For Confirmation",
+    "preferred_asset": "ETH",
+    "risk_level": "Low",
+    "risk_note": "Normal Conditions",
+    "conviction": 54
+  },
+  "assets": {
+    "BTC": {
+      "name": "Bitcoin",
+      "bias": "Bearish",
+      "confidence": 27,
+      "support": 42667.42,
+      "resistance": 48198.09,
+      "trade_plan": "Fade rallies while below resistance."
+    },
+    "ETH": {
+      "name": "Ethereum",
+      "bias": "Neutral",
+      "confidence": 50,
+      "support": 1310.26,
+      "resistance": 1574.92,
+      "trade_plan": "Wait for confirmed breakout."
+    }
+  },
+  "scores": {
+    "macro": 60,
+    "flow": 45,
+    "technical": 38,
+    "risk": 26
+  },
+  "drivers": [
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Ethereum wallets should be quantum-safe without moving funds in 2027"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Korean crypto investors feeling quantum anxiety as they near retirement: Report"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Binance restricts KuCoin transactions following EU sanctions"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Here\u2019s what happened in crypto today"
+    },
+    {
+      "emoji": "\u2705",
+      "text": "Bittensor upgrades to quantum-resistant signatures with emergency \u2018kill switch\u2019"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Texas adopts new power grid fees for Bitcoin miners, AI data centers"
+    },
+    {
+      "emoji": "\u2705",
+      "text": "French Parliament passes 2027 budget without stablecoin swap tax"
+    },
+    {
+      "emoji": "\u2705",
+      "text": "SEC staff grants relief for Bullish, Equiniti stock tokenization"
+    }
+  ],
+  "events": [
+    {
+      "label": "CLARITY Act",
+      "when": "Awaiting Senate",
+      "raw_days": null,
+      "note": "Digital Asset Market CLARITY Act - Senate vote pending, targeting before Aug 10 recess"
+    }
+  ],
+  "checklist": {
+    "ETF": "green",
+    "Funding": "green",
+    "Open Interest": "green",
+    "Fear & Greed": "yellow",
+    "Macro": "green",
+    "News": "green",
+    "Risk": "green"
+  }
+}

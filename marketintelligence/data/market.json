@@ -1,26 +1,26 @@
 {
   "last_updated": {
-    "date": "19 Dec 2026",
-    "time": "15:01 IST",
-    "iso": "2026-12-19T15:01:32.652957+00:00"
+    "date": "20 Dec 2026",
+    "time": "15:09 IST",
+    "iso": "2026-12-20T15:09:38.895384+00:00"
   },
   "overall": {
     "emoji": "\ud83d\udfe1",
     "bias": "Neutral",
-    "confidence": 49,
-    "todays_trade": "Reduce Size",
+    "confidence": 54,
+    "todays_trade": "Wait For Confirmation",
     "preferred_asset": "ETH",
-    "risk_level": "High",
-    "risk_note": "Reduce Size",
-    "conviction": 49
+    "risk_level": "Low",
+    "risk_note": "Normal Conditions",
+    "conviction": 54
   },
   "assets": {
     "BTC": {
       "name": "Bitcoin",
       "bias": "Bearish",
-      "confidence": 25,
+      "confidence": 27,
       "support": 42667.42,
-      "resistance": 48627.37,
+      "resistance": 48198.09,
       "trade_plan": "Fade rallies while below resistance."
     },
     "ETH": {
@@ -33,12 +33,20 @@
     }
   },
   "scores": {
-    "macro": 55,
-    "flow": 86,
+    "macro": 60,
+    "flow": 45,
     "technical": 38,
-    "risk": 100
+    "risk": 26
   },
   "drivers": [
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Ethereum wallets should be quantum-safe without moving funds in 2027"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Korean crypto investors feeling quantum anxiety as they near retirement: Report"
+    },
     {
       "emoji": "\ud83d\udfe1",
       "text": "Binance restricts KuCoin transactions following EU sanctions"
@@ -62,14 +70,6 @@
     {
       "emoji": "\u2705",
       "text": "SEC staff grants relief for Bullish, Equiniti stock tokenization"
-    },
-    {
-      "emoji": "\ud83d\udfe1",
-      "text": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high"
-    },
-    {
-      "emoji": "\ud83d\udfe1",
-      "text": "Bitget secures Dubai license for spot and margin crypto trading"
     }
   ],
   "events": [
@@ -86,7 +86,7 @@
     "Open Interest": "green",
     "Fear & Greed": "yellow",
     "Macro": "green",
-    "News": "yellow",
+    "News": "green",
     "Risk": "green"
   }
 }

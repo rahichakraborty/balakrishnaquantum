@@ -1,0 +1,92 @@
+{
+  "last_updated": {
+    "date": "21 Dec 2026",
+    "time": "16:31 IST",
+    "iso": "2026-12-21T16:31:01.125320+00:00"
+  },
+  "overall": {
+    "emoji": "\ud83d\udd34",
+    "bias": "Mild Bearish",
+    "confidence": 40,
+    "todays_trade": "Wait For Confirmation",
+    "preferred_asset": "ETH",
+    "risk_level": "Medium",
+    "risk_note": "Watch Headlines",
+    "conviction": 40
+  },
+  "assets": {
+    "BTC": {
+      "name": "Bitcoin",
+      "bias": "Bearish",
+      "confidence": 20,
+      "support": 42667.42,
+      "resistance": 47272.2,
+      "trade_plan": "Fade rallies while below resistance."
+    },
+    "ETH": {
+      "name": "Ethereum",
+      "bias": "Neutral",
+      "confidence": 50,
+      "support": 1310.26,
+      "resistance": 1574.92,
+      "trade_plan": "Wait for confirmed breakout."
+    }
+  },
+  "scores": {
+    "macro": 45,
+    "flow": 35,
+    "technical": 35,
+    "risk": 61
+  },
+  "drivers": [
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "US Senate confirms four new SEC, CFTC commissioners"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Late Ondo founder\u2019s mother wins key ruling in battle for control: Report"
+    },
+    {
+      "emoji": "\ud83d\udd34",
+      "text": "Bitcoin slips below $46k after $900M in weekly ETF outflows"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Bitget secures MiCA license in Austria, eyes European expansion"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Here\u2019s what happened in crypto today"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Michael Saylor sees \u2018no case\u2019 for forcing Bitcoin holders to migrate"
+    },
+    {
+      "emoji": "\ud83d\udd34",
+      "text": "Microsoft CEO warns AI risks tipping the scales in favor of hackers"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Hodler\u2019s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything"
+    }
+  ],
+  "events": [
+    {
+      "label": "CLARITY Act",
+      "when": "Awaiting Senate",
+      "raw_days": null,
+      "note": "Digital Asset Market CLARITY Act - Senate vote pending, targeting before Aug 10 recess"
+    }
+  ],
+  "checklist": {
+    "ETF": "green",
+    "Funding": "green",
+    "Open Interest": "green",
+    "Fear & Greed": "yellow",
+    "Macro": "green",
+    "News": "yellow",
+    "Risk": "green"
+  }
+}

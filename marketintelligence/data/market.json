@@ -1,26 +1,26 @@
 {
   "last_updated": {
-    "date": "20 Dec 2026",
-    "time": "15:09 IST",
-    "iso": "2026-12-20T15:09:38.895384+00:00"
+    "date": "21 Dec 2026",
+    "time": "16:31 IST",
+    "iso": "2026-12-21T16:31:01.125320+00:00"
   },
   "overall": {
-    "emoji": "\ud83d\udfe1",
-    "bias": "Neutral",
-    "confidence": 54,
+    "emoji": "\ud83d\udd34",
+    "bias": "Mild Bearish",
+    "confidence": 40,
     "todays_trade": "Wait For Confirmation",
     "preferred_asset": "ETH",
-    "risk_level": "Low",
-    "risk_note": "Normal Conditions",
-    "conviction": 54
+    "risk_level": "Medium",
+    "risk_note": "Watch Headlines",
+    "conviction": 40
   },
   "assets": {
     "BTC": {
       "name": "Bitcoin",
       "bias": "Bearish",
-      "confidence": 27,
+      "confidence": 20,
       "support": 42667.42,
-      "resistance": 48198.09,
+      "resistance": 47272.2,
       "trade_plan": "Fade rallies while below resistance."
     },
     "ETH": {
@@ -33,43 +33,43 @@
     }
   },
   "scores": {
-    "macro": 60,
-    "flow": 45,
-    "technical": 38,
-    "risk": 26
+    "macro": 45,
+    "flow": 35,
+    "technical": 35,
+    "risk": 61
   },
   "drivers": [
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Ethereum wallets should be quantum-safe without moving funds in 2027"
+      "text": "US Senate confirms four new SEC, CFTC commissioners"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Korean crypto investors feeling quantum anxiety as they near retirement: Report"
+      "text": "Late Ondo founder\u2019s mother wins key ruling in battle for control: Report"
+    },
+    {
+      "emoji": "\ud83d\udd34",
+      "text": "Bitcoin slips below $46k after $900M in weekly ETF outflows"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Binance restricts KuCoin transactions following EU sanctions"
+      "text": "Bitget secures MiCA license in Austria, eyes European expansion"
     },
     {
       "emoji": "\ud83d\udfe1",
       "text": "Here\u2019s what happened in crypto today"
     },
     {
-      "emoji": "\u2705",
-      "text": "Bittensor upgrades to quantum-resistant signatures with emergency \u2018kill switch\u2019"
+      "emoji": "\ud83d\udfe1",
+      "text": "Michael Saylor sees \u2018no case\u2019 for forcing Bitcoin holders to migrate"
+    },
+    {
+      "emoji": "\ud83d\udd34",
+      "text": "Microsoft CEO warns AI risks tipping the scales in favor of hackers"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Texas adopts new power grid fees for Bitcoin miners, AI data centers"
-    },
-    {
-      "emoji": "\u2705",
-      "text": "French Parliament passes 2027 budget without stablecoin swap tax"
-    },
-    {
-      "emoji": "\u2705",
-      "text": "SEC staff grants relief for Bullish, Equiniti stock tokenization"
+      "text": "Hodler\u2019s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything"
     }
   ],
   "events": [
@@ -86,7 +86,7 @@
     "Open Interest": "green",
     "Fear & Greed": "yellow",
     "Macro": "green",
-    "News": "green",
+    "News": "yellow",
     "Risk": "green"
   }
 }

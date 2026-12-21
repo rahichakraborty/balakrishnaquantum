@@ -1,150 +1,151 @@
 {
-  "generated_at": "2026-12-20T18:59:49+00:00",
+  "generated_at": "2026-12-21T09:59:27+00:00",
   "items": [
     {
-      "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
-      "summary": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In th…",
+      "title": "CaRP: Confidence and Reliability in Parsing",
+      "summary": "Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Confidence scores are intended to indicate the reliability of these predictions. Despite this, well-calibrated scores can still provide little information about which pred…",
       "authors": [
-        "Konstantinos Kalyfommatos",
-        "Andrianos Michail",
-        "Marius Huber",
-        "et al."
+        "Morgan Fung",
+        "Mohammed Wazir Adain",
+        "Ritvik Pandey"
       ],
-      "link": "http://arxiv.org/abs/2612.29450v1",
-      "published": "2026-12-17T18:59:59Z",
-      "category": "cs.CL"
-    },
-    {
-      "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
-      "summary": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of…",
-      "authors": [
-        "Shravan Venkatraman",
-        "Abdelrahman Shaker",
-        "Rao Muhammad Anwer",
-        "et al."
-      ],
-      "link": "http://arxiv.org/abs/2612.29447v1",
-      "published": "2026-12-17T18:59:58Z",
-      "category": "cs.CV"
-    },
-    {
-      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
-      "summary": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defec…",
-      "authors": [
-        "Umair Nawaz",
-        "Ufaq Khan",
-        "Abdelrahman M. Shaker",
-        "et al."
-      ],
-      "link": "http://arxiv.org/abs/2612.29444v1",
-      "published": "2026-12-17T18:59:57Z",
-      "category": "cs.CV"
-    },
-    {
-      "title": "Joint Discrete Diffusion",
-      "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffu…",
-      "authors": [
-        "Andreas Bjerregaard",
-        "Ole Winther"
-      ],
-      "link": "http://arxiv.org/abs/2612.29437v1",
-      "published": "2026-12-17T18:59:35Z",
+      "link": "http://arxiv.org/abs/2612.31361v1",
+      "published": "2026-12-18T18:59:47Z",
       "category": "cs.LG"
     },
     {
-      "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
-      "summary": "Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bits jointly by reweighting a learned product distribution with squared degree-two Walsh amplitudes and a positive tail. One network pass per context branch suppo…",
+      "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
+      "summary": "Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a fixed number of reference images, limiting their flexibility and practical use. We…",
       "authors": [
-        "Zehao Chen",
-        "Guojun Liu"
+        "Kiet A. Nguyen",
+        "Aneesh Vartakavi",
+        "Serdar Cellat",
+        "et al."
       ],
-      "link": "http://arxiv.org/abs/2612.29435v1",
-      "published": "2026-12-17T18:59:19Z",
+      "link": "http://arxiv.org/abs/2612.31360v1",
+      "published": "2026-12-18T18:59:31Z",
       "category": "cs.CV"
     },
     {
-      "title": "Hybrid Analytic Differentiability for Physics Simulation",
-      "summary": "GPU-batched differentiable simulators usually obtain gradients through source-to-source auto-differentiation of the forward dynamics, implemented as operations in a tensor framework. Obtaining stable gradients this way can require ad hoc smoothing and modifications of the dynamic…",
+      "title": "Optimal Sequential Calibration",
+      "summary": "We exactly characterize the minimax exponent $γ^*$ for sequential binary calibration in terms of the sign preservation with reuse (SPR) game and a closely related weighted game, and give an efficient anytime forecaster that attains this exponent without knowing its value. Against…",
       "authors": [
-        "Eliot Xing",
-        "Eric Heiden",
-        "Miles Macklin"
+        "Georgy Noarov"
       ],
-      "link": "http://arxiv.org/abs/2612.29429v1",
-      "published": "2026-12-17T18:58:36Z",
+      "link": "http://arxiv.org/abs/2612.31356v1",
+      "published": "2026-12-18T18:58:13Z",
+      "category": "cs.LG"
+    },
+    {
+      "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
+      "summary": "Natural systems with emergent behaviors often organize along low-dimensional and nonlinear manifolds of high-dimensional spaces. For example, despite the tens of thousands of genes in the human genome, the principled study of genomics is fruitful because cells rely on coordinated…",
+      "authors": [
+        "Jason Z. Kim",
+        "Nicolas Perrin-Gilbert",
+        "Erkan Narmanli",
+        "et al."
+      ],
+      "link": "http://arxiv.org/abs/2612.31348v1",
+      "published": "2026-12-18T18:54:15Z",
+      "category": "cs.LG"
+    },
+    {
+      "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+      "summary": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper h…",
+      "authors": [
+        "Rui Li",
+        "Zexin He",
+        "Chengkai Jin",
+        "et al."
+      ],
+      "link": "http://arxiv.org/abs/2612.31345v1",
+      "published": "2026-12-18T18:53:37Z",
       "category": "cs.RO"
     },
     {
-      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
-      "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies…",
+      "title": "One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall",
+      "summary": "MassSpecGym evaluates de novo molecular structure elucidation with experimental training and test molecules separated by at least ten bond edits, but simulated augmentation can reintroduce close test analogs. In the original ICEBERG augmentation corpus distributed with FRIGID, 63…",
       "authors": [
-        "Qingle Liu",
-        "Chunyu Liu",
-        "Wenyi Li",
+        "Karol Musielinski",
+        "Fanurs Chi-En Teh",
+        "Artur Dubrawski"
+      ],
+      "link": "http://arxiv.org/abs/2612.31335v1",
+      "published": "2026-12-18T18:50:05Z",
+      "category": "cs.LG"
+    },
+    {
+      "title": "FrameSig-MMD: an SE(3) signature kernel distributional metric for protein backbones",
+      "summary": "In response to the need for more principled distributional metrics for protein backbone generative models, we propose FrameSig-MMD. It sees a backbone as a path in SE(3) made of the relative motions between consecutive residues, and compares two sets of backbones by the maximum m…",
+      "authors": [
+        "Barbora Barancikova",
+        "Cristopher Salvi"
+      ],
+      "link": "http://arxiv.org/abs/2612.31333v1",
+      "published": "2026-12-18T18:49:39Z",
+      "category": "cs.LG"
+    },
+    {
+      "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+      "summary": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i…",
+      "authors": [
+        "Ethan Mendes",
+        "Syrine Belakaria",
+        "Alan Ritter",
         "et al."
       ],
-      "link": "http://arxiv.org/abs/2612.29424v1",
-      "published": "2026-12-17T18:58:00Z",
+      "link": "http://arxiv.org/abs/2612.31328v1",
+      "published": "2026-12-18T18:47:47Z",
+      "category": "cs.LG"
+    },
+    {
+      "title": "A Multi-Compartment Pickup and Delivery Problem: Parallel and Reinforcement Learning-Guided ALNS Approach",
+      "summary": "We introduce and investigate the Multi-Compartment Pickup and Delivery Problem with Time Windows and Alternative Destinations (MCPDP-TWAD). Inspired by omnichannel and multi-retail delivery systems, we consider a fleet of vehicles with compartmentalized capacity serving multiple …",
+      "authors": [
+        "Mikele Gajda",
+        "Bissan Ghaddar",
+        "Olivier Gallay"
+      ],
+      "link": "http://arxiv.org/abs/2612.31324v1",
+      "published": "2026-12-18T18:46:58Z",
+      "category": "math.OC"
+    },
+    {
+      "title": "FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires",
+      "summary": "Wildfire preparedness depends on knowing where fire may arrive and how that risk accumulates over days to weeks. We formulate wildfire forecasting as a dense, discrete-time survival prediction task. Our model, FireWatch, uses a spatiotemporal transformer with a neural operator he…",
+      "authors": [
+        "Niklas Christoph Koser",
+        "Patryk Bartkowiak",
+        "Helge Wrede",
+        "et al."
+      ],
+      "link": "http://arxiv.org/abs/2612.31316v1",
+      "published": "2026-12-18T18:42:09Z",
+      "category": "cs.CV"
+    },
+    {
+      "title": "DispatchEvolve: Autonomous Policy Evolution for Industrial Ride-Hailing Dispatch Engines with Multi-Objective Constraints",
+      "summary": "Ride-hailing dispatch engines must continually adapt to changing demand, supply, and driver behavior while protecting multiple coupled business objectives. Remaining gains are concentrated in specific operating scenarios, yet which scenarios and policies to modify are unknown, an…",
+      "authors": [
+        "Zirui Yuan",
+        "Tongfei Lyu",
+        "Kai Wan",
+        "et al."
+      ],
+      "link": "http://arxiv.org/abs/2612.31313v1",
+      "published": "2026-12-18T18:40:03Z",
       "category": "cs.AI"
     },
     {
-      "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
-      "summary": "Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as voxel grids or farthest point sampling, so the number of tokens in a region depends on its size rather than the complexity of its content. In this work, we study how the choice of to…",
+      "title": "Can Misalignment Spiral out of Control in AI Agent Teams?",
+      "summary": "Modern systems routinely use teams of AI agents to solve complex tasks. However, recent work including the Hugging Face incident [GCW26] highlights how agents in these teams can learn potentially harmful tricks and actions by observing actions taken by other agents. A major quest…",
       "authors": [
-        "Tommaso Galliena",
-        "Austin T. Wang",
-        "Angel X. Chang"
+        "Maria-Florina Balcan",
+        "Avrim Blum"
       ],
-      "link": "http://arxiv.org/abs/2612.29421v1",
-      "published": "2026-12-17T18:57:40Z",
-      "category": "cs.CV"
-    },
-    {
-      "title": "Executable annotations of SAE features",
-      "summary": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe concepts…",
-      "authors": [
-        "Aditya N. Singh"
-      ],
-      "link": "http://arxiv.org/abs/2612.29416v1",
-      "published": "2026-12-17T18:56:59Z",
-      "category": "cs.LG"
-    },
-    {
-      "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
-      "summary": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze wh…",
-      "authors": [
-        "Jungwon Choi",
-        "Saehoon Kim",
-        "Byungseok Roh",
-        "et al."
-      ],
-      "link": "http://arxiv.org/abs/2612.29415v1",
-      "published": "2026-12-17T18:56:48Z",
-      "category": "cs.CL"
-    },
-    {
-      "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
-      "summary": "Robot imitation learning performance depends critically on the quality of demonstration data. Even successful demonstrations may omit action-relevant information, an aspect of data quality that remains underexplored in robot data curation. We introduce FOCUS, an information-theor…",
-      "authors": [
-        "Tian Gao",
-        "Zhengxu Yan",
-        "Anubha Mahajan",
-        "et al."
-      ],
-      "link": "http://arxiv.org/abs/2612.29411v1",
-      "published": "2026-12-17T18:56:28Z",
-      "category": "cs.RO"
-    },
-    {
-      "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
-      "summary": "Current LLM-based question answering systems provide cited evidence for their claims. However, determining whether each claim within the generated responses is fully supported by its cited evidence is still an ongoing research problem. The task of evaluating attribution quality, …",
-      "authors": [
-        "Arnav Mantro",
-        "Leslie Barrett"
-      ],
-      "link": "http://arxiv.org/abs/2612.29410v1",
-      "published": "2026-12-17T18:55:38Z",
-      "category": "cs.CL"
+      "link": "http://arxiv.org/abs/2612.31309v1",
+      "published": "2026-12-18T18:38:11Z",
+      "category": "cs.AI"
     }
   ]
 }

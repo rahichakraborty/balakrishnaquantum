@@ -1,151 +1,151 @@
 {
-  "generated_at": "2026-12-21T22:19:57+00:00",
+  "generated_at": "2026-12-22T09:46:48+00:00",
   "items": [
     {
-      "title": "CaRP: Confidence and Reliability in Parsing",
-      "summary": "Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Confidence scores are intended to indicate the reliability of these predictions. Despite this, well-calibrated scores can still provide little information about which pred…",
+      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+      "summary": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observe…",
       "authors": [
-        "Morgan Fung",
-        "Mohammed Wazir Adain",
-        "Ritvik Pandey"
-      ],
-      "link": "http://arxiv.org/abs/2612.31361v1",
-      "published": "2026-12-18T18:59:47Z",
-      "category": "cs.LG"
-    },
-    {
-      "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
-      "summary": "Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a fixed number of reference images, limiting their flexibility and practical use. We…",
-      "authors": [
-        "Kiet A. Nguyen",
-        "Aneesh Vartakavi",
-        "Serdar Cellat",
+        "Alexander Pondaven",
+        "Jenny Seidenschwarz",
+        "Sirish Srinivasan",
         "et al."
       ],
-      "link": "http://arxiv.org/abs/2612.31360v1",
-      "published": "2026-12-18T18:59:31Z",
+      "link": "http://arxiv.org/abs/2612.35528v1",
+      "published": "2026-12-21T18:59:59Z",
       "category": "cs.CV"
     },
     {
-      "title": "Optimal Sequential Calibration",
-      "summary": "We exactly characterize the minimax exponent $γ^*$ for sequential binary calibration in terms of the sign preservation with reuse (SPR) game and a closely related weighted game, and give an efficient anytime forecaster that attains this exponent without knowing its value. Against…",
+      "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+      "summary": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We …",
       "authors": [
-        "Georgy Noarov"
-      ],
-      "link": "http://arxiv.org/abs/2612.31356v1",
-      "published": "2026-12-18T18:58:13Z",
-      "category": "cs.LG"
-    },
-    {
-      "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
-      "summary": "Natural systems with emergent behaviors often organize along low-dimensional and nonlinear manifolds of high-dimensional spaces. For example, despite the tens of thousands of genes in the human genome, the principled study of genomics is fruitful because cells rely on coordinated…",
-      "authors": [
-        "Jason Z. Kim",
-        "Nicolas Perrin-Gilbert",
-        "Erkan Narmanli",
+        "Bin Xiao",
+        "Yuanhao Guo",
+        "Li Yuan",
         "et al."
       ],
-      "link": "http://arxiv.org/abs/2612.31348v1",
-      "published": "2026-12-18T18:54:15Z",
-      "category": "cs.LG"
+      "link": "http://arxiv.org/abs/2612.35527v1",
+      "published": "2026-12-21T18:59:57Z",
+      "category": "cs.CL"
     },
     {
-      "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
-      "summary": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper h…",
+      "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+      "summary": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven to be a reliable and efficient scaling axis for LLMs. Contro…",
       "authors": [
-        "Rui Li",
-        "Zexin He",
-        "Chengkai Jin",
+        "Jingbo Zhou",
+        "Huan Ma",
+        "Xinjiang Lu",
         "et al."
       ],
-      "link": "http://arxiv.org/abs/2612.31345v1",
-      "published": "2026-12-18T18:53:37Z",
-      "category": "cs.RO"
-    },
-    {
-      "title": "One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall",
-      "summary": "MassSpecGym evaluates de novo molecular structure elucidation with experimental training and test molecules separated by at least ten bond edits, but simulated augmentation can reintroduce close test analogs. In the original ICEBERG augmentation corpus distributed with FRIGID, 63…",
-      "authors": [
-        "Karol Musielinski",
-        "Fanurs Chi-En Teh",
-        "Artur Dubrawski"
-      ],
-      "link": "http://arxiv.org/abs/2612.31335v1",
-      "published": "2026-12-18T18:50:05Z",
+      "link": "http://arxiv.org/abs/2612.35519v1",
+      "published": "2026-12-21T18:59:27Z",
       "category": "cs.LG"
     },
     {
-      "title": "FrameSig-MMD: an SE(3) signature kernel distributional metric for protein backbones",
-      "summary": "In response to the need for more principled distributional metrics for protein backbone generative models, we propose FrameSig-MMD. It sees a backbone as a path in SE(3) made of the relative motions between consecutive residues, and compares two sets of backbones by the maximum m…",
+      "title": "Signals and Limits of Black-Box Text Watermark Detection",
+      "summary": "Providers of large language models increasingly use text watermarks to help verify the origin of generated content. Access to detectors for proprietary models remains limited, so independent auditors need reliable tests based on model responses alone. One established black-box te…",
       "authors": [
-        "Barbora Barancikova",
-        "Cristopher Salvi"
+        "Haonan Huang"
       ],
-      "link": "http://arxiv.org/abs/2612.31333v1",
-      "published": "2026-12-18T18:49:39Z",
+      "link": "http://arxiv.org/abs/2612.35509v1",
+      "published": "2026-12-21T18:58:36Z",
+      "category": "cs.CL"
+    },
+    {
+      "title": "Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs",
+      "summary": "Large language models (LLMs) exhibit distinct internal computation patterns across different input types, yet these patterns remain difficult to characterize due to complex interactions among distributed attention heads and feed-forward neurons. Our goal is to understand whether …",
+      "authors": [
+        "Homaira Huda Shomee",
+        "Dong Cao",
+        "Sourav Medya"
+      ],
+      "link": "http://arxiv.org/abs/2612.35501v1",
+      "published": "2026-12-21T18:56:08Z",
       "category": "cs.LG"
     },
     {
-      "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
-      "summary": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i…",
+      "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
+      "summary": "In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). While some AI-for-EDA approaches tune flow parameters, we ask whether Large Language Model (LLM) agents can design and implement placement and routing algorithms…",
       "authors": [
-        "Ethan Mendes",
-        "Syrine Belakaria",
-        "Alan Ritter",
+        "Ming Chen",
+        "Chengrui Gao",
+        "Rong-Xi Tan",
         "et al."
       ],
-      "link": "http://arxiv.org/abs/2612.31328v1",
-      "published": "2026-12-18T18:47:47Z",
+      "link": "http://arxiv.org/abs/2612.35488v1",
+      "published": "2026-12-21T18:53:11Z",
       "category": "cs.LG"
     },
     {
-      "title": "A Multi-Compartment Pickup and Delivery Problem: Parallel and Reinforcement Learning-Guided ALNS Approach",
-      "summary": "We introduce and investigate the Multi-Compartment Pickup and Delivery Problem with Time Windows and Alternative Destinations (MCPDP-TWAD). Inspired by omnichannel and multi-retail delivery systems, we consider a fleet of vehicles with compartmentalized capacity serving multiple …",
+      "title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
+      "summary": "The Darwin Gödel Machine lets agents rewrite their own code. HyperAgents lets them rewrite how they improve themselves. Weight-space programming lets language models rewrite neural network weights. Can a model rewrite its own weights to become better at rewriting weights? We intr…",
       "authors": [
-        "Mikele Gajda",
-        "Bissan Ghaddar",
-        "Olivier Gallay"
-      ],
-      "link": "http://arxiv.org/abs/2612.31324v1",
-      "published": "2026-12-18T18:46:58Z",
-      "category": "math.OC"
-    },
-    {
-      "title": "FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires",
-      "summary": "Wildfire preparedness depends on knowing where fire may arrive and how that risk accumulates over days to weeks. We formulate wildfire forecasting as a dense, discrete-time survival prediction task. Our model, FireWatch, uses a spatiotemporal transformer with a neural operator he…",
-      "authors": [
-        "Niklas Christoph Koser",
-        "Patryk Bartkowiak",
-        "Helge Wrede",
+        "Shenxi Wu",
+        "Zihe Ji",
+        "Xuansheng Wu",
         "et al."
       ],
-      "link": "http://arxiv.org/abs/2612.31316v1",
-      "published": "2026-12-18T18:42:09Z",
+      "link": "http://arxiv.org/abs/2612.35479v1",
+      "published": "2026-12-21T18:50:39Z",
+      "category": "cs.AI"
+    },
+    {
+      "title": "SyncStream: Implicit Two-View Video Streaming",
+      "summary": "We introduce SyncStream, an implicit few-step model that streams synchronised two-view video: two views of one dynamic scene, generated jointly in four denoising steps per chunk, with the first frames ready in about a second. One network streams both text-to-two-view generation a…",
+      "authors": [
+        "Edward Bartrum",
+        "Wonbong Jang",
+        "Iasonas Kokkinos",
+        "et al."
+      ],
+      "link": "http://arxiv.org/abs/2612.35477v1",
+      "published": "2026-12-21T18:50:11Z",
       "category": "cs.CV"
     },
     {
-      "title": "DispatchEvolve: Autonomous Policy Evolution for Industrial Ride-Hailing Dispatch Engines with Multi-Objective Constraints",
-      "summary": "Ride-hailing dispatch engines must continually adapt to changing demand, supply, and driver behavior while protecting multiple coupled business objectives. Remaining gains are concentrated in specific operating scenarios, yet which scenarios and policies to modify are unknown, an…",
+      "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+      "summary": "Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewriting neural weights via code without gradient descent. Inside a…",
       "authors": [
-        "Zirui Yuan",
-        "Tongfei Lyu",
-        "Kai Wan",
-        "et al."
+        "Baiyang Dai",
+        "Yuanda Xu"
       ],
-      "link": "http://arxiv.org/abs/2612.31313v1",
-      "published": "2026-12-18T18:40:03Z",
-      "category": "cs.AI"
+      "link": "http://arxiv.org/abs/2612.35476v1",
+      "published": "2026-12-21T18:49:51Z",
+      "category": "cs.LG"
     },
     {
-      "title": "Can Misalignment Spiral out of Control in AI Agent Teams?",
-      "summary": "Modern systems routinely use teams of AI agents to solve complex tasks. However, recent work including the Hugging Face incident [GCW26] highlights how agents in these teams can learn potentially harmful tricks and actions by observing actions taken by other agents. A major quest…",
+      "title": "scikit-bayes: Generative and Hybrid Semi-Naive Bayesian Classifiers in Python",
+      "summary": "scikit-bayes provides a range of semi-naive Bayesian network classifiers in Python that conform to the scikit-learn API. They rely on reducing the estimation of all conditionals given attribute parents to Naive Bayes on suitably relabelled data, so that continuous attributes can …",
       "authors": [
-        "Maria-Florina Balcan",
-        "Avrim Blum"
+        "Pablo Torrijos",
+        "Óscar Alcarria",
+        "José A. Gámez",
+        "et al."
       ],
-      "link": "http://arxiv.org/abs/2612.31309v1",
-      "published": "2026-12-18T18:38:11Z",
-      "category": "cs.AI"
+      "link": "http://arxiv.org/abs/2612.35475v1",
+      "published": "2026-12-21T18:49:24Z",
+      "category": "cs.LG"
+    },
+    {
+      "title": "Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs",
+      "summary": "Large language model (LLM) agents are increasingly used to simulate social interactions. However, their behavior may reflect social priors (i.e., biases) associated with assigned roles rather than solely the incentives specified by a simulation. We study this phenomenon in multi-…",
+      "authors": [
+        "Yanru Jiang",
+        "Jay Patel"
+      ],
+      "link": "http://arxiv.org/abs/2612.35473v1",
+      "published": "2026-12-21T18:49:04Z",
+      "category": "cs.MA"
+    },
+    {
+      "title": "Learning Hierarchical Matrix Operators for Spatially-Varying Deconvolution",
+      "summary": "Spatially-varying imaging operators arise naturally in many computational imaging systems, including miniaturized microscopes, metalenses, and atmospheric turbulence, where the point spread function (PSF) varies across the field of view. Accurately modeling such operators is crit…",
+      "authors": [
+        "Nebiyou Yismaw",
+        "M. Salman Asif"
+      ],
+      "link": "http://arxiv.org/abs/2612.35469v1",
+      "published": "2026-12-21T18:48:15Z",
+      "category": "eess.IV"
     }
   ]
 }

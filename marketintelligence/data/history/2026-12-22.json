@@ -1,0 +1,92 @@
+{
+  "last_updated": {
+    "date": "22 Dec 2026",
+    "time": "16:08 IST",
+    "iso": "2026-12-22T16:08:04.688942+00:00"
+  },
+  "overall": {
+    "emoji": "\ud83d\udfe1",
+    "bias": "Neutral",
+    "confidence": 48,
+    "todays_trade": "Wait For Confirmation",
+    "preferred_asset": "ETH",
+    "risk_level": "Low",
+    "risk_note": "Normal Conditions",
+    "conviction": 48
+  },
+  "assets": {
+    "BTC": {
+      "name": "Bitcoin",
+      "bias": "Bearish",
+      "confidence": 31,
+      "support": 42667.42,
+      "resistance": 47272.2,
+      "trade_plan": "Fade rallies while below resistance."
+    },
+    "ETH": {
+      "name": "Ethereum",
+      "bias": "Neutral",
+      "confidence": 50,
+      "support": 1310.26,
+      "resistance": 1574.92,
+      "trade_plan": "Wait for confirmed breakout."
+    }
+  },
+  "scores": {
+    "macro": 42,
+    "flow": 49,
+    "technical": 40,
+    "risk": 27
+  },
+  "drivers": [
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Ondo founder\u2019s mother plans to hire new CEO after court victory"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Here\u2019s what happened in crypto today"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "BitGo wins $100M ruling against Galaxy Digital over failed merger"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Bitcoin wallet provider Casa warns of phishing after customer data breach"
+    },
+    {
+      "emoji": "\ud83d\udd34",
+      "text": "Bangladesh banks begin restoring online services after cyberattack fears"
+    },
+    {
+      "emoji": "\ud83d\udd34",
+      "text": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks"
+    }
+  ],
+  "events": [
+    {
+      "label": "CLARITY Act",
+      "when": "Awaiting Senate",
+      "raw_days": null,
+      "note": "Digital Asset Market CLARITY Act - Senate vote pending, targeting before Aug 10 recess"
+    }
+  ],
+  "checklist": {
+    "ETF": "green",
+    "Funding": "green",
+    "Open Interest": "green",
+    "Fear & Greed": "yellow",
+    "Macro": "green",
+    "News": "yellow",
+    "Risk": "green"
+  }
+}

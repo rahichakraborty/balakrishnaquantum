@@ -1,24 +1,24 @@
 {
   "last_updated": {
-    "date": "21 Dec 2026",
-    "time": "16:31 IST",
-    "iso": "2026-12-21T16:31:01.125320+00:00"
+    "date": "22 Dec 2026",
+    "time": "16:08 IST",
+    "iso": "2026-12-22T16:08:04.688942+00:00"
   },
   "overall": {
-    "emoji": "\ud83d\udd34",
-    "bias": "Mild Bearish",
-    "confidence": 40,
+    "emoji": "\ud83d\udfe1",
+    "bias": "Neutral",
+    "confidence": 48,
     "todays_trade": "Wait For Confirmation",
     "preferred_asset": "ETH",
-    "risk_level": "Medium",
-    "risk_note": "Watch Headlines",
-    "conviction": 40
+    "risk_level": "Low",
+    "risk_note": "Normal Conditions",
+    "conviction": 48
   },
   "assets": {
     "BTC": {
       "name": "Bitcoin",
       "bias": "Bearish",
-      "confidence": 20,
+      "confidence": 31,
       "support": 42667.42,
       "resistance": 47272.2,
       "trade_plan": "Fade rallies while below resistance."
@@ -33,27 +33,23 @@
     }
   },
   "scores": {
-    "macro": 45,
-    "flow": 35,
-    "technical": 35,
-    "risk": 61
+    "macro": 42,
+    "flow": 49,
+    "technical": 40,
+    "risk": 27
   },
   "drivers": [
     {
       "emoji": "\ud83d\udfe1",
-      "text": "US Senate confirms four new SEC, CFTC commissioners"
+      "text": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Late Ondo founder\u2019s mother wins key ruling in battle for control: Report"
-    },
-    {
-      "emoji": "\ud83d\udd34",
-      "text": "Bitcoin slips below $46k after $900M in weekly ETF outflows"
+      "text": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Bitget secures MiCA license in Austria, eyes European expansion"
+      "text": "Ondo founder\u2019s mother plans to hire new CEO after court victory"
     },
     {
       "emoji": "\ud83d\udfe1",
@@ -61,15 +57,19 @@
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Michael Saylor sees \u2018no case\u2019 for forcing Bitcoin holders to migrate"
-    },
-    {
-      "emoji": "\ud83d\udd34",
-      "text": "Microsoft CEO warns AI risks tipping the scales in favor of hackers"
+      "text": "BitGo wins $100M ruling against Galaxy Digital over failed merger"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Hodler\u2019s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything"
+      "text": "Bitcoin wallet provider Casa warns of phishing after customer data breach"
+    },
+    {
+      "emoji": "\ud83d\udd34",
+      "text": "Bangladesh banks begin restoring online services after cyberattack fears"
+    },
+    {
+      "emoji": "\ud83d\udd34",
+      "text": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks"
     }
   ],
   "events": [

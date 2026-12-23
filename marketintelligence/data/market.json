@@ -1,27 +1,27 @@
 {
   "last_updated": {
-    "date": "22 Dec 2026",
-    "time": "16:08 IST",
-    "iso": "2026-12-22T16:08:04.688942+00:00"
+    "date": "23 Dec 2026",
+    "time": "16:09 IST",
+    "iso": "2026-12-23T16:09:59.689564+00:00"
   },
   "overall": {
     "emoji": "\ud83d\udfe1",
     "bias": "Neutral",
-    "confidence": 48,
+    "confidence": 52,
     "todays_trade": "Wait For Confirmation",
-    "preferred_asset": "ETH",
-    "risk_level": "Low",
-    "risk_note": "Normal Conditions",
-    "conviction": 48
+    "preferred_asset": "BTC",
+    "risk_level": "Medium",
+    "risk_note": "Watch Headlines",
+    "conviction": 52
   },
   "assets": {
     "BTC": {
       "name": "Bitcoin",
-      "bias": "Bearish",
-      "confidence": 31,
+      "bias": "Neutral Bullish",
+      "confidence": 55,
       "support": 42667.42,
-      "resistance": 47272.2,
-      "trade_plan": "Fade rallies while below resistance."
+      "resistance": 48722.93,
+      "trade_plan": "Buy pullbacks while above support."
     },
     "ETH": {
       "name": "Ethereum",
@@ -33,43 +33,43 @@
     }
   },
   "scores": {
-    "macro": 42,
-    "flow": 49,
-    "technical": 40,
-    "risk": 27
+    "macro": 50,
+    "flow": 65,
+    "technical": 52,
+    "risk": 61
   },
   "drivers": [
     {
-      "emoji": "\ud83d\udfe1",
-      "text": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill"
+      "emoji": "\u2705",
+      "text": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume"
-    },
-    {
-      "emoji": "\ud83d\udfe1",
-      "text": "Ondo founder\u2019s mother plans to hire new CEO after court victory"
+      "text": "China takes another swing at Bitcoin mining, this time targets rig production"
     },
     {
       "emoji": "\ud83d\udfe1",
       "text": "Here\u2019s what happened in crypto today"
     },
     {
-      "emoji": "\ud83d\udfe1",
-      "text": "BitGo wins $100M ruling against Galaxy Digital over failed merger"
-    },
-    {
-      "emoji": "\ud83d\udfe1",
-      "text": "Bitcoin wallet provider Casa warns of phishing after customer data breach"
+      "emoji": "\ud83d\udd34",
+      "text": "Governments take services offline as AI hackers threaten Christmas"
     },
     {
       "emoji": "\ud83d\udd34",
-      "text": "Bangladesh banks begin restoring online services after cyberattack fears"
+      "text": "US lawmakers urge crypto, banks to go post-quantum in \u2018no-fail mission\u2019"
     },
     {
-      "emoji": "\ud83d\udd34",
-      "text": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks"
+      "emoji": "\ud83d\udfe1",
+      "text": "Crypto exchange Paribu to cover losses after hot wallet theft"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Gemini expands prediction market business as crypto trading slows"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Nomura\u2019s crypto trading freeze sends staff to padel courts: Report"
     }
   ],
   "events": [

@@ -1,74 +1,74 @@
 {
-  "generated_at": "2026-12-24T09:45:40+00:00",
+  "generated_at": "2026-12-24T20:25:55+00:00",
   "items": [
     {
       "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "downloads": 34632,
-      "likes": 2591,
+      "downloads": 38728,
+      "likes": 2648,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "meta-models/Muse-Glimmer-1.5-30B",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "downloads": 45627,
-      "likes": 1712,
+      "downloads": 54301,
+      "likes": 1763,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "downloads": 175509,
-      "likes": 4914,
+      "downloads": 195267,
+      "likes": 4959,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "downloads": 496288,
-      "likes": 11539,
+      "downloads": 516189,
+      "likes": 11588,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "downloads": 14012,
-      "likes": 969,
+      "downloads": 16410,
+      "likes": 1003,
       "pipeline_tag": "text-generation"
     },
     {
-      "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
-      "downloads": 8832,
-      "likes": 943,
-      "pipeline_tag": "image-text-to-text"
+      "id": "zai-org/GLM-5.4",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "downloads": 4275,
+      "likes": 749,
+      "pipeline_tag": "text-generation"
     },
     {
       "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
       "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
-      "downloads": 2408280,
-      "likes": 857,
+      "downloads": 2784389,
+      "likes": 873,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "apple/FLiTo",
       "url": "https://huggingface.co/apple/FLiTo",
-      "downloads": 75403,
-      "likes": 969,
+      "downloads": 83371,
+      "likes": 974,
       "pipeline_tag": "image-to-3d"
     },
     {
-      "id": "zai-org/GLM-5.4",
-      "url": "https://huggingface.co/zai-org/GLM-5.4",
-      "downloads": 328,
-      "likes": 677,
-      "pipeline_tag": "text-generation"
+      "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "downloads": 9847,
+      "likes": 948,
+      "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
       "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-      "downloads": 2794246,
-      "likes": 973,
+      "downloads": 3311434,
+      "likes": 995,
       "pipeline_tag": "image-text-to-text"
     }
   ]

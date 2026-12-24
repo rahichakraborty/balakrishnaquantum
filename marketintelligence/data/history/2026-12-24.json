@@ -1,0 +1,92 @@
+{
+  "last_updated": {
+    "date": "24 Dec 2026",
+    "time": "16:18 IST",
+    "iso": "2026-12-24T16:18:18.369190+00:00"
+  },
+  "overall": {
+    "emoji": "\ud83d\udfe1",
+    "bias": "Neutral",
+    "confidence": 51,
+    "todays_trade": "Wait For Confirmation",
+    "preferred_asset": "BTC",
+    "risk_level": "Medium",
+    "risk_note": "Watch Headlines",
+    "conviction": 51
+  },
+  "assets": {
+    "BTC": {
+      "name": "Bitcoin",
+      "bias": "Bullish",
+      "confidence": 69,
+      "support": 44059.37,
+      "resistance": 48722.93,
+      "trade_plan": "Buy pullbacks while above support."
+    },
+    "ETH": {
+      "name": "Ethereum",
+      "bias": "Neutral",
+      "confidence": 50,
+      "support": 1420.6,
+      "resistance": 1574.92,
+      "trade_plan": "Wait for confirmed breakout."
+    }
+  },
+  "scores": {
+    "macro": 42,
+    "flow": 64,
+    "technical": 60,
+    "risk": 58
+  },
+  "drivers": [
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Here\u2019s what happened in crypto today"
+    },
+    {
+      "emoji": "\ud83d\udd34",
+      "text": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours"
+    },
+    {
+      "emoji": "\ud83d\udd34",
+      "text": "Evernode to shut down and relaunch after hack, warns against buying EVR"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "5 unsettling ways AI could change privacy forever"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Zelenskyy signs law regulating Ukraine\u2019s crypto market, taxing profits"
+    }
+  ],
+  "events": [
+    {
+      "label": "CLARITY Act",
+      "when": "Awaiting Senate",
+      "raw_days": null,
+      "note": "Digital Asset Market CLARITY Act - Senate vote pending, targeting before Aug 10 recess"
+    }
+  ],
+  "checklist": {
+    "ETF": "green",
+    "Funding": "green",
+    "Open Interest": "green",
+    "Fear & Greed": "yellow",
+    "Macro": "green",
+    "News": "yellow",
+    "Risk": "green"
+  }
+}

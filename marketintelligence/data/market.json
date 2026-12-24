@@ -1,25 +1,25 @@
 {
   "last_updated": {
-    "date": "23 Dec 2026",
-    "time": "16:09 IST",
-    "iso": "2026-12-23T16:09:59.689564+00:00"
+    "date": "24 Dec 2026",
+    "time": "16:18 IST",
+    "iso": "2026-12-24T16:18:18.369190+00:00"
   },
   "overall": {
     "emoji": "\ud83d\udfe1",
     "bias": "Neutral",
-    "confidence": 52,
+    "confidence": 51,
     "todays_trade": "Wait For Confirmation",
     "preferred_asset": "BTC",
     "risk_level": "Medium",
     "risk_note": "Watch Headlines",
-    "conviction": 52
+    "conviction": 51
   },
   "assets": {
     "BTC": {
       "name": "Bitcoin",
-      "bias": "Neutral Bullish",
-      "confidence": 55,
-      "support": 42667.42,
+      "bias": "Bullish",
+      "confidence": 69,
+      "support": 44059.37,
       "resistance": 48722.93,
       "trade_plan": "Buy pullbacks while above support."
     },
@@ -27,25 +27,21 @@
       "name": "Ethereum",
       "bias": "Neutral",
       "confidence": 50,
-      "support": 1310.26,
+      "support": 1420.6,
       "resistance": 1574.92,
       "trade_plan": "Wait for confirmed breakout."
     }
   },
   "scores": {
-    "macro": 50,
-    "flow": 65,
-    "technical": 52,
-    "risk": 61
+    "macro": 42,
+    "flow": 64,
+    "technical": 60,
+    "risk": 58
   },
   "drivers": [
     {
-      "emoji": "\u2705",
-      "text": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review"
-    },
-    {
       "emoji": "\ud83d\udfe1",
-      "text": "China takes another swing at Bitcoin mining, this time targets rig production"
+      "text": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce"
     },
     {
       "emoji": "\ud83d\udfe1",
@@ -53,23 +49,27 @@
     },
     {
       "emoji": "\ud83d\udd34",
-      "text": "Governments take services offline as AI hackers threaten Christmas"
+      "text": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours"
     },
     {
       "emoji": "\ud83d\udd34",
-      "text": "US lawmakers urge crypto, banks to go post-quantum in \u2018no-fail mission\u2019"
+      "text": "Evernode to shut down and relaunch after hack, warns against buying EVR"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Crypto exchange Paribu to cover losses after hot wallet theft"
+      "text": "5 unsettling ways AI could change privacy forever"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Gemini expands prediction market business as crypto trading slows"
+      "text": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Nomura\u2019s crypto trading freeze sends staff to padel courts: Report"
+      "text": "Zelenskyy signs law regulating Ukraine\u2019s crypto market, taxing profits"
     }
   ],
   "events": [

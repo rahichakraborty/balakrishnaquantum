@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-25T20:22:06+00:00",
+  "generated_at": "2026-12-26T09:20:03+00:00",
   "items": [
     {
       "name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 328764,
+      "stars": 329200,
       "language": "JavaScript",
       "updated_at": "2026-12-23T12:51:01Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/124439313?v=4"
@@ -14,34 +14,34 @@
       "name": "deepseek-ai/deepseek-harness",
       "description": "DeepSeek Harness: Everything is a Plugin.",
       "url": "https://github.com/deepseek-ai/deepseek-harness",
-      "stars": 300300,
+      "stars": 300512,
       "language": "TypeScript",
-      "updated_at": "2026-12-23T13:48:56Z",
+      "updated_at": "2026-12-26T07:13:52Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/148330874?v=4"
     },
     {
       "name": "NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 276196,
+      "stars": 276314,
       "language": "Python",
-      "updated_at": "2026-12-25T20:17:14Z",
+      "updated_at": "2026-12-26T09:17:55Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/134168893?v=4"
     },
     {
       "name": "firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "url": "https://github.com/firecrawl/firecrawl",
-      "stars": 223978,
+      "stars": 224122,
       "language": "TypeScript",
-      "updated_at": "2026-12-25T07:58:35Z",
+      "updated_at": "2026-12-26T04:02:45Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/135057108?v=4"
     },
     {
       "name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "url": "https://github.com/DietrichGebert/ponytail",
-      "stars": 219663,
+      "stars": 219849,
       "language": "JavaScript",
       "updated_at": "2026-12-14T17:44:57Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/137048761?v=4"
@@ -50,43 +50,43 @@
       "name": "stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "url": "https://github.com/stablyai/orca",
-      "stars": 213188,
+      "stars": 214155,
       "language": "TypeScript",
-      "updated_at": "2026-12-25T20:22:03Z",
+      "updated_at": "2026-12-26T09:19:57Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/127256420?v=4"
     },
     {
       "name": "tensorflow/tensorflow",
       "description": "An Open Source Machine Learning Framework for Everyone",
       "url": "https://github.com/tensorflow/tensorflow",
-      "stars": 200284,
+      "stars": 200302,
       "language": "C++",
-      "updated_at": "2026-12-25T18:49:49Z",
+      "updated_at": "2026-12-26T09:09:26Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/15658638?v=4"
     },
     {
       "name": "ollama/ollama",
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "url": "https://github.com/ollama/ollama",
-      "stars": 191387,
+      "stars": 191446,
       "language": "Go",
-      "updated_at": "2026-12-25T20:04:34Z",
+      "updated_at": "2026-12-26T07:36:48Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/151674099?v=4"
     },
     {
       "name": "Significant-Gravitas/AutoGPT",
       "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "stars": 188724,
+      "stars": 188731,
       "language": "Python",
-      "updated_at": "2026-12-25T19:56:28Z",
+      "updated_at": "2026-12-26T09:16:37Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/130738209?v=4"
     },
     {
       "name": "f/prompts.chat",
       "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
       "url": "https://github.com/f/prompts.chat",
-      "stars": 181508,
+      "stars": 181555,
       "language": "MDX",
       "updated_at": "2026-12-24T07:09:33Z",
       "avatar_url": "https://avatars.githubusercontent.com/u/196477?v=4"

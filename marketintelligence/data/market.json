@@ -1,44 +1,64 @@
 {
   "last_updated": {
-    "date": "25 Dec 2026",
-    "time": "16:27 IST",
-    "iso": "2026-12-25T16:27:12.661770+00:00"
+    "date": "26 Dec 2026",
+    "time": "15:58 IST",
+    "iso": "2026-12-26T15:58:50.321118+00:00"
   },
   "overall": {
     "emoji": "\ud83d\udfe1",
     "bias": "Neutral",
-    "confidence": 52,
-    "todays_trade": "Reduce Size",
+    "confidence": 45,
+    "todays_trade": "Wait For Confirmation",
     "preferred_asset": "BTC",
-    "risk_level": "High",
-    "risk_note": "Reduce Size",
-    "conviction": 52
+    "risk_level": "Medium",
+    "risk_note": "Watch Headlines",
+    "conviction": 45
   },
   "assets": {
     "BTC": {
       "name": "Bitcoin",
       "bias": "Bullish",
-      "confidence": 80,
-      "support": 44059.37,
-      "resistance": 50479.05,
+      "confidence": 71,
+      "support": 44670.51,
+      "resistance": 50412.06,
       "trade_plan": "Buy pullbacks while above support."
     },
     "ETH": {
       "name": "Ethereum",
       "bias": "Neutral",
       "confidence": 50,
-      "support": 1425.54,
-      "resistance": 1614.57,
+      "support": 1451.64,
+      "resistance": 1612.17,
       "trade_plan": "Wait for confirmed breakout."
     }
   },
   "scores": {
-    "macro": 45,
-    "flow": 70,
-    "technical": 65,
-    "risk": 75
+    "macro": 42,
+    "flow": 35,
+    "technical": 60,
+    "risk": 59
   },
   "drivers": [
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Lido operator Launchnodes to exit Ethereum validators following security breach"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Bitcoin went mainstream, but can it stay revolutionary?"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Here\u2019s what happened in crypto today"
+    },
+    {
+      "emoji": "\ud83d\udd34",
+      "text": "Coinbase confirms exploit on Christmas, says user funds safe"
+    },
     {
       "emoji": "\u2705",
       "text": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds"
@@ -49,27 +69,7 @@
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Here\u2019s what happened in crypto today"
-    },
-    {
-      "emoji": "\ud83d\udfe1",
       "text": "6 of the biggest crypto security questions this year"
-    },
-    {
-      "emoji": "\ud83d\udfe1",
-      "text": "AI advances put banks\u2019 quantum security plans on a 2027 fast track: Danny Ryan"
-    },
-    {
-      "emoji": "\ud83d\udfe1",
-      "text": "Butter Network urges users to revoke token approvals as exploit losses top $3 million"
-    },
-    {
-      "emoji": "\u2705",
-      "text": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks"
-    },
-    {
-      "emoji": "\ud83d\udd34",
-      "text": "Russia\u2019s largest bank Sberbank rolls out crypto trading"
     }
   ],
   "events": [

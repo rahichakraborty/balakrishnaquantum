@@ -1,74 +1,74 @@
 {
-  "generated_at": "2026-12-29T00:01:53+00:00",
+  "generated_at": "2026-12-29T10:21:18+00:00",
   "items": [
-    {
-      "id": "zai-org/GLM-5.4",
-      "url": "https://huggingface.co/zai-org/GLM-5.4",
-      "downloads": 16497,
-      "likes": 1199,
-      "pipeline_tag": "text-generation"
-    },
     {
       "id": "TelegramMessenger/TinyASR",
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "downloads": 0,
-      "likes": 1102,
+      "likes": 1348,
       "pipeline_tag": "automatic-speech-recognition"
+    },
+    {
+      "id": "zai-org/GLM-5.4",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "downloads": 16497,
+      "likes": 1259,
+      "pipeline_tag": "text-generation"
     },
     {
       "id": "meta-models/Muse-Glimmer-1.5-30B",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "downloads": 90848,
-      "likes": 2283,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "id": "Qwen/Qwen4-35B-A3B",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "downloads": 582664,
-      "likes": 12138,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "downloads": 55069,
-      "likes": 3066,
+      "likes": 2331,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "FermionResearch/Neutrino-2",
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "downloads": 14797,
-      "likes": 703,
+      "likes": 760,
       "pipeline_tag": "text-generation"
+    },
+    {
+      "id": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "downloads": 582664,
+      "likes": 12210,
+      "pipeline_tag": "image-text-to-text"
+    },
+    {
+      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "downloads": 55069,
+      "likes": 3115,
+      "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "downloads": 246100,
-      "likes": 5427,
+      "likes": 5497,
+      "pipeline_tag": "image-text-to-text"
+    },
+    {
+      "id": "neuphonic/neutts-mini-1",
+      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+      "downloads": 11747,
+      "likes": 657,
+      "pipeline_tag": "text-to-speech"
+    },
+    {
+      "id": "inclusionAI/Ling-3.3-flash",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "downloads": 4141,
+      "likes": 554,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "tencent/Hy4.1-flash",
       "url": "https://huggingface.co/tencent/Hy4.1-flash",
       "downloads": 7959,
-      "likes": 521,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "id": "inclusionAI/Ling-3.3-flash",
-      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
-      "downloads": 4141,
-      "likes": 510,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "id": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
-      "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
-      "downloads": 1419588,
-      "likes": 631,
+      "likes": 549,
       "pipeline_tag": "image-text-to-text"
     }
   ]

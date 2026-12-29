@@ -1,0 +1,92 @@
+{
+  "last_updated": {
+    "date": "29 Dec 2026",
+    "time": "16:58 IST",
+    "iso": "2026-12-29T16:58:54.381297+00:00"
+  },
+  "overall": {
+    "emoji": "\ud83d\udfe1",
+    "bias": "Neutral",
+    "confidence": 54,
+    "todays_trade": "Wait For Confirmation",
+    "preferred_asset": "BTC",
+    "risk_level": "Low",
+    "risk_note": "Normal Conditions",
+    "conviction": 54
+  },
+  "assets": {
+    "BTC": {
+      "name": "Bitcoin",
+      "bias": "Neutral",
+      "confidence": 50,
+      "support": null,
+      "resistance": null,
+      "trade_plan": "Wait for confirmed breakout."
+    },
+    "ETH": {
+      "name": "Ethereum",
+      "bias": "Neutral",
+      "confidence": 50,
+      "support": null,
+      "resistance": null,
+      "trade_plan": "Wait for confirmed breakout."
+    }
+  },
+  "scores": {
+    "macro": 48,
+    "flow": 52,
+    "technical": 50,
+    "risk": 17
+  },
+  "drivers": [
+    {
+      "emoji": "\ud83d\udd34",
+      "text": "Bitcoin capital outflows hit \u2018record\u2019 pace as realized cap falls 6.6%"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Crypto\u2019s biggest market winners and losers of 2026"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Putin signs law requiring crypto exchanges to withhold investor taxes"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Lido plans January governance vote for post-quantum staking transition"
+    },
+    {
+      "emoji": "\u2705",
+      "text": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows"
+    },
+    {
+      "emoji": "\ud83d\udd34",
+      "text": "Coinbase hacker began prepping 19 months before attack: BitOK"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Aave proposal seeks to accelerate $477M leveraged ETH unwind"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Here\u2019s what happened in crypto today"
+    }
+  ],
+  "events": [
+    {
+      "label": "CLARITY Act",
+      "when": "Awaiting Senate",
+      "raw_days": null,
+      "note": "Digital Asset Market CLARITY Act - Senate vote pending, targeting before Aug 10 recess"
+    }
+  ],
+  "checklist": {
+    "ETF": "green",
+    "Funding": "green",
+    "Open Interest": "red",
+    "Fear & Greed": "yellow",
+    "Macro": "green",
+    "News": "yellow",
+    "Risk": "green"
+  }
+}

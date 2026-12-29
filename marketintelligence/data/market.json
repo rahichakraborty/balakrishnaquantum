@@ -1,75 +1,75 @@
 {
   "last_updated": {
-    "date": "28 Dec 2026",
-    "time": "17:37 IST",
-    "iso": "2026-12-28T17:37:23.957411+00:00"
+    "date": "29 Dec 2026",
+    "time": "16:58 IST",
+    "iso": "2026-12-29T16:58:54.381297+00:00"
   },
   "overall": {
     "emoji": "\ud83d\udfe1",
     "bias": "Neutral",
-    "confidence": 45,
-    "todays_trade": "Reduce Size",
+    "confidence": 54,
+    "todays_trade": "Wait For Confirmation",
     "preferred_asset": "BTC",
-    "risk_level": "High",
-    "risk_note": "Reduce Size",
-    "conviction": 45
+    "risk_level": "Low",
+    "risk_note": "Normal Conditions",
+    "conviction": 54
   },
   "assets": {
     "BTC": {
       "name": "Bitcoin",
-      "bias": "Bullish",
-      "confidence": 61,
-      "support": 44670.51,
-      "resistance": 50412.06,
-      "trade_plan": "Buy pullbacks while above support."
+      "bias": "Neutral",
+      "confidence": 50,
+      "support": null,
+      "resistance": null,
+      "trade_plan": "Wait for confirmed breakout."
     },
     "ETH": {
       "name": "Ethereum",
       "bias": "Neutral",
       "confidence": 50,
-      "support": 1451.64,
-      "resistance": 1612.17,
+      "support": null,
+      "resistance": null,
       "trade_plan": "Wait for confirmed breakout."
     }
   },
   "scores": {
-    "macro": 52,
-    "flow": 30,
-    "technical": 56,
-    "risk": 75
+    "macro": 48,
+    "flow": 52,
+    "technical": 50,
+    "risk": 17
   },
   "drivers": [
     {
-      "emoji": "\ud83d\udfe1",
-      "text": "Can crypto self-custody survive the next decade?"
+      "emoji": "\ud83d\udd34",
+      "text": "Bitcoin capital outflows hit \u2018record\u2019 pace as realized cap falls 6.6%"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "UK clarifies when 0.5% transfer tax applies to tokenized funds"
+      "text": "Crypto\u2019s biggest market winners and losers of 2026"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex"
+      "text": "Putin signs law requiring crypto exchanges to withhold investor taxes"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week"
+      "text": "Lido plans January governance vote for post-quantum staking transition"
+    },
+    {
+      "emoji": "\u2705",
+      "text": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows"
     },
     {
       "emoji": "\ud83d\udd34",
-      "text": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt"
+      "text": "Coinbase hacker began prepping 19 months before attack: BitOK"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "China warns of crypto mining malware targeting AI developers"
+      "text": "Aave proposal seeks to accelerate $477M leveraged ETH unwind"
     },
     {
       "emoji": "\ud83d\udfe1",
       "text": "Here\u2019s what happened in crypto today"
-    },
-    {
-      "emoji": "\ud83d\udfe1",
-      "text": "No \u2018Merry Christmas\u2019 for crypto as holiday hacks hit record high"
     }
   ],
   "events": [
@@ -83,7 +83,7 @@
   "checklist": {
     "ETF": "green",
     "Funding": "green",
-    "Open Interest": "green",
+    "Open Interest": "red",
     "Fear & Greed": "yellow",
     "Macro": "green",
     "News": "yellow",

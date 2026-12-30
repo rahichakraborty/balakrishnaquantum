@@ -1,154 +1,150 @@
 {
-  "generated_at": "2026-12-29T21:41:12+00:00",
+  "generated_at": "2026-12-30T10:12:41+00:00",
   "items": [
     {
-      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
-      "summary": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the inter…",
+      "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+      "summary": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping…",
       "authors": [
-        "Merrick Lei",
-        "Yujia Zhang",
-        "Longbin Ji",
-        "et al."
+        "Yuxuan Wu",
+        "Gus Xia"
       ],
-      "link": "http://arxiv.org/abs/2612.45391v1",
-      "published": "2026-12-28T18:59:43Z",
-      "category": "cs.AI"
+      "link": "http://arxiv.org/abs/2612.47187v1",
+      "published": "2026-12-29T18:59:37Z",
+      "category": "cs.LG"
     },
     {
-      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
-      "summary": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and cent…",
+      "title": "Toner: Improving Muon and AdamW with Input Geometry",
+      "summary": "In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not explicitly account for this input geometry. We introduce Toner, a lightweight pre…",
       "authors": [
-        "Yu-Yang Sheng",
-        "Chang-Hsun Wu",
-        "Kuei-Chun Wang",
+        "Mohamad Amin Mohamadi",
+        "Kaiyue Wen",
+        "Tianhao Wang",
         "et al."
       ],
-      "link": "http://arxiv.org/abs/2612.45387v1",
-      "published": "2026-12-28T18:59:09Z",
+      "link": "http://arxiv.org/abs/2612.47176v1",
+      "published": "2026-12-29T18:55:38Z",
+      "category": "cs.LG"
+    },
+    {
+      "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
+      "summary": "For a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow returns training examples almost surely. Which modifications of this field, by label noise, classifier-free guidance or compositional generation,…",
+      "authors": [
+        "Khoi Tran",
+        "Minh-Khang Tran",
+        "Minh-Hieu Duong"
+      ],
+      "link": "http://arxiv.org/abs/2612.47173v1",
+      "published": "2026-12-29T18:54:34Z",
+      "category": "cs.LG"
+    },
+    {
+      "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+      "summary": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the evaluator's top pick is the best policy or what a wrong pick costs. We introduce …",
+      "authors": [
+        "Dongda Li",
+        "Senem Velipasalar"
+      ],
+      "link": "http://arxiv.org/abs/2612.47170v1",
+      "published": "2026-12-29T18:53:44Z",
       "category": "cs.RO"
     },
     {
-      "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
-      "summary": "Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical adapter that scales post-training capacity through a CPU-resident embedding bank c…",
+      "title": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
+      "summary": "Self-supervised learning (SSL) aims to learn reusable representations. However, existing benchmarks, particularly for event-sequence data, provide limited evidence of how effectively the same pretrained encoder can serve multiple downstream tasks. The focus on individual domains …",
       "authors": [
-        "Woomin Song",
-        "JB Kim",
-        "Daewon Choi",
+        "Egor Surkov",
+        "Andrey Savochkin",
+        "Grigorii Gulii",
         "et al."
       ],
-      "link": "http://arxiv.org/abs/2612.45385v1",
-      "published": "2026-12-28T18:59:05Z",
-      "category": "cs.CL"
-    },
-    {
-      "title": "Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models",
-      "summary": "Fine-tuning can raise a benchmark score while lowering answer accuracy: on GSM8K, supervised fine-tuning (SFT) of Gemma 2 2B raises joint success, the share of responses that the evaluator both accepts and marks correct, by 9.11 percentage points, yet lowers extracted-answer accu…",
-      "authors": [
-        "Kinga Tshering",
-        "Sumon Das",
-        "Shahriyar Zaman Ridoy",
-        "et al."
-      ],
-      "link": "http://arxiv.org/abs/2612.45380v1",
-      "published": "2026-12-28T18:58:01Z",
-      "category": "cs.CL"
-    },
-    {
-      "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
-      "summary": "Developers say what their language models were rewarded for, and outsiders have to take it on trust; even the log can be lost, incomplete or wrong. Copies saved during reinforcement learning hold a second record, and it can be unscrambled. Between two copies, training mixes thous…",
-      "authors": [
-        "Ely Sheikh"
-      ],
-      "link": "http://arxiv.org/abs/2612.45376v1",
-      "published": "2026-12-28T18:56:44Z",
+      "link": "http://arxiv.org/abs/2612.47169v1",
+      "published": "2026-12-29T18:53:31Z",
       "category": "cs.LG"
     },
     {
-      "title": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
-      "summary": "We present an adaptive system where two models, a large teacher and a small student, form a cascade in an online deployment scenario. As the queries stream in, a router decides whether the teacher model is needed for each query. We continually update the router and distill from t…",
+      "title": "Poisson Limits of Bernoulli Bandits",
+      "summary": "We study Bernoulli bandits in the ``hard luck'' parameter regime, where the success probabilities are small across actions and contexts, and the time horizon scales inversely with the success probability level. In this regime, we show that the process-level dynamics of a broad cl…",
       "authors": [
-        "Yilun Hua",
-        "Yoav Artzi"
+        "Wenjia Ba",
+        "Lin Fan",
+        "Peter W. Glynn",
+        "et al."
       ],
-      "link": "http://arxiv.org/abs/2612.45373v1",
-      "published": "2026-12-28T18:56:11Z",
+      "link": "http://arxiv.org/abs/2612.47167v1",
+      "published": "2026-12-29T18:52:23Z",
+      "category": "stat.ML"
+    },
+    {
+      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "summary": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. …",
+      "authors": [
+        "Suhwan Choi",
+        "Jaeyoon Jung",
+        "Seonghu Jeon",
+        "et al."
+      ],
+      "link": "http://arxiv.org/abs/2612.47164v1",
+      "published": "2026-12-29T18:51:40Z",
+      "category": "cs.RO"
+    },
+    {
+      "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
+      "summary": "Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal learning framework for classifying 14 thoracic conditions using chest X-rays, free-…",
+      "authors": [
+        "Deepti Gupta",
+        "Lulu Xie",
+        "Akshay Mhatre",
+        "et al."
+      ],
+      "link": "http://arxiv.org/abs/2612.47157v1",
+      "published": "2026-12-29T18:48:09Z",
       "category": "cs.LG"
     },
     {
-      "title": "Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space",
-      "summary": "Machine-learned force fields (MLFFs) have substantially reduced the cost of predicting quantum-mechanical forces, yet molecular dynamics remains limited by the need for sequential femtosecond integration steps. Here, we show that the same static datasets used to train general-pur…",
+      "title": "Trojan Workers in Decentralized LLM Inference",
+      "summary": "Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the weights are public, a defender can join the swarm with a honeypot (Trojan) worker…",
       "authors": [
-        "Winfried Ripken",
-        "Michael Plainer",
-        "Gregor Lied",
-        "et al."
+        "Niccolò Ronchetti"
       ],
-      "link": "http://arxiv.org/abs/2612.45361v1",
-      "published": "2026-12-28T18:50:34Z",
-      "category": "physics.chem-ph"
-    },
-    {
-      "title": "A predictive framework for non-stationary change-point detection",
-      "summary": "We study sequential change detection when the post-change distribution is unknown and evolves with time since the change. We propose a predictive framework that combines CUSUM with window-limited estimation. For each candidate change point, the detector maintains a separate predi…",
-      "authors": [
-        "Alex Huang",
-        "Jonghyeok Lee",
-        "Yao Xie"
-      ],
-      "link": "http://arxiv.org/abs/2612.45359v1",
-      "published": "2026-12-28T18:49:54Z",
+      "link": "http://arxiv.org/abs/2612.47153v1",
+      "published": "2026-12-29T18:47:22Z",
       "category": "cs.LG"
     },
     {
-      "title": "RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction",
-      "summary": "We study two aspects of predicting mid-price direction from limit order book (LOB) events: input representation and temporal modeling. We evaluate discrimination, discrimination by confidence, calibration, and inference latency on 94 days of LOBSTER data for AAPL, TSLA, and NVDA.…",
+      "title": "Which Noise Levels Matter in Diffusion on Discrete Data? Learning and Sampling via Log-Sobolev Inequalities",
+      "summary": "Diffusion models denoise data across many noise levels. Which levels must be learned accurately, and how do errors at different levels affect generation? We answer both questions for discrete sequences satisfying a discrete log-Sobolev inequality (LSI) with constant $C$. When sco…",
       "authors": [
-        "Jeremias Shadbolt",
-        "Henri Hansen",
-        "Juho Kanniainen"
+        "Yi Han",
+        "Hai-Xiao Wang"
       ],
-      "link": "http://arxiv.org/abs/2612.45357v1",
-      "published": "2026-12-28T18:49:10Z",
-      "category": "cs.CE"
+      "link": "http://arxiv.org/abs/2612.47148v1",
+      "published": "2026-12-29T18:44:15Z",
+      "category": "stat.ML"
     },
     {
-      "title": "DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding",
-      "summary": "Parallel speculative drafters condition on target hidden states to propose multiple tokens in a single forward pass. As sequences grow longer, caching and attending to the full history of hidden states becomes increasingly expensive. Restricting the drafter to a local window boun…",
+      "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+      "summary": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusio…",
       "authors": [
-        "Jiakun Fan",
-        "Min Xiao",
-        "Jiahao Liu",
+        "Siyuan Ma",
+        "Ruotian Peng",
+        "Yuntian Wang",
         "et al."
       ],
-      "link": "http://arxiv.org/abs/2612.45354v1",
-      "published": "2026-12-28T18:48:13Z",
-      "category": "cs.CL"
+      "link": "http://arxiv.org/abs/2612.47147v1",
+      "published": "2026-12-29T18:44:12Z",
+      "category": "cs.AI"
     },
     {
-      "title": "Piece by Piece: Automatic Multimodal Registration of Unplaced Image Tiles",
-      "summary": "We address the problem of registering infrared image tiles to a high-resolution color image, without known tile positions or lens distortion. Infrared reflectography, widely used in cultural heritage imaging, reveals artists' preparatory sketches through reduced absorption and sc…",
+      "title": "uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting",
+      "summary": "Accurate energy load forecasting is essential for the reliable and cost-effective operation of modern power systems. The increasing availability of energy consumption data from distributed sources, such as smart meters and IoT devices, offers opportunities to improve forecasting …",
       "authors": [
-        "Alex Saraev",
-        "John K. Delaney",
-        "Martin C. Fischer",
-        "et al."
+        "Yohannis Kifle Telila",
+        "Dumindu Tissera",
+        "Katarina Grolinger"
       ],
-      "link": "http://arxiv.org/abs/2612.45350v1",
-      "published": "2026-12-28T18:47:21Z",
-      "category": "cs.CV"
-    },
-    {
-      "title": "SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs",
-      "summary": "Large language models (LLMs) read Chinese compounds as subword tokens, leaving the relation between characters implicit: jisuan 'to calculate' and suanji 'to scheme' share their characters but not their structure. SWWC-BNF (Six-Writings Word Coding in Backus-Naur Form) makes this…",
-      "authors": [
-        "Li Weigang",
-        "Felipe Ofugi Hara",
-        "Ana Sofia Schweizer Silvestre",
-        "et al."
-      ],
-      "link": "http://arxiv.org/abs/2612.45349v1",
-      "published": "2026-12-28T18:46:47Z",
-      "category": "cs.CL"
+      "link": "http://arxiv.org/abs/2612.47137v1",
+      "published": "2026-12-29T18:35:46Z",
+      "category": "cs.LG"
     }
   ]
 }

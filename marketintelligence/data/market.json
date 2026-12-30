@@ -1,75 +1,75 @@
 {
   "last_updated": {
-    "date": "29 Dec 2026",
-    "time": "16:58 IST",
-    "iso": "2026-12-29T16:58:54.381297+00:00"
+    "date": "30 Dec 2026",
+    "time": "16:34 IST",
+    "iso": "2026-12-30T16:34:48.164196+00:00"
   },
   "overall": {
-    "emoji": "\ud83d\udfe1",
-    "bias": "Neutral",
-    "confidence": 54,
+    "emoji": "\ud83d\udfe2",
+    "bias": "Mild Bullish",
+    "confidence": 55,
     "todays_trade": "Wait For Confirmation",
     "preferred_asset": "BTC",
-    "risk_level": "Low",
-    "risk_note": "Normal Conditions",
-    "conviction": 54
+    "risk_level": "Medium",
+    "risk_note": "Watch Headlines",
+    "conviction": 55
   },
   "assets": {
     "BTC": {
       "name": "Bitcoin",
-      "bias": "Neutral",
-      "confidence": 50,
-      "support": null,
-      "resistance": null,
-      "trade_plan": "Wait for confirmed breakout."
+      "bias": "Bullish",
+      "confidence": 68,
+      "support": 46533.81,
+      "resistance": 50412.06,
+      "trade_plan": "Buy pullbacks while above support."
     },
     "ETH": {
       "name": "Ethereum",
       "bias": "Neutral",
       "confidence": 50,
-      "support": null,
-      "resistance": null,
+      "support": 1493.63,
+      "resistance": 1612.17,
       "trade_plan": "Wait for confirmed breakout."
     }
   },
   "scores": {
     "macro": 48,
-    "flow": 52,
-    "technical": 50,
-    "risk": 17
+    "flow": 58,
+    "technical": 59,
+    "risk": 38
   },
   "drivers": [
     {
-      "emoji": "\ud83d\udd34",
-      "text": "Bitcoin capital outflows hit \u2018record\u2019 pace as realized cap falls 6.6%"
-    },
-    {
-      "emoji": "\ud83d\udfe1",
-      "text": "Crypto\u2019s biggest market winners and losers of 2026"
-    },
-    {
-      "emoji": "\ud83d\udfe1",
-      "text": "Putin signs law requiring crypto exchanges to withhold investor taxes"
-    },
-    {
-      "emoji": "\ud83d\udfe1",
-      "text": "Lido plans January governance vote for post-quantum staking transition"
-    },
-    {
       "emoji": "\u2705",
-      "text": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows"
+      "text": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play"
     },
     {
       "emoji": "\ud83d\udd34",
-      "text": "Coinbase hacker began prepping 19 months before attack: BitOK"
+      "text": "Bittensor stops producing blocks amid suspected crypto exploit"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Aave proposal seeks to accelerate $477M leveraged ETH unwind"
+      "text": "What EU crypto users need to know about the Jan. 1 tax deadline"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "South Korea blocks Naver Financial\u2019s bid for Upbit operator Dunamu"
     },
     {
       "emoji": "\ud83d\udfe1",
       "text": "Here\u2019s what happened in crypto today"
+    },
+    {
+      "emoji": "\ud83d\udd34",
+      "text": "Coinbase confirms $87.5M loss from Christmas Day exploit"
+    },
+    {
+      "emoji": "\ud83d\udd34",
+      "text": "Microsoft AI CEO calls for \u2018outright ban\u2019 on self-sustaining AI agents"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "21Shares to shutter 9 US crypto ETFs in January"
     }
   ],
   "events": [
@@ -83,7 +83,7 @@
   "checklist": {
     "ETF": "green",
     "Funding": "green",
-    "Open Interest": "red",
+    "Open Interest": "green",
     "Fear & Greed": "yellow",
     "Macro": "green",
     "News": "yellow",

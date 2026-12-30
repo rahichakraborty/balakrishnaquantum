@@ -1,0 +1,92 @@
+{
+  "last_updated": {
+    "date": "30 Dec 2026",
+    "time": "16:34 IST",
+    "iso": "2026-12-30T16:34:48.164196+00:00"
+  },
+  "overall": {
+    "emoji": "\ud83d\udfe2",
+    "bias": "Mild Bullish",
+    "confidence": 55,
+    "todays_trade": "Wait For Confirmation",
+    "preferred_asset": "BTC",
+    "risk_level": "Medium",
+    "risk_note": "Watch Headlines",
+    "conviction": 55
+  },
+  "assets": {
+    "BTC": {
+      "name": "Bitcoin",
+      "bias": "Bullish",
+      "confidence": 68,
+      "support": 46533.81,
+      "resistance": 50412.06,
+      "trade_plan": "Buy pullbacks while above support."
+    },
+    "ETH": {
+      "name": "Ethereum",
+      "bias": "Neutral",
+      "confidence": 50,
+      "support": 1493.63,
+      "resistance": 1612.17,
+      "trade_plan": "Wait for confirmed breakout."
+    }
+  },
+  "scores": {
+    "macro": 48,
+    "flow": 58,
+    "technical": 59,
+    "risk": 38
+  },
+  "drivers": [
+    {
+      "emoji": "\u2705",
+      "text": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play"
+    },
+    {
+      "emoji": "\ud83d\udd34",
+      "text": "Bittensor stops producing blocks amid suspected crypto exploit"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "What EU crypto users need to know about the Jan. 1 tax deadline"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "South Korea blocks Naver Financial\u2019s bid for Upbit operator Dunamu"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Here\u2019s what happened in crypto today"
+    },
+    {
+      "emoji": "\ud83d\udd34",
+      "text": "Coinbase confirms $87.5M loss from Christmas Day exploit"
+    },
+    {
+      "emoji": "\ud83d\udd34",
+      "text": "Microsoft AI CEO calls for \u2018outright ban\u2019 on self-sustaining AI agents"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "21Shares to shutter 9 US crypto ETFs in January"
+    }
+  ],
+  "events": [
+    {
+      "label": "CLARITY Act",
+      "when": "Awaiting Senate",
+      "raw_days": null,
+      "note": "Digital Asset Market CLARITY Act - Senate vote pending, targeting before Aug 10 recess"
+    }
+  ],
+  "checklist": {
+    "ETF": "green",
+    "Funding": "green",
+    "Open Interest": "green",
+    "Fear & Greed": "yellow",
+    "Macro": "green",
+    "News": "yellow",
+    "Risk": "green"
+  }
+}

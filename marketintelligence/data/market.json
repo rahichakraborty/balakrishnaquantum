@@ -1,75 +1,75 @@
 {
   "last_updated": {
-    "date": "30 Dec 2026",
-    "time": "16:34 IST",
-    "iso": "2026-12-30T16:34:48.164196+00:00"
+    "date": "31 Dec 2026",
+    "time": "16:55 IST",
+    "iso": "2026-12-31T16:55:37.214904+00:00"
   },
   "overall": {
     "emoji": "\ud83d\udfe2",
     "bias": "Mild Bullish",
     "confidence": 55,
-    "todays_trade": "Wait For Confirmation",
+    "todays_trade": "Reduce Size",
     "preferred_asset": "BTC",
-    "risk_level": "Medium",
-    "risk_note": "Watch Headlines",
+    "risk_level": "High",
+    "risk_note": "Reduce Size",
     "conviction": 55
   },
   "assets": {
     "BTC": {
       "name": "Bitcoin",
       "bias": "Bullish",
-      "confidence": 68,
-      "support": 46533.81,
-      "resistance": 50412.06,
+      "confidence": 80,
+      "support": 47809.13,
+      "resistance": 51364.87,
       "trade_plan": "Buy pullbacks while above support."
     },
     "ETH": {
       "name": "Ethereum",
       "bias": "Neutral",
       "confidence": 50,
-      "support": 1493.63,
-      "resistance": 1612.17,
+      "support": 1528.01,
+      "resistance": 1652.52,
       "trade_plan": "Wait for confirmed breakout."
     }
   },
   "scores": {
-    "macro": 48,
-    "flow": 58,
-    "technical": 59,
-    "risk": 38
+    "macro": 52,
+    "flow": 69,
+    "technical": 65,
+    "risk": 74
   },
   "drivers": [
     {
+      "emoji": "\ud83d\udfe1",
+      "text": "Bitcoin active addresses fall 11% in a week to lowest since 2019"
+    },
+    {
       "emoji": "\u2705",
-      "text": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play"
-    },
-    {
-      "emoji": "\ud83d\udd34",
-      "text": "Bittensor stops producing blocks amid suspected crypto exploit"
-    },
-    {
-      "emoji": "\ud83d\udfe1",
-      "text": "What EU crypto users need to know about the Jan. 1 tax deadline"
-    },
-    {
-      "emoji": "\ud83d\udfe1",
-      "text": "South Korea blocks Naver Financial\u2019s bid for Upbit operator Dunamu"
+      "text": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026"
     },
     {
       "emoji": "\ud83d\udfe1",
       "text": "Here\u2019s what happened in crypto today"
     },
     {
-      "emoji": "\ud83d\udd34",
-      "text": "Coinbase confirms $87.5M loss from Christmas Day exploit"
-    },
-    {
-      "emoji": "\ud83d\udd34",
-      "text": "Microsoft AI CEO calls for \u2018outright ban\u2019 on self-sustaining AI agents"
+      "emoji": "\ud83d\udfe1",
+      "text": "Bitcoin dev stands by Waystone compromise despite NSA warning"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "21Shares to shutter 9 US crypto ETFs in January"
+      "text": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated"
+    },
+    {
+      "emoji": "\u2705",
+      "text": "NSA names cryptographic algorithms at risk from AI advances"
+    },
+    {
+      "emoji": "\ud83d\udd34",
+      "text": "Trump signs law banning war, death bets on US prediction markets: Report"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Fed officials float larger rate hikes as inflation progress stalls"
     }
   ],
   "events": [

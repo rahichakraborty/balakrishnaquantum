@@ -1,0 +1,92 @@
+{
+  "last_updated": {
+    "date": "02 Jan 2027",
+    "time": "16:11 IST",
+    "iso": "2027-01-02T16:11:58.730932+00:00"
+  },
+  "overall": {
+    "emoji": "\ud83d\udd34",
+    "bias": "Mild Bearish",
+    "confidence": 35,
+    "todays_trade": "Reduce Size",
+    "preferred_asset": "ETH",
+    "risk_level": "High",
+    "risk_note": "Reduce Size",
+    "conviction": 35
+  },
+  "assets": {
+    "BTC": {
+      "name": "Bitcoin",
+      "bias": "Neutral Bearish",
+      "confidence": 47,
+      "support": 46755.41,
+      "resistance": 51364.87,
+      "trade_plan": "Wait for confirmed breakout."
+    },
+    "ETH": {
+      "name": "Ethereum",
+      "bias": "Neutral",
+      "confidence": 50,
+      "support": 1519.97,
+      "resistance": 1652.52,
+      "trade_plan": "Wait for confirmed breakout."
+    }
+  },
+  "scores": {
+    "macro": 45,
+    "flow": 24,
+    "technical": 48,
+    "risk": 96
+  },
+  "drivers": [
+    {
+      "emoji": "\ud83d\udd34",
+      "text": "December crypto hack losses fall 25% to $206M, PeckShield says"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "China proposes AI law requiring companies to keep systems under control"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Where crypto\u2019s biggest predictions went wrong in 2026"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry"
+    },
+    {
+      "emoji": "\ud83d\udd34",
+      "text": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Here\u2019s what happened in crypto today"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Bitcoin starts 2027 below $50K as economist warns of familiar risks"
+    },
+    {
+      "emoji": "\ud83d\udd34",
+      "text": "Relay halts services as 2027 kicks off with suspected $11M exploit"
+    }
+  ],
+  "events": [
+    {
+      "label": "CLARITY Act",
+      "when": "Awaiting Senate",
+      "raw_days": null,
+      "note": "Digital Asset Market CLARITY Act - Senate vote pending, targeting before Aug 10 recess"
+    }
+  ],
+  "checklist": {
+    "ETF": "green",
+    "Funding": "green",
+    "Open Interest": "green",
+    "Fear & Greed": "yellow",
+    "Macro": "green",
+    "News": "yellow",
+    "Risk": "green"
+  }
+}

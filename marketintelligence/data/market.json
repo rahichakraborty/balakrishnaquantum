@@ -1,75 +1,75 @@
 {
   "last_updated": {
-    "date": "01 Jan 2027",
-    "time": "17:09 IST",
-    "iso": "2027-01-01T17:09:17.194925+00:00"
+    "date": "02 Jan 2027",
+    "time": "16:11 IST",
+    "iso": "2027-01-02T16:11:58.730932+00:00"
   },
   "overall": {
-    "emoji": "\ud83d\udfe1",
-    "bias": "Neutral",
-    "confidence": 52,
-    "todays_trade": "Wait For Confirmation",
-    "preferred_asset": "BTC",
-    "risk_level": "Medium",
-    "risk_note": "Watch Headlines",
-    "conviction": 52
+    "emoji": "\ud83d\udd34",
+    "bias": "Mild Bearish",
+    "confidence": 35,
+    "todays_trade": "Reduce Size",
+    "preferred_asset": "ETH",
+    "risk_level": "High",
+    "risk_note": "Reduce Size",
+    "conviction": 35
   },
   "assets": {
     "BTC": {
       "name": "Bitcoin",
-      "bias": "Bullish",
-      "confidence": 73,
-      "support": 47809.13,
+      "bias": "Neutral Bearish",
+      "confidence": 47,
+      "support": 46755.41,
       "resistance": 51364.87,
-      "trade_plan": "Buy pullbacks while above support."
+      "trade_plan": "Wait for confirmed breakout."
     },
     "ETH": {
       "name": "Ethereum",
       "bias": "Neutral",
       "confidence": 50,
-      "support": 1528.01,
+      "support": 1519.97,
       "resistance": 1652.52,
       "trade_plan": "Wait for confirmed breakout."
     }
   },
   "scores": {
-    "macro": 52,
-    "flow": 38,
-    "technical": 62,
-    "risk": 49
+    "macro": 45,
+    "flow": 24,
+    "technical": 48,
+    "risk": 96
   },
   "drivers": [
     {
-      "emoji": "\ud83d\udfe1",
-      "text": "Crypto\u2019s New Year\u2019s resolutions: What industry leaders want to see in 2027"
+      "emoji": "\ud83d\udd34",
+      "text": "December crypto hack losses fall 25% to $206M, PeckShield says"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session"
+      "text": "China proposes AI law requiring companies to keep systems under control"
     },
     {
       "emoji": "\ud83d\udfe1",
-      "text": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk"
+      "text": "Where crypto\u2019s biggest predictions went wrong in 2026"
+    },
+    {
+      "emoji": "\ud83d\udfe1",
+      "text": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry"
+    },
+    {
+      "emoji": "\ud83d\udd34",
+      "text": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B"
     },
     {
       "emoji": "\ud83d\udfe1",
       "text": "Here\u2019s what happened in crypto today"
     },
     {
+      "emoji": "\ud83d\udfe1",
+      "text": "Bitcoin starts 2027 below $50K as economist warns of familiar risks"
+    },
+    {
       "emoji": "\ud83d\udd34",
-      "text": "A serial hacker? Bittensor attacker\u2019s wallets linked to 19 incidents"
-    },
-    {
-      "emoji": "\ud83d\udfe1",
-      "text": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock"
-    },
-    {
-      "emoji": "\ud83d\udfe1",
-      "text": "Bitcoin active addresses fall 11% in a week to lowest since 2019"
-    },
-    {
-      "emoji": "\u2705",
-      "text": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026"
+      "text": "Relay halts services as 2027 kicks off with suspected $11M exploit"
     }
   ],
   "events": [
